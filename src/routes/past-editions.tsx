@@ -41,7 +41,7 @@ function PastEditions() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-top"
+        imgClassName="object-[center_65%] sm:object-[center_35%]"
         title={fr ? "Éditions passées" : "Past editions"}
       />
       <Section title={fr ? "2021 et 2024" : "2021 and 2024"}>

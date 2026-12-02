@@ -29,7 +29,7 @@ function Speakers() {
       <PageHero
         title={fr ? "Intervenants" : "Speakers"}
         image={heroImgAsset.url}
-        imgClassName="object-[center_30%]"
+        imgClassName="object-[center_85%] sm:object-[center_45%] max-[479px]:scale-[1.15] origin-bottom"
         minH="min-h-[320px]"
       />
       <Section>

@@ -115,7 +115,7 @@ function Program() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-top"
+        imgClassName="object-[center_65%] sm:object-[center_26%]"
         title={fr ? "Programme" : "Program"}
       />
       <Section id="agenda" title={fr ? "Ordre du jour" : "Agenda"}>

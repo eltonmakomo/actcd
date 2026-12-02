@@ -68,7 +68,7 @@ function About() {
       <PageHero
         title={fr ? "À propos de la Conférence" : "About the conference"}
         image={heroImg}
-        imgClassName="object-[center_15%]"
+        imgClassName="object-[center_25%] sm:object-[center_15%]"
       />
 
       <Section id="about">

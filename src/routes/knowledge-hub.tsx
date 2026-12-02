@@ -140,7 +140,7 @@ function Hub() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-[center_35%]"
+        imgClassName="object-[center_70%]"
         title={fr ? "Centre de ressources" : "Resource Center"}
       />
       <Section

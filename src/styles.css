@@ -274,6 +274,7 @@ main section img[alt]:not(.conference-hero-image) {
 .page-intro {
   position: relative;
   isolation: isolate;
+  overflow: hidden;
   background: var(--muted);
 }
 .page-intro-photo {
