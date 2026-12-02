@@ -4,12 +4,10 @@ import themeImgAsset from "@/assets/panel-session.jpg.asset.json";
 const themeImg = themeImgAsset.url;
 import objectivesImgAsset from "@/assets/africa-tobacco-day-2e-44-of-50.jpg.asset.json";
 const objectivesImg = objectivesImgAsset.url;
-import { ArrowRight, CalendarDays, Globe, Languages, MapPin, ShieldCheck } from "lucide-react";
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { CalendarDays, Globe, Languages, MapPin } from "lucide-react";
+import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, Section } from "@/components/site/Bits";
 import {
-  ARTICLE_53,
-  ARTICLE_53_FR,
   CROSS_CUTTING,
   CROSS_CUTTING_FR,
   EVENT,
@@ -245,35 +243,6 @@ function About() {
             </li>
           ))}
         </ol>
-      </Section>
-      <Section
-        id="organizers"
-        center
-        eyebrow={fr ? "Organisateurs et partenaires" : "Organizers and partners"}
-        title={fr ? "Qui convoque l'ACTCD" : "Who convenes ACTCD"}
-        className="border-t border-border/60 bg-muted/50"
-      >
-        <div className="mx-auto max-w-3xl overflow-hidden rounded-sm border border-border bg-card shadow-none">
-          <div className="h-1.5 bg-primary" />
-          <div className="px-8 py-12 text-center md:px-14 md:py-16">
-            <span className="mx-auto flex size-14 items-center justify-center rounded-sm bg-accent/15 text-primary">
-              <ShieldCheck className="size-7" />
-            </span>
-            <p className="mt-7 text-xl leading-relaxed font-medium text-foreground/85 md:text-2xl">
-              {fr ? ARTICLE_53_FR : ARTICLE_53}
-            </p>
-            <div className="mt-9 border-t border-border pt-7">
-              <Link
-                to="/legal"
-                hash="article-5-3"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-all hover:gap-3"
-              >
-                {fr ? "Lire la déclaration Article 5.3" : "Read the Article 5.3 statement"}
-                <ArrowRight className="size-4" />
-              </Link>
-            </div>
-          </div>
-        </div>
       </Section>
     </>
   );
