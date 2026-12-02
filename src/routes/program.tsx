@@ -1,0 +1,249 @@
+import { Button } from "@/components/ui/button";
+import heroImgAsset from "@/assets/lounge-talk.jpg.asset.json";
+const heroImg = heroImgAsset.url;
+import agendaImgAsset from "@/assets/program-agenda.jpg.asset.json";
+const agendaImg = agendaImgAsset.url;
+import sideImgAsset from "@/assets/africa-tobacco-03-of-56.jpg.asset.json";
+const sideImg = sideImgAsset.url;
+import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
+import { PageHero, Section } from "@/components/site/Bits";
+import { CROSS_CUTTING, CROSS_CUTTING_FR, TRACKS, TRACKS_FR } from "@/lib/conference";
+import { useLang } from "@/lib/i18n";
+
+export const Route = createFileRoute("/program")({
+  head: () => ({
+    meta: [
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { title: "Program · ACTCD 2027 Nairobi" },
+      {
+        name: "description",
+        content:
+          "Three days of plenaries, five tracks of parallel sessions, e-Posters, side events and exhibitions at ACTCD 2027.",
+      },
+      { property: "og:title", content: "ACTCD 2027 Program" },
+      {
+        property: "og:description",
+        content: "Plenaries, five conference tracks, side events and exhibitions.",
+      },
+    ],
+  }),
+  component: Program,
+});
+
+const DAYS_EN = [
+  {
+    day: "Day 1",
+    date: "21 April 2027",
+    items: [
+      "Registration",
+      "Official opening",
+      "Opening Plenary — framing the strategic priorities",
+      "Keynote addresses",
+    ],
+  },
+  {
+    day: "Day 2",
+    date: "22 April 2027",
+    items: [
+      "Daily plenary (panel of up to four speakers)",
+      "Parallel sessions under the five tracks",
+      "e-Poster sessions",
+    ],
+  },
+  {
+    day: "Day 3",
+    date: "23 April 2027",
+    items: [
+      "Parallel sessions under the five tracks",
+      "e-Poster sessions",
+      "Closing Plenary",
+      "Adoption of the Continental Call to Action",
+      "Closing ceremony",
+    ],
+  },
+];
+
+const DAYS_FR = [
+  {
+    day: "Jour 1",
+    date: "21 avril 2027",
+    items: [
+      "Inscription",
+      "Ouverture officielle",
+      "Plénière d'ouverture — définition des priorités stratégiques",
+      "Discours liminaires",
+    ],
+  },
+  {
+    day: "Jour 2",
+    date: "22 avril 2027",
+    items: [
+      "Plénière quotidienne (panel de jusqu'à quatre intervenants)",
+      "Sessions parallèles selon les cinq pistes",
+      "Sessions d'affiches électroniques",
+    ],
+  },
+  {
+    day: "Jour 3",
+    date: "23 avril 2027",
+    items: [
+      "Sessions parallèles selon les cinq pistes",
+      "Sessions d'affiches électroniques",
+      "Plénière de clôture",
+      "Adoption de l'Appel à l'action continental",
+      "Cérémonie de clôture",
+    ],
+  },
+];
+
+function Program() {
+  const [active, setActive] = useState(0);
+  const { fr } = useLang();
+  const days = fr ? DAYS_FR : DAYS_EN;
+  const tracks = fr ? TRACKS_FR : TRACKS;
+  const crossCutting = fr ? CROSS_CUTTING_FR : CROSS_CUTTING;
+  const sideEvents = fr
+    ? ["Espace d'exposition : innovations, résultats de recherche et bonnes pratiques"]
+    : ["Exhibition area: innovations, research findings and best practices"];
+
+  return (
+    <>
+      <PageHero
+        image={heroImg}
+        imgClassName="object-[center_42%]"
+        title={fr ? "Programme" : "Program"}
+      />
+      <Section id="agenda" title={fr ? "Ordre du jour" : "Agenda"}>
+        <div role="tablist" className="flex flex-wrap gap-2 border-b border-border pb-4">
+          {days.map((d, i) => (
+            <Button
+              key={d.day}
+              role="tab"
+              variant={active === i ? "conference" : "outline"}
+              aria-selected={active === i}
+              onClick={() => setActive(i)}
+              className="h-auto min-h-11 px-6 py-2.5 text-sm font-semibold whitespace-normal"
+            >
+              {d.day} · {d.date}
+            </Button>
+          ))}
+        </div>
+        <div className="mt-8 grid items-start gap-8 lg:grid-cols-5">
+          <ol className="border-l-2 border-primary/20 pl-8 lg:col-span-3">
+            {days[active]?.items.map((it) => (
+              <li
+                key={it}
+                className="relative mb-4 rounded-sm border border-border bg-card p-5 shadow-none animate-rise transition  hover:shadow-none"
+              >
+                <span className="absolute -left-[2.6rem] top-6 size-4 rounded-sm border-4 border-background bg-accent" />
+                <span className="font-medium">{it}</span>
+              </li>
+            ))}
+          </ol>
+          <figure className="group relative overflow-hidden rounded-sm shadow-none transition  hover:shadow-none lg:col-span-2">
+            <img
+              src={agendaImg}
+              alt={
+                fr
+                  ? "Délégués en discussion à la 2e ACTCD, Accra 2024"
+                  : "Delegates in discussion at the 2nd ACTCD, Accra 2024"
+              }
+              loading="lazy"
+              className="aspect-[4/3] w-full object-cover transition duration-700 "
+            />
+            <div className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
+          </figure>
+        </div>
+      </Section>
+      <Section
+        eyebrow={fr ? "Plénières et segments de haut niveau" : "Plenaries and high-level segments"}
+        title={fr ? "Là où les engagements se prennent" : "Where commitments are made"}
+        className="border-t border-border/60"
+      >
+        <div className="grid gap-6 md:grid-cols-2">
+          <div className="rounded-sm bg-forest p-8 text-forest-foreground shadow-none transition  hover:shadow-none">
+            <h3 className="text-2xl font-semibold text-forest-foreground">
+              {fr ? "Plénière d'ouverture" : "Opening Plenary"}
+            </h3>
+            <p className="mt-3 text-forest-foreground/85">
+              {fr
+                ? "Réunit des ministres, de hauts responsables de la Commission de l'Union africaine et d'Africa CDC, des représentants de l'OMS et des leaders de la société civile pour définir les priorités stratégiques."
+                : "Brings together ministers, senior officials of the African Union Commission and the Africa CDC, WHO representatives and civil society leaders to frame the strategic priorities."}
+            </p>
+          </div>
+          <div className="rounded-sm bg-primary p-8 text-primary-foreground shadow-none transition  hover:shadow-none">
+            <h3 className="text-2xl font-semibold">
+              {fr ? "Plénière de clôture" : "Closing Plenary"}
+            </h3>
+            <p className="mt-3 text-primary-foreground/90">
+              {fr
+                ? "Consolide les résultats, adopte les recommandations clés et scelle les engagements à travers un Appel à l'action continental."
+                : "Consolidates the outcomes, adopts key recommendations and secures commitments through a Continental Call to Action."}
+            </p>
+          </div>
+        </div>
+      </Section>
+      <Section
+        eyebrow={fr ? "Pistes de la Conférence" : "Conference tracks"}
+        title={
+          fr
+            ? "Sessions simultanées, présentations orales et affiches électroniques"
+            : "Simultaneous sessions, oral presentations and digital e-Posters"
+        }
+      >
+        <div className="space-y-4">
+          {tracks.map((t) => (
+            <article
+              id={`track-${t.n}`}
+              key={t.n}
+              className="scroll-mt-28 grid gap-4 rounded-sm border border-border bg-card p-7 shadow-none transition  hover:shadow-none md:grid-cols-[6rem_1fr]"
+            >
+              <span className="text-5xl font-bold text-primary">0{t.n}</span>
+              <div>
+                <h3 className="text-xl font-semibold">{t.title}</h3>
+                <p className="mt-2 text-muted-foreground">{t.scope}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p className="mt-6 text-sm text-muted-foreground">
+          {fr ? "Thèmes transversaux : " : "Cross-cutting themes: "}
+          {crossCutting.join(", ")}.
+        </p>
+      </Section>
+      <Section
+        id="side-events"
+        title={fr ? "Expositions" : "Exhibitions"}
+        className="border-t border-border/60"
+      >
+        <div className="grid items-center gap-8 lg:grid-cols-[5fr_7fr]">
+          <figure className="group relative overflow-hidden rounded-sm shadow-none transition  hover:shadow-none">
+            <img
+              src={sideImg}
+              alt={
+                fr
+                  ? "Trois délégués dans la salle de conférence de la 2e ACTCD"
+                  : "Three delegates in the conference hall at the 2nd ACTCD"
+              }
+              loading="lazy"
+              className="aspect-[4/3] w-full object-cover object-top transition duration-700 "
+            />
+            <div className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
+          </figure>
+          <div className="space-y-4">
+            {sideEvents.map((x) => (
+              <div
+                key={x}
+                className="rounded-sm bg-card px-8 py-7 font-medium shadow-none transition  hover:shadow-none"
+              >
+                {x}
+              </div>
+            ))}
+          </div>
+        </div>
+      </Section>
+    </>
+  );
+}

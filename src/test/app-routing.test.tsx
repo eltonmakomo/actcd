@@ -14,4 +14,18 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it.each([
+    "/about",
+    "/program",
+    "/speakers",
+    "/knowledge-hub",
+    "/media",
+    "/past-editions",
+    "/faq",
+    "/legal",
+  ])("preserves the original conference page %s", (path) => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    expect(router.matchRoutes(path).at(-1)?.routeId).toBe(path);
+  });
 });

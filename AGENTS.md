@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,11 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Project structure
+
+- Keep shared typography, colour roles and corner radii in `src/styles.css`; this keeps conference pages visually consistent.
+- Keep the original conference content and bilingual state in shared modules, and render the shared header and footer in the root layout; this preserves one coherent navigation and translation contract.
+- Import original media and documents through project-scoped asset pointers; source-project pointers cannot be reused across origins.
