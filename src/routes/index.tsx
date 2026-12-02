@@ -4,6 +4,7 @@ import { ArrowRight, CalendarDays, Download, MapPin } from "lucide-react";
 import { Countdown } from "@/components/site/Countdown";
 import heroAsset from "@/assets/home-banner.jpg.asset.json";
 const hero = heroAsset.url;
+import delegatesAsset from "@/assets/delegates-banner.jpg.asset.json";
 import plenaryAsset from "@/assets/plenary.jpg.asset.json";
 const plenary = plenaryAsset.url;
 import conceptNote from "@/assets/docs/3rd_ACTD_Concept_Note_-_Abridged.docx.asset.json";
@@ -349,9 +350,17 @@ function Home() {
       </Section>
       <section
         aria-labelledby="join-heading"
-        className="bg-forest py-16 text-forest-foreground md:py-20"
+        className="relative isolate overflow-hidden bg-forest py-20 text-forest-foreground md:py-28"
       >
-        <div className="mx-auto grid max-w-7xl items-center gap-8 px-5 md:px-10 lg:grid-cols-[1fr_auto]">
+        <img
+          src={delegatesAsset.url}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          className="absolute inset-0 -z-20 h-full w-full object-cover"
+        />
+        <div className="join-scrim absolute inset-0 -z-10" />
+        <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-5 md:px-10 lg:grid-cols-[1fr_auto]">
           <div>
             <p className="eyebrow text-accent">
               {fr ? "Conférence à venir · Hybride" : "Upcoming conference · Hybrid"}

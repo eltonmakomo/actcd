@@ -163,6 +163,14 @@
   }
 }
 
+.join-scrim {
+  background: linear-gradient(
+    90deg,
+    color-mix(in oklab, color-mix(in oklab, var(--forest) 70%, black) 96%, transparent) 0%,
+    color-mix(in oklab, color-mix(in oklab, var(--forest) 70%, black) 85%, transparent) 50%,
+    color-mix(in oklab, color-mix(in oklab, var(--forest) 60%, black) 45%, transparent) 100%
+  );
+}
 /* Motion */
 :root {
   --shadow-lift: 0 14px 30px -18px color-mix(in oklab, var(--foreground) 35%, transparent);
