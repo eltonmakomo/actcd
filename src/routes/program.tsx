@@ -5,6 +5,9 @@ import agendaImgAsset from "@/assets/program-agenda.jpg.asset.json";
 const agendaImg = agendaImgAsset.url;
 import sideImgAsset from "@/assets/africa-tobacco-03-of-56.jpg.asset.json";
 const sideImg = sideImgAsset.url;
+import exhibitAsset from "@/assets/exhibit-presenter.jpg.asset.json";
+import eposterAsset from "@/assets/eposter.jpg.asset.json";
+import { Lightbulb, Microscope, Award } from "lucide-react";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { PageHero, Section } from "@/components/site/Bits";
@@ -218,8 +221,8 @@ function Program() {
         title={fr ? "Expositions" : "Exhibitions"}
         className="border-t border-border/60"
       >
-        <div className="grid items-center gap-8 lg:grid-cols-[5fr_7fr]">
-          <figure className="group relative overflow-hidden rounded-sm shadow-none transition  hover:shadow-none">
+        <div className="grid gap-8 lg:grid-cols-[5fr_7fr] lg:gap-12">
+          <figure className="group relative overflow-hidden rounded-sm">
             <img
               src={sideImg}
               alt={
@@ -228,19 +231,57 @@ function Program() {
                   : "Three delegates in the conference hall at the 2nd ACTCD"
               }
               loading="lazy"
-              className="aspect-[4/3] w-full object-cover object-top transition duration-700 "
+              className="h-full min-h-80 w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
             />
             <div className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
           </figure>
-          <div className="space-y-4">
-            {sideEvents.map((x) => (
-              <div
-                key={x}
-                className="rounded-sm bg-card px-8 py-7 font-medium shadow-none transition  hover:shadow-none"
-              >
-                {x}
-              </div>
-            ))}
+          <div className="flex flex-col gap-8">
+            <p className="border-l-4 border-accent pl-5 text-xl font-semibold leading-snug md:text-2xl">
+              {sideEvents[0]}
+            </p>
+            <ul className="grid gap-4 sm:grid-cols-3">
+              {(fr
+                ? [
+                    [Lightbulb, "Innovations"],
+                    [Microscope, "Résultats de recherche"],
+                    [Award, "Bonnes pratiques"],
+                  ]
+                : [
+                    [Lightbulb, "Innovations"],
+                    [Microscope, "Research findings"],
+                    [Award, "Best practices"],
+                  ]
+              ).map(([Icon, label]) => {
+                const I = Icon as typeof Lightbulb;
+                return (
+                  <li
+                    key={label as string}
+                    data-reveal
+                    className="rounded-sm border border-border bg-card p-5 transition-colors duration-300 hover:border-primary"
+                  >
+                    <span className="flex size-10 items-center justify-center rounded-sm bg-accent/15 text-primary">
+                      <I className="size-5" />
+                    </span>
+                    <p className="mt-4 font-semibold">{label as string}</p>
+                  </li>
+                );
+              })}
+            </ul>
+            <div className="grid grid-cols-2 gap-4">
+              {[
+                [exhibitAsset.url, fr ? "Un intervenant lors de la 2e ACTCD" : "A presenter at the 2nd ACTCD"],
+                [eposterAsset.url, fr ? "Délégués en séance plénière lors de la 2e ACTCD" : "Delegates in a plenary session at the 2nd ACTCD"],
+              ].map(([src, alt]) => (
+                <div key={src} className="group overflow-hidden rounded-sm">
+                  <img
+                    src={src}
+                    alt={alt}
+                    loading="lazy"
+                    className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                  />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </Section>
