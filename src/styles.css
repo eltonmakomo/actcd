@@ -163,6 +163,52 @@
   }
 }
 
+/* Motion */
+:root {
+  --shadow-lift: 0 14px 30px -18px color-mix(in oklab, var(--foreground) 35%, transparent);
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.7s ease-out var(--reveal-delay, 0ms),
+    transform 0.7s ease-out var(--reveal-delay, 0ms);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+.conference-hero-inner > * {
+  animation: rise 0.8s ease-out both;
+}
+.conference-hero-inner > :nth-child(2) { animation-delay: 0.1s; }
+.conference-hero-inner > :nth-child(3) { animation-delay: 0.2s; }
+.conference-hero-inner > :nth-child(4) { animation-delay: 0.3s; }
+.conference-hero-inner > :nth-child(5) { animation-delay: 0.4s; }
+.conference-hero-inner > :nth-child(6) { animation-delay: 0.5s; }
+.conference-hero-image {
+  animation: hero-zoom 14s ease-out both;
+}
+@keyframes hero-zoom {
+  from { transform: scale(1.08); }
+  to { transform: scale(1); }
+}
+main section article {
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+main section article:hover {
+  border-color: var(--primary);
+}
+main a svg.lucide-arrow-right {
+  transition: transform 0.25s ease;
+}
+main a:hover svg.lucide-arrow-right {
+  transform: translateX(3px);
+}
+main section img[alt]:not(.conference-hero-image) {
+  transition: transform 0.6s ease-out, filter 0.4s ease;
+}
+
 .conference-hero {
   position: relative;
   isolation: isolate;

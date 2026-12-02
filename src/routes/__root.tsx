@@ -1,3 +1,4 @@
+import { ScrollReveal } from "@/components/site/ScrollReveal";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -143,6 +144,7 @@ function RootComponent() {
           <Outlet />
         </main>
         <Footer />
+        <ScrollReveal />
       </LangProvider>
     </QueryClientProvider>
   );

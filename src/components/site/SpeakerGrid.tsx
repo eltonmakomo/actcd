@@ -90,7 +90,7 @@ export function SpeakerGrid() {
             <Button
               variant="ghost"
               type="button"
-              className="speaker-profile group h-auto w-full flex-col items-stretch gap-0 whitespace-normal overflow-hidden p-0 rounded-sm bg-card text-left shadow-none transition   focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              className="speaker-profile group h-auto w-full flex-col items-stretch gap-0 whitespace-normal overflow-hidden p-0 rounded-sm bg-card text-left shadow-none transition duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-lift)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               <img
                 src={s.img}
@@ -98,7 +98,7 @@ export function SpeakerGrid() {
                 loading="lazy"
                 width={768}
                 height={1024}
-                className="aspect-[4/5] w-full object-cover object-top transition duration-700 "
+                className="aspect-[4/5] w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]"
               />
               <div className="p-5">
                 <p className="font-semibold">{s.name}</p>
