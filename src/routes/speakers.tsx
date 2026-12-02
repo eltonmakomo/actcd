@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import heroImgAsset from "@/assets/panel-session.jpg.asset.json";
 import { PageHero, Section } from "@/components/site/Bits";
 import { SpeakerGrid } from "@/components/site/SpeakerGrid";
 import { useLang } from "@/lib/i18n";
@@ -25,7 +26,12 @@ function Speakers() {
   const { fr } = useLang();
   return (
     <>
-      <PageHero title={fr ? "Intervenants" : "Speakers"} minH="min-h-[320px]" />
+      <PageHero
+        title={fr ? "Intervenants" : "Speakers"}
+        image={heroImgAsset.url}
+        imgClassName="object-[center_30%]"
+        minH="min-h-[320px]"
+      />
       <Section>
         <SpeakerGrid />
       </Section>

@@ -7,7 +7,7 @@ export function PageHero({
   title,
   children,
   image,
-  imgClassName = "object-center",
+  imgClassName = "object-top",
 }: {
   title: ReactNode;
   children?: ReactNode;
