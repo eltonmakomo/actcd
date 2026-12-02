@@ -5,8 +5,26 @@ import { useLang } from "@/lib/i18n";
 export function Countdown({ compact = false }: { compact?: boolean }) {
   const { fr } = useLang();
   const [now, setNow] = useState<number | null>(null);
+  const [p, setP] = useState(0);
   useEffect(() => {
     setNow(Date.now());
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setP(1);
+    } else {
+      const start = performance.now();
+      let raf = 0;
+      const tick = (t: number) => {
+        const x = Math.min(1, (t - start) / 1600);
+        setP(1 - Math.pow(1 - x, 3));
+        if (x < 1) raf = requestAnimationFrame(tick);
+      };
+      raf = requestAnimationFrame(tick);
+      const t = setInterval(() => setNow(Date.now()), 1000);
+      return () => {
+        clearInterval(t);
+        cancelAnimationFrame(raf);
+      };
+    }
     const t = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(t);
   }, []);
@@ -30,7 +48,7 @@ export function Countdown({ compact = false }: { compact?: boolean }) {
           <div
             className={`font-bold tabular-nums ${compact ? "text-2xl md:text-4xl" : "text-3xl md:text-4xl"}`}
           >
-            {now === null ? "—" : String(v).padStart(2, "0")}
+            {now === null ? "—" : String(Math.round(v * p)).padStart(2, "0")}
           </div>
           <div
             className={`eyebrow mt-1 text-forest-foreground/75 ${compact ? "text-[0.72rem] md:text-[0.8rem]" : "text-[0.75rem]"}`}
