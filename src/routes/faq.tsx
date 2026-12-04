@@ -84,7 +84,7 @@ function FAQ() {
               </AccordionItem>
             ))}
           </Accordion>
-          <figure className="group relative overflow-hidden rounded-sm shadow-none transition  hover:shadow-none lg:col-span-2">
+          <figure className="group relative overflow-hidden rounded-sm card-hover lg:col-span-2">
             <img
               src={sideImg}
               alt={
@@ -93,7 +93,7 @@ function FAQ() {
                   : "A guest at the closing reception of the 2nd ACTCD, Accra 2024"
               }
               loading="lazy"
-              className="aspect-[4/3] w-full object-cover object-top transition duration-700 "
+              className="aspect-[4/3] w-full object-cover object-top transition duration-700 card-zoom"
             />
             <div className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
           </figure>

@@ -14,13 +14,13 @@ export function PartnerLogos({
       {PARTNERS.map((p) => (
         <div
           key={p.short}
-          className={`flex items-center justify-center rounded-sm bg-card p-6 shadow-none transition  hover:shadow-none ${padded ? "" : "p-4"}`}
+          className={`group flex items-center justify-center rounded-sm border border-transparent bg-card p-6 card-hover ${padded ? "" : "p-4"}`}
         >
           <img
             src={p.logo}
             alt={p.name}
             loading="lazy"
-            className={`${height} w-auto max-w-full object-contain`}
+            className={`${height} w-auto max-w-full object-contain transition-transform duration-500 group-hover:scale-[1.06]`}
           />
         </div>
       ))}

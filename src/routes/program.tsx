@@ -138,14 +138,14 @@ function Program() {
             {days[active]?.items.map((it) => (
               <li
                 key={it}
-                className="relative mb-4 rounded-sm border border-border bg-card p-5 shadow-none animate-rise transition  hover:shadow-none"
+                className="group relative mb-4 rounded-sm border border-border bg-card p-5 shadow-none animate-rise card-hover"
               >
-                <span className="absolute -left-[2.6rem] top-6 size-4 rounded-sm border-4 border-background bg-accent" />
+                <span className="card-dot absolute -left-[2.6rem] top-6 size-4 rounded-sm border-4 border-background bg-accent" />
                 <span className="font-medium">{it}</span>
               </li>
             ))}
           </ol>
-          <figure className="group relative overflow-hidden rounded-sm shadow-none transition  hover:shadow-none lg:col-span-2">
+          <figure className="group relative overflow-hidden rounded-sm card-hover lg:col-span-2">
             <img
               src={agendaImg}
               alt={
@@ -154,7 +154,7 @@ function Program() {
                   : "Delegates in discussion at the 2nd ACTCD, Accra 2024"
               }
               loading="lazy"
-              className="aspect-[4/3] w-full object-cover transition duration-700 "
+              className="aspect-[4/3] w-full object-cover transition duration-700 card-zoom"
             />
             <div className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
           </figure>
@@ -166,7 +166,7 @@ function Program() {
         className="border-t border-border/60"
       >
         <div className="grid gap-6 md:grid-cols-2">
-          <div className="rounded-sm bg-forest p-8 text-forest-foreground shadow-none transition  hover:shadow-none">
+          <div className="rounded-sm bg-forest p-8 text-forest-foreground card-hover">
             <h3 className="text-2xl font-semibold text-forest-foreground">
               {fr ? "Plénière d'ouverture" : "Opening Plenary"}
             </h3>
@@ -176,7 +176,7 @@ function Program() {
                 : "Brings together ministers, senior officials of the African Union Commission and the Africa CDC, WHO representatives and civil society leaders to frame the strategic priorities."}
             </p>
           </div>
-          <div className="rounded-sm bg-primary p-8 text-primary-foreground shadow-none transition  hover:shadow-none">
+          <div className="rounded-sm bg-primary p-8 text-primary-foreground card-hover">
             <h3 className="text-2xl font-semibold">
               {fr ? "Plénière de clôture" : "Closing Plenary"}
             </h3>
@@ -201,7 +201,7 @@ function Program() {
             <article
               id={`track-${t.n}`}
               key={t.n}
-              className="scroll-mt-28 grid gap-4 rounded-sm border border-border bg-card p-7 shadow-none transition  hover:shadow-none md:grid-cols-[6rem_1fr]"
+              className="scroll-mt-28 grid gap-4 rounded-sm border border-border bg-card p-7 card-hover md:grid-cols-[6rem_1fr]"
             >
               <span className="text-5xl font-bold text-primary">0{t.n}</span>
               <div>
@@ -257,9 +257,9 @@ function Program() {
                   <li
                     key={label as string}
                     data-reveal
-                    className="rounded-sm border border-border bg-card p-5 transition-colors duration-300 hover:border-primary"
+                    className="card-hover rounded-sm border border-border bg-card p-5"
                   >
-                    <span className="flex size-10 items-center justify-center rounded-sm bg-accent/15 text-primary">
+                    <span className="card-icon flex size-10 items-center justify-center rounded-sm bg-accent/15 text-primary">
                       <I className="size-5" />
                     </span>
                     <p className="mt-4 font-semibold">{label as string}</p>

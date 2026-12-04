@@ -227,12 +227,12 @@ function Home() {
               {fr ? "Lire la suite" : "Read more"} <ArrowRight className="size-4" />
             </Link>
           </div>
-          <figure className="overflow-hidden rounded-sm shadow-none transition  hover:shadow-none">
+          <figure className="group overflow-hidden rounded-sm card-hover">
             <img
               src={plenary}
               alt={fr ? "La salle plénière de la 2e ACTCD" : "The plenary room at the 2nd ACTCD"}
               loading="lazy"
-              className="aspect-[4/3] w-full object-cover"
+              className="aspect-[4/3] w-full object-cover card-zoom"
             />
           </figure>
         </div>
@@ -245,7 +245,7 @@ function Home() {
       >
         <div className="grid gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3">
           {tracks.map((t) => (
-            <article key={t.n} className="border-t border-border pt-6">
+            <article key={t.n} className="track-card border-t border-border pt-6">
               <p className="eyebrow text-primary">
                 {fr ? "Piste" : "Track"} 0{t.n}
               </p>
@@ -275,7 +275,7 @@ function Home() {
           {agenda.map((d) => (
             <div
               key={d.day}
-              className="rounded-sm bg-card p-6 shadow-none transition  hover:shadow-none lg:p-7"
+              className="rounded-sm bg-card p-6 card-hover lg:p-7"
             >
               <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
                 <h3 className="text-2xl font-bold text-primary">{d.day}</h3>
@@ -307,9 +307,9 @@ function Home() {
           {editions.map((e) => (
             <div
               key={e.year}
-              className="relative overflow-hidden rounded-sm border border-border bg-card p-7 shadow-none transition  hover:shadow-none"
+              className="group relative overflow-hidden rounded-sm border border-border bg-card p-7 card-hover"
             >
-              <div className="absolute inset-x-0 top-0 h-1 bg-primary" />
+              <div className="card-rule absolute inset-x-0 top-0 h-1 bg-primary" />
               <span className="text-5xl font-bold text-primary">{e.year}</span>
               <h3 className="mt-3 font-semibold">{e.title}</h3>
               <p className="text-sm text-muted-foreground">{e.dates}</p>

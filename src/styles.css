@@ -232,6 +232,65 @@ main a:hover svg.lucide-arrow-right {
 main section img[alt]:not(.conference-hero-image) {
   transition: transform 0.6s ease-out, filter 0.4s ease;
 }
+/* Card hover */
+.card-hover {
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    background-color 0.35s ease;
+}
+.card-hover:hover,
+.card-hover:focus-within {
+  transform: translateY(-4px);
+  border-color: color-mix(in oklab, var(--primary) 55%, var(--border));
+  box-shadow: var(--shadow-lift);
+}
+.card-icon {
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease,
+    transform 0.35s ease;
+}
+.card-hover:hover .card-icon,
+.card-hover:focus-within .card-icon {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  transform: scale(1.05);
+}
+.card-rule {
+  transition: background-color 0.35s ease;
+}
+.card-hover:hover .card-rule,
+.card-hover:focus-within .card-rule {
+  background-color: var(--accent);
+}
+.card-dot {
+  transition: transform 0.35s ease, background-color 0.35s ease;
+}
+.card-hover:hover .card-dot,
+.card-hover:focus-within .card-dot {
+  transform: scale(1.25);
+  background-color: var(--primary);
+}
+.card-zoom {
+  transition: transform 0.7s ease-out;
+}
+.card-hover:hover .card-zoom,
+.card-hover:focus-within .card-zoom {
+  transform: scale(1.04);
+}
+.track-card {
+  transition: transform 0.35s ease, border-color 0.35s ease;
+}
+.track-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+/* The rise entrance must not keep its final transform, or the hover lift is blocked. */
+.card-hover.animate-rise {
+  animation-fill-mode: backwards;
+}
 
 .conference-hero {
   position: relative;

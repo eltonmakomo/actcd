@@ -176,7 +176,7 @@ function About() {
           {tracks.map((t) => (
             <li
               key={t.n}
-              className="rounded-sm border border-border bg-card p-6 transition  hover:shadow-none"
+              className="rounded-sm border border-border bg-card p-6 card-hover"
             >
               <span className="text-xs font-semibold uppercase  text-primary">
                 {fr ? `Piste ${t.n}` : `Track ${t.n}`}
@@ -185,7 +185,7 @@ function About() {
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.scope}</p>
             </li>
           ))}
-          <li className="rounded-sm border border-border bg-card p-6">
+          <li className="card-hover rounded-sm border border-border bg-card p-6">
             <span className="text-xs font-semibold uppercase  text-primary">
               {fr ? "Thèmes transversaux" : "Cross-cutting themes"}
             </span>
@@ -216,7 +216,7 @@ function About() {
               ? "L'objectif général est de renforcer le leadership, les données et les capacités durables de l'Afrique en matière de lutte antitabac, comme contribution à la protection de l'avenir de l'Afrique et à l'avancement de la souveraineté sanitaire."
               : "The overall goal is to strengthen African leadership, evidence and sustainable capacity for tobacco control as a contribution to protecting Africa's future and advancing health sovereignty."}
           </p>
-          <figure className="group relative overflow-hidden rounded-sm shadow-none transition  hover:shadow-none">
+          <figure className="group relative overflow-hidden rounded-sm card-hover">
             <img
               src={objectivesImg}
               alt={
@@ -225,7 +225,7 @@ function About() {
                   : "A delegate presenting at the podium during the 2nd ACTCD, Accra 2024"
               }
               loading="lazy"
-              className="aspect-[16/10] w-full object-cover transition duration-700 "
+              className="aspect-[16/10] w-full object-cover transition duration-700 card-zoom"
             />
             <div className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
           </figure>
@@ -234,9 +234,9 @@ function About() {
           {objectives.map((o, i) => (
             <li
               key={i}
-              className="flex gap-5 rounded-sm border border-border bg-card p-7 shadow-none transition  hover:shadow-none"
+              className="group flex gap-5 rounded-sm border border-border bg-card p-7 card-hover"
             >
-              <span className="flex size-11 shrink-0 items-center justify-center rounded-sm bg-primary font-bold text-primary-foreground">
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-sm bg-primary font-bold text-primary-foreground transition-colors duration-300 group-hover:bg-accent group-hover:text-accent-foreground">
                 {i + 1}
               </span>
               <p className="text-foreground/85">{o}</p>

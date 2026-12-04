@@ -155,9 +155,9 @@ function Hub() {
           {docs.map((d) => (
             <div
               key={d.title}
-              className="group flex gap-4 rounded-sm border border-border bg-card p-6 shadow-none transition  hover:shadow-none"
+              className="group flex gap-4 rounded-sm border border-border bg-card p-6 card-hover"
             >
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
+              <span className="card-icon flex size-12 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
                 <FileText />
               </span>
               <div>

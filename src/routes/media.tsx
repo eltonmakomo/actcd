@@ -342,7 +342,7 @@ function Media() {
               <ArrowRight className="size-4" />
             </a>
           </div>
-          <figure className="group relative overflow-hidden rounded-sm shadow-none transition  hover:shadow-none">
+          <figure className="group relative overflow-hidden rounded-sm card-hover">
             <img
               src={featureImg}
               alt={
@@ -351,7 +351,7 @@ function Media() {
                   : "Group photo of delegates at the 2nd ACTCD, Accra 2024"
               }
               loading="lazy"
-              className="aspect-[1920/1224] w-full object-cover transition duration-700 "
+              className="aspect-[1920/1224] w-full object-cover transition duration-700 card-zoom"
             />
             <div className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
           </figure>
@@ -416,9 +416,9 @@ function Media() {
           {kit.map((d) => (
             <li
               key={d.title}
-              className="flex items-start gap-4 rounded-sm border border-border bg-card p-6 shadow-none transition  hover:shadow-none"
+              className="group flex items-start gap-4 rounded-sm border border-border bg-card p-6 card-hover"
             >
-              <span className="flex size-12 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
+              <span className="card-icon flex size-12 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
                 <Download />
               </span>
               <div className="min-w-0">
@@ -452,9 +452,9 @@ function Media() {
         <div className="mt-8 grid gap-4 sm:grid-cols-2 md:max-w-3xl">
           <a
             href={`mailto:${COMMS}`}
-            className="flex items-center gap-3 rounded-sm border border-border bg-card p-5 shadow-none transition  hover:shadow-none"
+            className="flex items-center gap-3 rounded-sm border border-border bg-card p-5 card-hover"
           >
-            <span className="flex size-10 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
+            <span className="card-icon flex size-10 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
               <Mail className="size-4" />
             </span>
             <span className="min-w-0">
@@ -466,9 +466,9 @@ function Media() {
             href={SITE}
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-3 rounded-sm border border-border bg-card p-5 shadow-none transition  hover:shadow-none"
+            className="flex items-center gap-3 rounded-sm border border-border bg-card p-5 card-hover"
           >
-            <span className="flex size-10 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
+            <span className="card-icon flex size-10 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
               <Globe className="size-4" />
             </span>
             <span className="min-w-0">
