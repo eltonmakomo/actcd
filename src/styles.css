@@ -363,10 +363,10 @@ main section img[alt]:not(.conference-hero-image) {
   min-height: 460px;
 }
 
-/* About page: the event-details column stays pinned beside the text while the
-   taller column scrolls. Enabled only when the column fits the viewport, so
+/* About page: the "About ACTCD" text stays pinned while the details and photo
+   column scrolls. Enabled only when the text fits the viewport, so
    nothing is ever cut off. */
-@media (min-width: 1024px) and (min-height: 900px) {
+@media (min-width: 1024px) and (min-height: 700px) {
   .about-sticky {
     position: sticky;
     top: 88px;

@@ -77,7 +77,7 @@ function About() {
 
       <Section id="about">
         <div className="grid gap-14 lg:grid-cols-2">
-          <div className="about-sticky">
+          <div>
             <h2 className="border-l-4 border-accent pl-4 text-2xl font-bold text-forest md:text-3xl">
               {fr ? "Détails de l'événement" : "Event details"}
             </h2>
@@ -112,7 +112,7 @@ function About() {
               </figcaption>
             </figure>
           </div>
-          <div>
+          <div className="about-sticky lg:self-start">
             <h2 className="border-l-4 border-accent pl-4 text-2xl font-bold text-forest md:text-3xl">
               {fr ? "À propos de l'ACTCD" : "About ACTCD"}
             </h2>
