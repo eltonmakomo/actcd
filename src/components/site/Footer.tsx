@@ -27,17 +27,6 @@ export function Footer() {
       ];
 
   return (
-    <>
-      <aside
-        aria-label={fr ? "Déclaration Article 5.3" : "Article 5.3 statement"}
-        className="border-t border-border bg-muted/60"
-      >
-        <div className="mx-auto max-w-7xl px-5 py-6 md:px-10">
-          <p className="mx-auto max-w-5xl text-center text-sm leading-relaxed text-muted-foreground">
-            {fr ? ARTICLE_53_FR : ARTICLE_53}
-          </p>
-        </div>
-      </aside>
       <footer className="relative overflow-hidden bg-forest text-forest-foreground">
         <div
           aria-hidden="true"
@@ -116,14 +105,26 @@ export function Footer() {
             </a>
           </div>
         </div>
-        <div className="relative border-t border-forest-foreground/15">
-          <div className="mx-auto max-w-7xl px-5 py-6 md:px-10">
-            <p className="text-xs text-forest-foreground/50">
+        <div className="relative mx-auto max-w-7xl px-5 md:px-10">
+          <aside
+            aria-label={fr ? "Déclaration Article 5.3" : "Article 5.3 statement"}
+            className="border-t border-forest-foreground/20 py-8"
+          >
+            <div className="grid gap-3 border-l-2 border-gold pl-5 md:grid-cols-12 md:gap-8">
+              <h3 className="eyebrow text-forest-foreground md:col-span-3">
+                {fr ? "Article 5.3 de la CCLAT de l’OMS" : "WHO FCTC Article 5.3"}
+              </h3>
+              <p className="max-w-3xl text-sm leading-relaxed text-forest-foreground/85 md:col-span-9">
+                {fr ? ARTICLE_53_FR : ARTICLE_53}
+              </p>
+            </div>
+          </aside>
+          <div className="border-t border-forest-foreground/15 py-6">
+            <p className="text-xs text-forest-foreground/70">
               © 2027 The African Capacity Building Foundation
             </p>
           </div>
         </div>
       </footer>
-    </>
   );
 }
