@@ -5,7 +5,9 @@ const heroImg = heroImgAsset.url;
 import featureImgAssetUrl from "@/assets/africa-tobacco-day-2e-18-of-50.jpg?url";
 const featureImgAsset = { url: featureImgAssetUrl };
 const featureImg = featureImgAsset.url;
-import brandUrl from "@/assets/docs/ACTD_Branded_Materials_v19_2nd_ACTD.pdf?url";
+// Too large to bundle (32 MB): served from the published site so the link works on any host.
+import brandPointer from "@/assets/docs/ACTD_Branded_Materials_v19_2nd_ACTD.pdf.asset.json";
+const brandUrl = `https://africa-tobacco-science-gathering.lovable.app${brandPointer.url}`;
 const brand = { url: brandUrl };
 import conceptUrl from "@/assets/docs/3rd_ACTD_Concept_Note_-_Abridged.docx?url";
 const concept = { url: conceptUrl };
