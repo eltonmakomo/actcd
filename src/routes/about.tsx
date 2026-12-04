@@ -77,7 +77,7 @@ function About() {
 
       <Section id="about">
         <div className="grid gap-14 lg:grid-cols-2">
-          <div className="about-sticky lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:self-start">
+          <div className="about-sticky">
             <h2 className="border-l-4 border-accent pl-4 text-2xl font-bold text-forest md:text-3xl">
               {fr ? "Détails de l'événement" : "Event details"}
             </h2>
@@ -112,7 +112,7 @@ function About() {
               </figcaption>
             </figure>
           </div>
-          <div className="lg:col-start-2 lg:row-start-1">
+          <div>
             <h2 className="border-l-4 border-accent pl-4 text-2xl font-bold text-forest md:text-3xl">
               {fr ? "À propos de l'ACTCD" : "About ACTCD"}
             </h2>
@@ -175,33 +175,30 @@ function About() {
               )}
             </div>
           </div>
-          <ul className="mt-16 grid gap-5 sm:grid-cols-2 lg:col-span-2 lg:mt-0 lg:row-start-2 lg:grid-cols-3">
-            {tracks.map((t) => (
-              <li
-                key={t.n}
-                className="rounded-sm border border-border bg-card p-6 card-hover"
-              >
-                <span className="text-xs font-semibold uppercase  text-primary">
-                  {fr ? `Piste ${t.n}` : `Track ${t.n}`}
-                </span>
-                <h3 className="mt-2 text-lg font-semibold text-forest">{t.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.scope}</p>
-              </li>
-            ))}
-            <li className="card-hover rounded-sm border border-border bg-card p-6">
-              <span className="text-xs font-semibold uppercase  text-primary">
-                {fr ? "Thèmes transversaux" : "Cross-cutting themes"}
-              </span>
-              <div className="mt-3 flex flex-wrap gap-2">
-                {crossCutting.map((c) => (
-                  <span key={c} className="rounded-sm bg-secondary px-3 py-1 text-sm font-medium">
-                    {c}
-                  </span>
-                ))}
-              </div>
-            </li>
-          </ul>
         </div>
+        <ul className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {tracks.map((t) => (
+            <li key={t.n} className="rounded-sm border border-border bg-card p-6 card-hover">
+              <span className="text-xs font-semibold uppercase  text-primary">
+                {fr ? `Piste ${t.n}` : `Track ${t.n}`}
+              </span>
+              <h3 className="mt-2 text-lg font-semibold text-forest">{t.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.scope}</p>
+            </li>
+          ))}
+          <li className="card-hover rounded-sm border border-border bg-card p-6">
+            <span className="text-xs font-semibold uppercase  text-primary">
+              {fr ? "Thèmes transversaux" : "Cross-cutting themes"}
+            </span>
+            <div className="mt-3 flex flex-wrap gap-2">
+              {crossCutting.map((c) => (
+                <span key={c} className="rounded-sm bg-secondary px-3 py-1 text-sm font-medium">
+                  {c}
+                </span>
+              ))}
+            </div>
+          </li>
+        </ul>
       </Section>
 
       <Section
