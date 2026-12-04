@@ -1,8 +1,11 @@
-import verticalAsset from "@/assets/actcd-logo-vertical.jpg.asset.json";
+import verticalAssetUrl from "@/assets/actcd-logo-vertical.jpg?url";
+const verticalAsset = { url: verticalAssetUrl };
 const vertical = verticalAsset.url;
-import horizontalAsset from "@/assets/actcd-logo-horizontal.png.asset.json";
+import horizontalAssetUrl from "@/assets/actcd-logo-horizontal.png?url";
+const horizontalAsset = { url: horizontalAssetUrl };
 const horizontal = horizontalAsset.url;
-import reverseAsset from "@/assets/actcd-logo-horizontal-reverse.png.asset.json";
+import reverseAssetUrl from "@/assets/actcd-logo-horizontal-reverse.png?url";
+const reverseAsset = { url: reverseAssetUrl };
 const reverse = reverseAsset.url;
 
 /**

@@ -1,8 +1,11 @@
-import heroImgAsset from "@/assets/dancers-omanyee.jpg.asset.json";
+import heroImgAssetUrl from "@/assets/dancers-omanyee.jpg?url";
+const heroImgAsset = { url: heroImgAssetUrl };
 const heroImg = heroImgAsset.url;
-import themeImgAsset from "@/assets/panel-session.jpg.asset.json";
+import themeImgAssetUrl from "@/assets/panel-session.jpg?url";
+const themeImgAsset = { url: themeImgAssetUrl };
 const themeImg = themeImgAsset.url;
-import objectivesImgAsset from "@/assets/africa-tobacco-day-2e-44-of-50.jpg.asset.json";
+import objectivesImgAssetUrl from "@/assets/africa-tobacco-day-2e-44-of-50.jpg?url";
+const objectivesImgAsset = { url: objectivesImgAssetUrl };
 const objectivesImg = objectivesImgAsset.url;
 import { CalendarDays, Globe, Languages, MapPin } from "lucide-react";
 import { createFileRoute } from "@tanstack/react-router";

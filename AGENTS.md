@@ -35,4 +35,4 @@ use the editor.
 
 - Keep shared typography, colour roles and corner radii in `src/styles.css`; this keeps conference pages visually consistent.
 - Keep the original conference content and bilingual state in shared modules, and render the shared header and footer in the root layout; this preserves one coherent navigation and translation contract.
-- Import original media and documents through project-scoped asset pointers; source-project pointers cannot be reused across origins.
+- Import media and documents as real files in `src/assets` via `?url` imports, not `.asset.json` CDN pointers; pointer URLs only resolve on Lovable hosting, so images broke on other dev servers and hosts.

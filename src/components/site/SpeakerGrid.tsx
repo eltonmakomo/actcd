@@ -1,12 +1,16 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import sp1Asset from "@/assets/speaker-1.jpg.asset.json";
+import sp1AssetUrl from "@/assets/speaker-1.jpg?url";
+const sp1Asset = { url: sp1AssetUrl };
 const sp1 = sp1Asset.url;
-import sp2Asset from "@/assets/speaker-2.jpg.asset.json";
+import sp2AssetUrl from "@/assets/speaker-2.jpg?url";
+const sp2Asset = { url: sp2AssetUrl };
 const sp2 = sp2Asset.url;
-import sp3Asset from "@/assets/speaker-3.jpg.asset.json";
+import sp3AssetUrl from "@/assets/speaker-3.jpg?url";
+const sp3Asset = { url: sp3AssetUrl };
 const sp3 = sp3Asset.url;
-import sp4Asset from "@/assets/speaker-4.jpg.asset.json";
+import sp4AssetUrl from "@/assets/speaker-4.jpg?url";
+const sp4Asset = { url: sp4AssetUrl };
 const sp4 = sp4Asset.url;
 import {
   Dialog,

@@ -1,14 +1,20 @@
-import acbfLogoAsset from "@/assets/partners/acbf.png.asset.json";
+import acbfLogoAssetUrl from "@/assets/partners/acbf.png?url";
+const acbfLogoAsset = { url: acbfLogoAssetUrl };
 const acbfLogo = acbfLogoAsset.url;
-import africacdcLogoAsset from "@/assets/partners/africacdc.png.asset.json";
+import africacdcLogoAssetUrl from "@/assets/partners/africacdc.png?url";
+const africacdcLogoAsset = { url: africacdcLogoAssetUrl };
 const africacdcLogo = africacdcLogoAsset.url;
-import aucLogoAsset from "@/assets/partners/auc.png.asset.json";
+import aucLogoAssetUrl from "@/assets/partners/auc.png?url";
+const aucLogoAsset = { url: aucLogoAssetUrl };
 const aucLogo = aucLogoAsset.url;
-import mohKenyaLogoAsset from "@/assets/partners/mohkenya.png.asset.json";
+import mohKenyaLogoAssetUrl from "@/assets/partners/mohkenya.png?url";
+const mohKenyaLogoAsset = { url: mohKenyaLogoAssetUrl };
 const mohKenyaLogo = mohKenyaLogoAsset.url;
-import fctcLogoAsset from "@/assets/partners/fctc.png.asset.json";
+import fctcLogoAssetUrl from "@/assets/partners/fctc.png?url";
+const fctcLogoAsset = { url: fctcLogoAssetUrl };
 const fctcLogo = fctcLogoAsset.url;
-import whoafroLogoAsset from "@/assets/partners/whoafro.png.asset.json";
+import whoafroLogoAssetUrl from "@/assets/partners/whoafro.png?url";
+const whoafroLogoAsset = { url: whoafroLogoAssetUrl };
 const whoafroLogo = whoafroLogoAsset.url;
 
 export const EVENT = {

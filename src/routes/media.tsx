@@ -1,12 +1,18 @@
 import { Button } from "@/components/ui/button";
-import heroImgAsset from "@/assets/media-banner.jpg.asset.json";
+import heroImgAssetUrl from "@/assets/media-banner.jpg?url";
+const heroImgAsset = { url: heroImgAssetUrl };
 const heroImg = heroImgAsset.url;
-import featureImgAsset from "@/assets/africa-tobacco-day-2e-18-of-50.jpg.asset.json";
+import featureImgAssetUrl from "@/assets/africa-tobacco-day-2e-18-of-50.jpg?url";
+const featureImgAsset = { url: featureImgAssetUrl };
 const featureImg = featureImgAsset.url;
-import brand from "@/assets/docs/ACTD_Branded_Materials_v19_2nd_ACTD.pdf.asset.json";
-import concept from "@/assets/docs/3rd_ACTD_Concept_Note_-_Abridged.docx.asset.json";
-import rep24 from "@/assets/docs/ACTDC_Report_2024.pdf.asset.json";
-import com24 from "@/assets/docs/Communique_Final_1330hrs_ACTD.docx.asset.json";
+import brandUrl from "@/assets/docs/ACTD_Branded_Materials_v19_2nd_ACTD.pdf?url";
+const brand = { url: brandUrl };
+import conceptUrl from "@/assets/docs/3rd_ACTD_Concept_Note_-_Abridged.docx?url";
+const concept = { url: conceptUrl };
+import rep24Url from "@/assets/docs/ACTDC_Report_2024.pdf?url";
+const rep24 = { url: rep24Url };
+import com24Url from "@/assets/docs/Communique_Final_1330hrs_ACTD.docx?url";
+const com24 = { url: com24Url };
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, Download, Mail, Globe } from "lucide-react";
 import {

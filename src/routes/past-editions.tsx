@@ -1,4 +1,5 @@
-import heroImgAsset from "@/assets/lounge-friends.jpg.asset.json";
+import heroImgAssetUrl from "@/assets/lounge-friends.jpg?url";
+const heroImgAsset = { url: heroImgAssetUrl };
 const heroImg = heroImgAsset.url;
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";

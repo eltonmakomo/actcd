@@ -1,6 +1,8 @@
-import heroImgAsset from "@/assets/nairobi.jpg.asset.json";
+import heroImgAssetUrl from "@/assets/nairobi.jpg?url";
+const heroImgAsset = { url: heroImgAssetUrl };
 const heroImg = heroImgAsset.url;
-import sideImgAsset from "@/assets/evening-guest.jpg.asset.json";
+import sideImgAssetUrl from "@/assets/evening-guest.jpg?url";
+const sideImgAsset = { url: sideImgAssetUrl };
 const sideImg = sideImgAsset.url;
 import { createFileRoute } from "@tanstack/react-router";
 import {
