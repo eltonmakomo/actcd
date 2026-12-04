@@ -16,3 +16,5 @@
 - [x] Replace the grayish background with a lighter beige inspired by the branding yellow; verify in the browser.
 - [x] Remove the background behind the banner logo; verify in the browser.
 - [x] Use the supplied library photograph as the Resource Center banner with the books well framed; checked at desktop, your window size and phone size.
+- [x] Use the supplied dancers photograph as the About page banner with the people well framed; checked at desktop, your window size and phone size.
+- [x] Reduce the overlay on the banners; text readability verified on home, About and Resource Center at desktop, your window size and phone size.

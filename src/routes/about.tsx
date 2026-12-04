@@ -1,4 +1,4 @@
-import heroImgAsset from "@/assets/breakout-session-10.jpg.asset.json";
+import heroImgAsset from "@/assets/dancers-omanyee.jpg.asset.json";
 const heroImg = heroImgAsset.url;
 import themeImgAsset from "@/assets/panel-session.jpg.asset.json";
 const themeImg = themeImgAsset.url;
@@ -68,7 +68,8 @@ function About() {
       <PageHero
         title={fr ? "À propos de la Conférence" : "About the conference"}
         image={heroImg}
-        imgClassName="object-[center_25%] sm:object-[center_15%]"
+        imgClassName="object-[55%_52%] sm:object-[center_52%]"
+        className="about-hero"
       />
 
       <Section id="about">

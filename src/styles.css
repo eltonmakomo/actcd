@@ -89,7 +89,7 @@
   --silver: oklch(0.56 0.015 255);
   --olive: oklch(0.63 0.11 117);
   --cream: oklch(0.962 0.024 83);
-  --photo-scrim: oklch(0.17 0.025 148 / 0.7);
+  --photo-scrim: oklch(0.17 0.025 148 / 0.5);
   --photo-panel: oklch(0.17 0.025 148 / 0.3);
   --radius: 0.25rem;
   --background: oklch(1 0 0);
@@ -359,6 +359,9 @@ main section img[alt]:not(.conference-hero-image) {
   color: var(--forest-foreground);
   background: var(--forest);
 }
+.about-hero {
+  min-height: 460px;
+}
 .page-intro-image {
   position: absolute;
   inset: 0;
@@ -443,7 +446,25 @@ main section img[alt]:not(.conference-hero-image) {
     object-position: 78% 100%;
   }
   .hub-hero > .photo-overlay {
-    background: oklch(0.17 0.025 148 / 0.85);
+    background: oklch(0.17 0.025 148 / 0.65);
+  }
+  .about-hero {
+    min-height: 460px;
+    align-items: flex-start;
+  }
+  .about-hero > .photo-overlay {
+    background: linear-gradient(
+      to bottom,
+      oklch(0.17 0.025 148 / 0.8) 0%,
+      oklch(0.17 0.025 148 / 0.62) 45%,
+      oklch(0.17 0.025 148 / 0.32) 100%
+    );
+  }
+  .about-hero h1 {
+    font-size: 30px;
+  }
+  .about-hero > div {
+    padding-top: 40px;
   }
   .page-intro-gradient {
     min-height: 280px;
