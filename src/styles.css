@@ -88,7 +88,7 @@
   --bronze: oklch(0.52 0.08 55);
   --silver: oklch(0.56 0.015 255);
   --olive: oklch(0.63 0.11 117);
-  --cream: oklch(0.977 0.01 83);
+  --cream: oklch(0.962 0.024 83);
   --photo-scrim: oklch(0.17 0.025 148 / 0.7);
   --photo-panel: oklch(0.17 0.025 148 / 0.3);
   --radius: 0.25rem;
@@ -100,9 +100,9 @@
   --popover-foreground: oklch(0.129 0.042 264.695);
   --primary: oklch(0.526 0.13 148);
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.97 0 0);
+  --secondary: var(--cream);
   --secondary-foreground: oklch(0.24 0 0);
-  --muted: oklch(0.97 0 0);
+  --muted: var(--cream);
   --muted-foreground: oklch(0.49 0 0);
   --accent: oklch(0.757 0.147 83);
   --accent-foreground: oklch(0.24 0 0);
@@ -370,6 +370,37 @@ main section img[alt]:not(.conference-hero-image) {
 .page-intro-photo > .photo-overlay {
   z-index: -1;
 }
+.page-intro-gradient {
+  min-height: 340px;
+  display: flex;
+  align-items: center;
+  color: var(--forest-foreground);
+  background:
+    radial-gradient(
+      55rem 22rem at 88% -12%,
+      color-mix(in oklab, var(--gold) 26%, transparent),
+      transparent 62%
+    ),
+    radial-gradient(
+      40rem 18rem at 8% 110%,
+      color-mix(in oklab, var(--gold) 12%, transparent),
+      transparent 60%
+    ),
+    linear-gradient(
+      120deg,
+      color-mix(in oklab, var(--forest) 72%, black) 0%,
+      var(--forest) 46%,
+      color-mix(in oklab, var(--forest) 88%, white) 100%
+    );
+}
+.page-intro-gradient::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 2px;
+  background: color-mix(in oklab, var(--gold) 65%, transparent);
+}
 .speaker-profile {
   border: 1px solid var(--border);
 }
@@ -403,6 +434,9 @@ main section img[alt]:not(.conference-hero-image) {
   }
   .page-intro-photo {
     min-height: 300px;
+  }
+  .page-intro-gradient {
+    min-height: 280px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -11,3 +11,7 @@
 - [x] Add hover effects to every card surface: lift, border, shadow, gold rules, icon and photo reactions; all reactions verified in the browser.
 - [x] Put borders on every card surface and on the past-editions communiqué points; border widths verified in the browser.
 - [x] Use the supplied Nairobi city photograph as the home page banner image; framing and text contrast checked at desktop, your window size and phone size.
+- [x] Move the Article 5.3 statement to the top of the footer with a polished treatment; verify in the browser.
+- [x] Replace the Speakers page banner photo with a gradient header; verify in the browser.
+- [x] Replace the grayish background with a lighter beige inspired by the branding yellow; verify in the browser.
+- [x] Remove the background behind the banner logo; verify in the browser.

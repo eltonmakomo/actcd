@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { ShieldCheck } from "lucide-react";
 import { Logo } from "./Logo";
 import { ARTICLE_53, ARTICLE_53_FR } from "@/lib/conference";
 import { useLang } from "@/lib/i18n";
@@ -28,10 +29,27 @@ export function Footer() {
 
   return (
       <footer className="relative overflow-hidden bg-forest text-forest-foreground">
+        <div aria-hidden="true" className="h-0.5 w-full bg-gold" />
         <div
           aria-hidden="true"
           className="animate-spin-slow bg-swirl pointer-events-none absolute -right-40 -top-40 size-[34rem] rounded-full opacity-30"
         />
+        <aside
+          aria-label={fr ? "Déclaration Article 5.3" : "Article 5.3 statement"}
+          className="relative border-b border-forest-foreground/15"
+        >
+          <div className="mx-auto max-w-7xl px-5 py-10 md:px-10 md:py-12">
+            <div className="grid gap-3 md:grid-cols-12 md:items-baseline md:gap-10">
+              <h3 className="eyebrow flex items-center gap-2 text-gold md:col-span-3">
+                <ShieldCheck className="size-4" aria-hidden="true" />
+                {fr ? "Article 5.3 de la CCLAT de l’OMS" : "WHO FCTC Article 5.3"}
+              </h3>
+              <p className="max-w-3xl text-sm leading-relaxed text-forest-foreground/85 md:col-span-9 md:text-base">
+                {fr ? ARTICLE_53_FR : ARTICLE_53}
+              </p>
+            </div>
+          </div>
+        </aside>
         <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-20 md:grid-cols-12 md:px-10 md:py-24">
           <div className="md:col-span-4">
             <div className="inline-block">
@@ -106,19 +124,6 @@ export function Footer() {
           </div>
         </div>
         <div className="relative mx-auto max-w-7xl px-5 md:px-10">
-          <aside
-            aria-label={fr ? "Déclaration Article 5.3" : "Article 5.3 statement"}
-            className="border-t border-forest-foreground/20 py-8"
-          >
-            <div className="grid gap-3 border-l-2 border-gold pl-5 md:grid-cols-12 md:gap-8">
-              <h3 className="eyebrow text-forest-foreground md:col-span-3">
-                {fr ? "Article 5.3 de la CCLAT de l’OMS" : "WHO FCTC Article 5.3"}
-              </h3>
-              <p className="max-w-3xl text-sm leading-relaxed text-forest-foreground/85 md:col-span-9">
-                {fr ? ARTICLE_53_FR : ARTICLE_53}
-              </p>
-            </div>
-          </aside>
           <div className="border-t border-forest-foreground/15 py-6">
             <p className="text-xs text-forest-foreground/70">
               © 2027 The African Capacity Building Foundation

@@ -8,20 +8,32 @@ export function PageHero({
   children,
   image,
   imgClassName = "object-top",
+  gradient = false,
 }: {
   title: ReactNode;
   children?: ReactNode;
   image?: string;
   imgClassName?: string;
   minH?: string;
+  gradient?: boolean;
 }) {
   const { fr } = useLang();
   return (
-    <section className={`page-intro ${image ? "page-intro-photo" : ""}`}>
+    <section
+      className={`page-intro ${image ? "page-intro-photo" : ""} ${
+        gradient && !image ? "page-intro-gradient" : ""
+      }`}
+    >
       {image && (
         <img src={image} alt="" aria-hidden className={`page-intro-image ${imgClassName}`} />
       )}
       {image && <div className="photo-overlay absolute inset-0" />}
+      {gradient && !image && (
+        <div
+          aria-hidden
+          className="animate-spin-slow bg-swirl pointer-events-none absolute -left-28 -bottom-36 size-[26rem] rounded-full opacity-20 -z-10"
+        />
+      )}
       <div className="relative mx-auto w-full max-w-7xl px-5 py-16 md:px-10 md:py-20">
         <nav aria-label={fr ? "Fil d'Ariane" : "Breadcrumb"} className="mb-5">
           <ol className="flex flex-wrap items-center gap-2 text-sm">
