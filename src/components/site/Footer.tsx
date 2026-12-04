@@ -39,6 +39,10 @@ export function Footer() {
         </div>
       </aside>
       <footer className="relative overflow-hidden bg-forest text-forest-foreground">
+        <div
+          aria-hidden="true"
+          className="animate-spin-slow bg-swirl pointer-events-none absolute -right-40 -top-40 size-[34rem] rounded-full opacity-30"
+        />
         <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-20 md:grid-cols-12 md:px-10 md:py-24">
           <div className="md:col-span-4">
             <div className="inline-block">

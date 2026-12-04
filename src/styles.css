@@ -149,6 +149,22 @@
   background: var(--photo-panel);
   border: 1px solid color-mix(in oklab, var(--forest-foreground) 30%, transparent);
 }
+@utility bg-swirl {
+  background-image: repeating-conic-gradient(
+    from 0deg at 50% 50%,
+    color-mix(in oklab, var(--olive) 35%, transparent) 0deg 3deg,
+    transparent 3deg 12deg
+  );
+  mask-image: radial-gradient(circle, transparent 28%, black 30%, black 62%, transparent 70%);
+}
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@utility animate-spin-slow {
+  animation: spin-slow 90s linear infinite;
+}
 @utility animate-rise {
   animation: rise 0.6s ease-out both;
 }
