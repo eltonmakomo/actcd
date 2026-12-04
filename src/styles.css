@@ -435,6 +435,16 @@ main section img[alt]:not(.conference-hero-image) {
   .page-intro-photo {
     min-height: 300px;
   }
+  .hub-hero {
+    min-height: 460px;
+    align-items: flex-start;
+  }
+  .hub-hero .page-intro-image {
+    object-position: 78% 100%;
+  }
+  .hub-hero > .photo-overlay {
+    background: oklch(0.17 0.025 148 / 0.85);
+  }
   .page-intro-gradient {
     min-height: 280px;
   }

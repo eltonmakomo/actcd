@@ -15,3 +15,4 @@
 - [x] Replace the Speakers page banner photo with a gradient header; verify in the browser.
 - [x] Replace the grayish background with a lighter beige inspired by the branding yellow; verify in the browser.
 - [x] Remove the background behind the banner logo; verify in the browser.
+- [x] Use the supplied library photograph as the Resource Center banner with the books well framed; checked at desktop, your window size and phone size.

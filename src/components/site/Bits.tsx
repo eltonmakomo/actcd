@@ -9,6 +9,7 @@ export function PageHero({
   image,
   imgClassName = "object-top",
   gradient = false,
+  className = "",
 }: {
   title: ReactNode;
   children?: ReactNode;
@@ -16,13 +17,14 @@ export function PageHero({
   imgClassName?: string;
   minH?: string;
   gradient?: boolean;
+  className?: string;
 }) {
   const { fr } = useLang();
   return (
     <section
       className={`page-intro ${image ? "page-intro-photo" : ""} ${
         gradient && !image ? "page-intro-gradient" : ""
-      }`}
+      } ${className}`}
     >
       {image && (
         <img src={image} alt="" aria-hidden className={`page-intro-image ${imgClassName}`} />

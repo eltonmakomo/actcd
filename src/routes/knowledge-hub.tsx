@@ -8,7 +8,7 @@ import comEn from "@/assets/docs/Communique_Final_1330hrs_ACTD.docx.asset.json";
 import comFr from "@/assets/docs/Communique_Final_1330hrs_ACTD_french.docx.asset.json";
 import rep21 from "@/assets/docs/Conference_Report_Final_Version_14_Feb_2022_1st_ACTD_ONLINE.docx.asset.json";
 import post from "@/assets/docs/2nd_ACTD_Post-Assessment_Report_rev1.docx.asset.json";
-import heroImgAsset from "@/assets/plenary.jpg.asset.json";
+import heroImgAsset from "@/assets/books-library.jpg.asset.json";
 const heroImg = heroImgAsset.url;
 import { createFileRoute } from "@tanstack/react-router";
 import { Download, FileText } from "lucide-react";
@@ -140,7 +140,8 @@ function Hub() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-[center_70%]"
+        imgClassName="object-[78%_80%]"
+        className="hub-hero"
         title={fr ? "Centre de ressources" : "Resource Center"}
       />
       <Section
