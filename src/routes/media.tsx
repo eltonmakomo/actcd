@@ -214,7 +214,7 @@ function Media() {
             : "Apply for official press access to the 3rd ACTCD. Complete the form below to request media accreditation."}
         </p>
 
-        <form onSubmit={sendAcc} className="mt-10 rounded-sm bg-muted p-6 shadow-none md:p-10">
+        <form onSubmit={sendAcc} className="mt-10 rounded-sm border border-border bg-muted p-6 md:p-10">
           <div className="grid gap-5 md:grid-cols-2">
             <Field
               label={fr ? "Nom complet *" : "Full name *"}
@@ -364,7 +364,7 @@ function Media() {
         title={fr ? "Soumettre votre couverture" : "Submit your coverage"}
         className="border-t border-border/60"
       >
-        <form onSubmit={sendCov} className="rounded-sm bg-muted p-6 shadow-none md:p-10">
+        <form onSubmit={sendCov} className="rounded-sm border border-border bg-muted p-6 md:p-10">
           <div className="grid gap-5 md:grid-cols-2">
             <Field
               label={fr ? "Nom complet *" : "Full name *"}

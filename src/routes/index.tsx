@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarDays, Download, MapPin } from "lucide-react";
 import { Countdown } from "@/components/site/Countdown";
-import heroAsset from "@/assets/home-banner.jpg.asset.json";
+import heroAsset from "@/assets/nairobi-city.jpg.asset.json";
 const hero = heroAsset.url;
 import delegatesAsset from "@/assets/delegates-banner.jpg.asset.json";
 import plenaryAsset from "@/assets/plenary.jpg.asset.json";
@@ -130,8 +130,8 @@ function Home() {
           src={hero}
           alt={
             fr
-              ? "Plants de tabac cultivés en rangées avec des serres en arrière-plan"
-              : "Tobacco plants growing in rows with greenhouses in the background"
+              ? "Vue aérienne de Nairobi au crépuscule, immeubles et rues illuminés"
+              : "Aerial view of Nairobi at dusk, with illuminated buildings and streets"
           }
           className="conference-hero-image"
           fetchPriority="high"
@@ -245,7 +245,7 @@ function Home() {
       >
         <div className="grid gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3">
           {tracks.map((t) => (
-            <article key={t.n} className="track-card border-t border-border pt-6">
+            <article key={t.n} className="track-card rounded-sm border border-border bg-card p-6">
               <p className="eyebrow text-primary">
                 {fr ? "Piste" : "Track"} 0{t.n}
               </p>
@@ -275,7 +275,7 @@ function Home() {
           {agenda.map((d) => (
             <div
               key={d.day}
-              className="rounded-sm bg-card p-6 card-hover lg:p-7"
+              className="rounded-sm border border-border bg-card p-6 card-hover lg:p-7"
             >
               <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
                 <h3 className="text-2xl font-bold text-primary">{d.day}</h3>

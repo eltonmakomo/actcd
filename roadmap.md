@@ -9,3 +9,5 @@
 - [x] Give the desktop and mobile header a frosted-glass blur treatment; visually verified top, scrolled and mobile-open states.
 - [x] Restore the original Lovable design's slowly rotating footer swirl; rotation verified on desktop and mobile, with reduced-motion disablement confirmed.
 - [x] Add hover effects to every card surface: lift, border, shadow, gold rules, icon and photo reactions; all reactions verified in the browser.
+- [x] Put borders on every card surface and on the past-editions communiqué points; border widths verified in the browser.
+- [x] Use the supplied Nairobi city photograph as the home page banner image; framing and text contrast checked at desktop, your window size and phone size.
