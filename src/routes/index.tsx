@@ -10,6 +10,21 @@ const delegatesAsset = { url: delegatesAssetUrl };
 import plenaryAssetUrl from "@/assets/plenary.jpg?url";
 const plenaryAsset = { url: plenaryAssetUrl };
 const plenary = plenaryAsset.url;
+import edition2021Url from "@/assets/delegates-laptops.jpg?url";
+import edition2024Url from "@/assets/edition-2024.jpg?url";
+
+const editionImages: Record<string, { url: string; alt: string; altFr: string }> = {
+  "2021": {
+    url: edition2021Url,
+    alt: "Delegates participating in the virtual first ACTCD edition",
+    altFr: "Délégués participant à la première édition virtuelle de l’ACTCD",
+  },
+  "2024": {
+    url: edition2024Url,
+    alt: "Three delegates at the second ACTCD edition in Accra",
+    altFr: "Trois délégués à la deuxième édition de l’ACTCD à Accra",
+  },
+};
 import conceptNoteUrl from "@/assets/docs/3rd_ACTD_Concept_Note_-_Abridged.docx?url";
 const conceptNote = { url: conceptNoteUrl };
 import gokLogoAssetUrl from "@/assets/partners/government-of-kenya.png?url";
@@ -309,42 +324,67 @@ function Home() {
       </Section>
 
       {/* Past editions */}
-      <Section title={fr ? "Éditions passées" : "Past editions"}>
-        <div className="grid gap-5 md:grid-cols-3">
-          {editions.map((e) => (
-            <div
-              key={e.year}
-              className="group relative overflow-hidden rounded-sm border border-border bg-card p-7 card-hover"
-            >
-              <div className="card-rule absolute inset-x-0 top-0 h-1 bg-primary" />
-              <span className="text-5xl font-bold text-primary">{e.year}</span>
-              <h3 className="mt-3 font-semibold">{e.title}</h3>
-              <p className="text-sm text-muted-foreground">{e.dates}</p>
-              <p className="mt-4 text-sm italic text-foreground/80">“{e.theme}”</p>
-            </div>
-          ))}
-        </div>
-        <div className="mt-6 flex justify-end">
-          <Link
-            to="/past-editions"
-            className="inline-flex items-center gap-2 font-semibold text-primary"
-          >
-            {fr ? "Voir les éditions passées" : "View past editions"}{" "}
-            <ArrowRight className="size-4" />
-          </Link>
-        </div>
-      </Section>
-
-      <section className="stats-band border-y-4 border-accent bg-forest py-16 text-forest-foreground md:py-20">
+      <section aria-labelledby="past-editions-heading" className="border-y border-border bg-secondary/35 py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-10">
-          <p className="eyebrow text-accent">{fr ? "L'ACTCD en chiffres" : "ACTCD in numbers"}</p>
-          <div className="mt-9 grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4 md:gap-8">
+          <div className="grid items-center gap-4 border-b border-border pb-8 md:grid-cols-[1fr_auto_1fr]">
+            <p className="eyebrow text-primary md:order-1">
+              06 / {fr ? "Notre histoire" : "Our history"}
+            </p>
+            <h2 id="past-editions-heading" className="text-4xl font-bold leading-tight tracking-tight md:order-2 md:text-5xl">
+              {fr ? "Éditions passées" : "Past editions"}
+            </h2>
+            <Link
+              to="/past-editions"
+              className="inline-flex w-fit items-center gap-3 border-b border-primary/60 pb-1 text-sm font-semibold text-primary md:order-3 md:justify-self-end"
+            >
+              {fr ? "Voir les éditions passées" : "View past editions"}
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
+          <div>
+            {editions.filter((e) => e.year !== "2027").map((e, index) => {
+              const image = editionImages[e.year];
+              if (!image) return null;
+              return (
+                <article key={e.year} className="grid items-center gap-7 border-b border-border py-10 last:border-b-0 md:grid-cols-2 md:gap-14 md:py-12">
+                  <figure className={`group overflow-hidden ${index % 2 ? "md:order-2" : ""}`}>
+                    <img
+                      src={image.url}
+                      alt={fr ? image.altFr : image.alt}
+                      loading="lazy"
+                      className="aspect-[16/9] w-full object-cover card-zoom"
+                    />
+                  </figure>
+                  <div className={index % 2 ? "md:order-1" : ""}>
+                    <p className="text-6xl font-medium leading-none tracking-tight text-primary md:text-[88px]">{e.year}</p>
+                    <h3 className="mt-5 text-xl font-bold">{e.title}</h3>
+                    <p className="mt-1 text-sm text-muted-foreground">{e.dates}</p>
+                    <blockquote className="mt-6 border-l border-bronze pl-5 text-base leading-relaxed text-foreground/85">
+                      “{e.theme}”
+                    </blockquote>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="numbers-heading" className="border-b border-border bg-secondary/45 py-14 md:py-16">
+        <div className="mx-auto max-w-7xl px-5 md:px-10">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <p id="numbers-heading" className="eyebrow text-primary">
+              02 / {fr ? "L’ACTCD en chiffres" : "ACTCD in numbers"}
+            </p>
+            <p className="eyebrow text-primary">2021 — 2024 — 2027</p>
+          </div>
+          <div className="mt-9 grid grid-cols-2 border-y border-border md:grid-cols-4">
             {impact.map((n) => (
               <div key={n.label} className="impact-stat">
-                <p className="text-[49px] font-bold leading-none text-gold md:text-[65px]">
+                <p className="whitespace-nowrap text-[54px] font-medium leading-none tracking-tight text-primary sm:text-[64px] md:text-[68px] lg:text-[88px]">
                   <CountUp value={n.figure} />
                 </p>
-                <p className="mt-3 max-w-48 text-base leading-snug text-forest-foreground/85 md:text-lg">
+                <p className="mt-5 text-sm font-semibold leading-snug text-foreground md:text-base">
                   {n.label}
                 </p>
               </div>

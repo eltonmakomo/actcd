@@ -24,3 +24,4 @@
 - [x] Put the Article 5.3 disclaimer on a white band at the top of the footer and swap the thin rule above it with the gold rule below; verified on desktop and phone.
 - [x] Give the line below the Article 5.3 statement a different colour from the one above it; olive green applied and verified on desktop and phone, final colour awaiting the client.
 - [x] Restrict subtle gradients to solid green/gold backgrounds; restore flat white cards, beige sections, statistic text, photo overlays and glass header; verified at desktop, 642px and phone sizes.
+- [x] Apply the supplied screenshot styles to the home statistics, Past editions and Article 5.3 statement; verified desktop, 642px, phone and French layouts, with all nine route checks passing.

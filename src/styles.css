@@ -341,12 +341,23 @@ main section img[alt]:not(.conference-hero-image) {
   border-color: var(--accent);
   background-color: var(--secondary);
 }
-.stats-band {
-  background-image: var(--grad-forest);
-}
 .impact-stat {
-  padding-left: 20px;
-  border-left: 1px solid color-mix(in oklab, var(--forest-foreground) 28%, transparent);
+  min-width: 0;
+  padding: 32px 24px;
+}
+.impact-stat + .impact-stat {
+  border-left: 1px solid var(--border);
+}
+@media (max-width: 767px) {
+  .impact-stat {
+    padding: 26px 16px;
+  }
+  .impact-stat:nth-child(odd) {
+    border-left: 0;
+  }
+  .impact-stat:nth-child(n + 3) {
+    border-top: 1px solid var(--border);
+  }
 }
 .media-stat {
   background: var(--media-panel);

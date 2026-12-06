@@ -35,15 +35,20 @@ export function Footer() {
         />
         <aside
           aria-label={fr ? "Déclaration Article 5.3" : "Article 5.3 statement"}
-          className="relative border-t border-border bg-card text-card-foreground"
+          className="relative border-t-4 border-primary bg-secondary text-foreground"
         >
-          <div className="mx-auto max-w-7xl px-5 py-10 md:px-10 md:py-12">
-            <div className="grid gap-3 md:grid-cols-12 md:items-baseline md:gap-10">
-              <h3 className="eyebrow flex items-center gap-2 text-gold md:col-span-3">
-                <ShieldCheck className="size-4" aria-hidden="true" />
-                {fr ? "Article 5.3 de la CCLAT de l’OMS" : "WHO FCTC Article 5.3"}
-              </h3>
-              <p className="max-w-3xl text-sm leading-relaxed text-foreground/80 md:col-span-9 md:text-base">
+          <div className="mx-auto max-w-7xl px-5 py-9 md:px-10 md:py-11">
+            <div className="grid items-center gap-7 md:grid-cols-2 md:gap-12">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+                <span aria-hidden="true" className="text-6xl font-medium leading-none tracking-tight text-primary md:text-7xl">
+                  5.3
+                </span>
+                <ShieldCheck className="size-8 shrink-0 text-primary" aria-hidden="true" />
+                <h3 className="text-lg font-bold md:text-xl">
+                  {fr ? "Article 5.3 de la CCLAT de l’OMS" : "WHO FCTC Article 5.3"}
+                </h3>
+              </div>
+              <p className="max-w-2xl border-border text-base leading-relaxed text-foreground/75 md:border-l md:pl-10">
                 {fr ? ARTICLE_53_FR : ARTICLE_53}
               </p>
             </div>
