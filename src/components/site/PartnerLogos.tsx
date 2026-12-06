@@ -14,7 +14,7 @@ export function PartnerLogos({
       {PARTNERS.map((p) => (
         <div
           key={p.short}
-          className={`group flex items-center justify-center rounded-sm border border-border bg-card p-6 card-hover ${padded ? "" : "p-4"}`}
+          className={`group partner-tile flex items-center justify-center rounded-sm bg-card p-6 card-hover ${padded ? "" : "p-4"}`}
         >
           <img
             src={p.logo}

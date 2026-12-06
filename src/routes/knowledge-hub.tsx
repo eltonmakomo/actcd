@@ -20,7 +20,7 @@ import rep21Url from "@/assets/docs/Conference_Report_Final_Version_14_Feb_2022_
 const rep21 = { url: rep21Url };
 import postUrl from "@/assets/docs/2nd_ACTD_Post-Assessment_Report_rev1.docx?url";
 const post = { url: postUrl };
-import heroImgAssetUrl from "@/assets/books-library.jpg?url";
+import heroImgAssetUrl from "@/assets/resources-audience.jpg?url";
 const heroImgAsset = { url: heroImgAssetUrl };
 const heroImg = heroImgAsset.url;
 import { createFileRoute } from "@tanstack/react-router";
@@ -153,7 +153,7 @@ function Hub() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-[78%_80%]"
+        imgClassName="object-[center_1%]"
         className="hub-hero"
         title={fr ? "Centre de ressources" : "Resource Center"}
       />

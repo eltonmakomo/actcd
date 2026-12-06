@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarDays, Download, MapPin } from "lucide-react";
 import { Countdown } from "@/components/site/Countdown";
-import heroAssetUrl from "@/assets/nairobi-city.jpg?url";
+import heroAssetUrl from "@/assets/home-children.jpg?url";
 const heroAsset = { url: heroAssetUrl };
 const hero = heroAsset.url;
 import delegatesAssetUrl from "@/assets/delegates-banner.jpg?url";
@@ -153,8 +153,8 @@ function Home() {
           src={hero}
           alt={
             fr
-              ? "Vue aérienne de Nairobi au crépuscule, immeubles et rues illuminés"
-              : "Aerial view of Nairobi at dusk, with illuminated buildings and streets"
+              ? "Groupe d'enfants souriants rassemblés dehors, palmiers et ciel bleu derrière eux"
+              : "Group of smiling children gathered outdoors, palm fronds and blue sky behind them"
           }
           className="conference-hero-image"
           fetchPriority="high"

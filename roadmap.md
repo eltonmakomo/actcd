@@ -35,3 +35,5 @@
 - [x] Put the brand green behind the text on the speaker cards, capped with a lime rule; checked on home and the speakers page at desktop, the preview width, phone and in French.
 - [x] Use the uploaded World No Tobacco Day group photo as the About page banner, framed so all five faces stay visible on desktop, the 642px preview and a phone, in English and French
 - [x] Use the supplied conference-hall photograph as the Program page banner, with the title at the bottom on phones so no face is covered; checked on desktop, your window size and phone, in English and French.
+- [x] Use the supplied children photograph as the home page banner: all faces in frame on desktop, the two front children whole on the phone, and the two front children whole at the 642px preview width where two background children are trimmed at the right edge.
+- [x] Give the partner logo tiles a soft drop shadow instead of an outline; verified on desktop and phone.
