@@ -273,7 +273,7 @@ function Home() {
                 key={t.n}
                 className={cn(
                   "track-card rounded-sm border border-border bg-card p-6",
-                  wide && "md:col-span-2 lg:col-span-2",
+                  wide && "md:col-span-2 lg:col-span-2 lg:grid lg:content-center",
                 )}
               >
                 <div
