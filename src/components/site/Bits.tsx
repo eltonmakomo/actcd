@@ -48,7 +48,7 @@ export function PageHero({
             <li aria-current="page">{title}</li>
           </ol>
         </nav>
-        <h1 className="max-w-3xl text-4xl font-semibold leading-tight md:text-5xl">{title}</h1>
+        <h1 className="max-w-3xl text-4xl font-bold leading-tight md:text-5xl">{title}</h1>
         {children}
       </div>
     </section>
@@ -78,7 +78,7 @@ export function Section({
         )}
         {title && (
           <h2
-            className={`mt-2 max-w-3xl text-3xl font-semibold leading-tight md:text-4xl ${center ? "mx-auto text-center" : ""}`}
+            className={`mt-2 max-w-3xl text-3xl font-bold leading-tight md:text-4xl ${center ? "mx-auto text-center" : ""}`}
           >
             {title}
           </h2>

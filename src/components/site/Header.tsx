@@ -59,7 +59,7 @@ export function Header() {
             <Globe />
             {fr ? "EN" : "FR"}
           </Button>
-          <Button asChild variant="conference" size="lg">
+          <Button asChild variant="gold" size="lg">
             <a
               href={`mailto:comms@theacbf.org?subject=${encodeURIComponent(fr ? "Inscription — ACTCD 2027" : "Registration — ACTCD 2027")}`}
             >

@@ -281,8 +281,9 @@ function Home() {
           {agenda.map((d) => (
             <div
               key={d.day}
-              className="rounded-sm border border-border bg-card p-6 card-hover lg:p-7"
+              className="relative overflow-hidden rounded-sm border border-border bg-card p-6 card-hover lg:p-7"
             >
+              <div className="card-rule absolute inset-x-0 top-0 h-1 bg-accent" />
               <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
                 <h3 className="text-2xl font-bold text-primary">{d.day}</h3>
                 <p className="text-xs text-muted-foreground lg:text-sm">{d.date}</p>
@@ -334,16 +335,18 @@ function Home() {
         </div>
       </Section>
 
-      <section className="border-y border-border bg-muted py-12 md:py-16">
+      <section className="stats-band border-y-4 border-accent bg-forest py-16 text-forest-foreground md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-10">
-          <p className="eyebrow text-primary">{fr ? "L'ACTCD en chiffres" : "ACTCD in numbers"}</p>
-          <div className="mt-7 grid grid-cols-2 gap-8 md:grid-cols-4">
+          <p className="eyebrow text-accent">{fr ? "L'ACTCD en chiffres" : "ACTCD in numbers"}</p>
+          <div className="mt-9 grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4 md:gap-8">
             {impact.map((n) => (
-              <div key={n.label}>
-                <p className="text-4xl font-semibold text-primary">
+              <div key={n.label} className="impact-stat">
+                <p className="text-[49px] font-bold leading-none text-accent md:text-[65px]">
                   <CountUp value={n.figure} />
                 </p>
-                <p className="mt-1 text-base text-muted-foreground">{n.label}</p>
+                <p className="mt-3 max-w-48 text-base leading-snug text-forest-foreground/85 md:text-lg">
+                  {n.label}
+                </p>
               </div>
             ))}
           </div>

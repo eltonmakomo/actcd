@@ -91,6 +91,7 @@
   --cream: oklch(0.962 0.024 83);
   --photo-scrim: oklch(0.17 0.025 148 / 0.5);
   --photo-panel: oklch(0.17 0.025 148 / 0.3);
+  --media-panel: oklch(0.24 0.055 148 / 0.82);
   --radius: 0.25rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.24 0 0);
@@ -127,20 +128,24 @@
 }
 
 @theme {
-  --text-lg: 1.125rem;
-  --text-xl: 1.25rem;
-  --text-2xl: 1.5rem;
-  --text-3xl: 1.875rem;
-  --text-4xl: 2.25rem;
-  --text-5xl: 2.875rem;
-  --text-6xl: 3.25rem;
+  /* ATTS uses 16px body copy and 48px hero headings; the conference scale is 1px larger. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.3125rem;
+  --text-2xl: 1.5625rem;
+  --text-3xl: 1.9375rem;
+  --text-4xl: 2.3125rem;
+  --text-5xl: 3.0625rem;
+  --text-6xl: 3.3125rem;
 }
 
 @utility eyebrow {
-  font-size: 0.75rem;
-  font-weight: 600;
+  font-size: 0.8125rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0;
+  letter-spacing: 0.055em;
 }
 @utility photo-overlay {
   background: var(--photo-scrim);
@@ -281,11 +286,24 @@ main section img[alt]:not(.conference-hero-image) {
   transform: scale(1.04);
 }
 .track-card {
-  transition: transform 0.35s ease, border-color 0.35s ease;
+  position: relative;
+  border-top: 3px solid var(--accent);
+  transition: transform 0.35s ease, border-color 0.35s ease, background-color 0.35s ease;
 }
 .track-card:hover {
   transform: translateY(-4px);
   border-color: var(--accent);
+  background: var(--secondary);
+}
+.impact-stat {
+  padding-left: 20px;
+  border-left: 1px solid color-mix(in oklab, var(--forest-foreground) 28%, transparent);
+}
+.media-stat {
+  background: var(--media-panel);
+  border: 1px solid color-mix(in oklab, var(--forest-foreground) 38%, transparent);
+  border-left: 3px solid var(--accent);
+  box-shadow: 0 16px 32px -24px color-mix(in oklab, var(--foreground) 70%, transparent);
 }
 /* The rise entrance must not keep its final transform, or the hover lift is blocked. */
 .card-hover.animate-rise {
@@ -319,32 +337,30 @@ main section img[alt]:not(.conference-hero-image) {
   padding-block: 64px;
 }
 .hero-title {
-  max-width: 860px;
-  font-size: 46px;
-  font-weight: 600;
-  line-height: 1.15;
+  max-width: 900px;
+  font-size: 49px;
+  font-weight: 700;
+  line-height: 1.12;
 }
 .hero-theme {
-  max-width: 760px;
-  font-size: 23px;
-  font-weight: 500;
-  line-height: 1.4;
+  max-width: 960px;
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.3;
   color: var(--gold);
 }
 .hero-edition {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
+  width: fit-content;
   margin-bottom: 22px;
-  font-size: 13px;
-  font-weight: 600;
-  text-transform: uppercase;
-}
-.hero-edition::before {
-  content: "";
-  width: 30px;
-  height: 2px;
+  padding: 8px 12px;
   background: var(--gold);
+  color: var(--accent-foreground);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 .page-intro {
   position: relative;
@@ -440,10 +456,10 @@ main section img[alt]:not(.conference-hero-image) {
     padding-block: 44px;
   }
   .hero-title {
-    font-size: 32px;
+    font-size: 36px;
   }
   .hero-theme {
-    font-size: 20px;
+    font-size: 24px;
   }
   .page-intro-photo {
     min-height: 300px;
@@ -471,7 +487,7 @@ main section img[alt]:not(.conference-hero-image) {
     );
   }
   .about-hero h1 {
-    font-size: 30px;
+    font-size: 32px;
   }
   .about-hero > div {
     padding-top: 40px;
@@ -535,6 +551,7 @@ main section img[alt]:not(.conference-hero-image) {
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
+    font-size: 17px;
     line-height: 1.6;
     letter-spacing: 0;
   }

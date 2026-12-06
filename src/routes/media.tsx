@@ -24,6 +24,7 @@ import {
   type SelectHTMLAttributes,
 } from "react";
 import { PageHero, Section } from "@/components/site/Bits";
+import { CountUp } from "@/components/site/CountUp";
 import { ARTICLE_53, ARTICLE_53_FR, HOME_IMPACT, HOME_IMPACT_FR } from "@/lib/conference";
 import { useLang } from "@/lib/i18n";
 
@@ -94,7 +95,7 @@ function Field({ label, ...rest }: { label: string } & InputHTMLAttributes<HTMLI
       <span className="text-sm font-semibold text-foreground">{label}</span>
       <input
         {...rest}
-        className="mt-2 w-full rounded-sm border border-input bg-card px-4 py-3 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
+        className="mt-2 w-full rounded-sm border border-input bg-card px-4 py-3 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
       />
     </label>
   );
@@ -106,7 +107,7 @@ function Choice({ label, ...rest }: { label: string } & SelectHTMLAttributes<HTM
       <span className="text-sm font-semibold text-foreground">{label}</span>
       <select
         {...rest}
-        className="mt-2 w-full rounded-sm border border-input bg-card px-4 py-3 text-sm outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
+        className="mt-2 w-full rounded-sm border border-input bg-card px-4 py-3 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
       />
     </label>
   );
@@ -180,11 +181,13 @@ function Media() {
         minH="min-h-[780px]"
         title={fr ? "Médias" : "Media"}
       >
-        <dl className="mt-8 grid w-full gap-3 sm:max-w-[40%] lg:max-w-[600px] lg:grid-cols-3">
+        <dl className="mt-8 grid w-full gap-4 sm:max-w-[70%] lg:max-w-[680px] lg:grid-cols-3">
           {impact.map((i) => (
-            <div key={i.label} className="photo-panel rounded-sm p-4">
-              <dd className="text-2xl font-bold text-accent">{i.figure}</dd>
-              <dt className="mt-1 text-xs text-forest-foreground/85">{i.label}</dt>
+            <div key={i.label} className="photo-panel media-stat rounded-sm p-5">
+              <dd className="text-[42px] font-bold leading-none text-accent md:text-[49px]">
+                <CountUp value={i.figure} />
+              </dd>
+              <dt className="mt-3 text-sm leading-snug text-forest-foreground">{i.label}</dt>
             </div>
           ))}
         </dl>

@@ -19,3 +19,5 @@
 - [x] Use the supplied dancers photograph as the About page banner with the people well framed; checked at desktop, your window size and phone size.
 - [x] Reduce the overlay on the banners; text readability verified on home, About and Resource Center at desktop, your window size and phone size.
 - [x] Make the About page Event details panel sticky while its column scrolls, keeping the original sides and layout untouched; pin and readability verified on desktop and mobile.
+- [x] Match or exceed ATTS typography, strengthen its use of brand colour, enlarge the statistics, and make the Media banner number cards less transparent; browser measurements confirm 17px body copy, 49px hero headings, 65px home statistics, 49px Media figures and 82% opaque cards.
+- [x] Give the overall home page a more distinctive, polished visual impact than ATTS without changing its content or layout structure; gold edition badge and calls to action, accented cards and a forest-green statistics band verified on desktop and mobile.
