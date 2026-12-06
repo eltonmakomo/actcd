@@ -27,3 +27,4 @@
 - [x] Apply the supplied screenshot styles to the home statistics, Past editions and Article 5.3 statement; verified desktop, 642px, phone and French layouts, with all nine route checks passing.
 - [x] Make the two panels inside the wide Track 05 card equal width and vertically centred; measured 348px each with balanced top/bottom space.
 - [x] Make Track 04 and Track 05 equal in width (six-column grid: three equal cards on top, two equal cards below); verified at 1280, 1000, 642 and 390.
+- [x] Fill the empty area below the About ACTCD narrative with an official 2027 theme highlight, without moving either column; verified in English and French at desktop and tablet widths.

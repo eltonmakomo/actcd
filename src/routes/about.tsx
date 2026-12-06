@@ -174,6 +174,14 @@ function About() {
                 </>
               )}
             </div>
+            <blockquote className="mt-8 border-l-2 border-accent bg-secondary/40 px-6 py-6">
+              <p className="eyebrow text-primary">
+                {fr ? "Thème de l'édition 2027" : "The 2027 edition theme"}
+              </p>
+              <p className="mt-3 text-xl font-semibold leading-snug text-forest">
+                “{ev.theme}”
+              </p>
+            </blockquote>
           </div>
         </div>
         <ul className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
