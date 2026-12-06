@@ -76,7 +76,9 @@ function Home() {
   const { fr } = useLang();
   const ev = fr ? EVENT_FR : EVENT;
   const tracks = fr ? TRACKS_FR : TRACKS;
-  const impact = fr ? HOME_IMPACT_FR : HOME_IMPACT;
+  const impact = (fr ? HOME_IMPACT_FR : HOME_IMPACT).filter(
+    (item) => item.figure !== "3rd" && item.figure !== "3e",
+  );
   const editions = fr ? PAST_EDITIONS_FR : PAST_EDITIONS;
 
   const agenda = fr
@@ -193,8 +195,25 @@ function Home() {
               </a>
             </Button>
           </div>
-          <div className="mt-9 max-w-sm">
-            <Countdown compact />
+          <div className="mt-9 grid items-end gap-5 xl:max-w-[1100px] xl:grid-cols-[minmax(0,1fr)_340px]">
+            <dl
+              aria-label={fr ? "L’ACTCD en chiffres" : "ACTCD in numbers"}
+              className="grid gap-4 sm:grid-cols-3"
+            >
+              {impact.map((item) => (
+                <div key={item.label} className="photo-panel media-stat rounded-sm p-5">
+                  <dd className="text-[42px] font-bold leading-none text-lime md:text-[49px]">
+                    <CountUp value={item.figure} />
+                  </dd>
+                  <dt className="mt-3 text-sm leading-snug text-forest-foreground">
+                    {item.label}
+                  </dt>
+                </div>
+              ))}
+            </dl>
+            <div className="max-w-sm xl:max-w-none">
+              <Countdown compact />
+            </div>
           </div>
         </div>
       </section>
@@ -398,29 +417,6 @@ function Home() {
                 </article>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="numbers-heading" className="border-b border-border bg-secondary/45 py-14 md:py-16">
-        <div className="mx-auto max-w-7xl px-5 md:px-10">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <p id="numbers-heading" className="eyebrow text-primary">
-              02 / {fr ? "L’ACTCD en chiffres" : "ACTCD in numbers"}
-            </p>
-            <p className="eyebrow text-primary">2021 — 2024 — 2027</p>
-          </div>
-          <div className="mt-9 grid grid-cols-2 border-y border-border md:grid-cols-4">
-            {impact.map((n) => (
-              <div key={n.label} className="impact-stat">
-                <p className="whitespace-nowrap text-[54px] font-medium leading-none tracking-tight text-primary sm:text-[64px] md:text-[68px] lg:text-[88px]">
-                  <CountUp value={n.figure} />
-                </p>
-                <p className="mt-5 text-sm font-semibold leading-snug text-foreground md:text-base">
-                  {n.label}
-                </p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
