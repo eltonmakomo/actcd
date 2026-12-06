@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarDays, Download, MapPin } from "lucide-react";
 import { Countdown } from "@/components/site/Countdown";
@@ -265,15 +266,39 @@ function Home() {
         className="border-t border-border"
       >
         <div className="grid gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3">
-          {tracks.map((t) => (
-            <article key={t.n} className="track-card rounded-sm border border-border bg-card p-6">
-              <p className="eyebrow text-primary">
-                {fr ? "Piste" : "Track"} 0{t.n}
-              </p>
-              <h3 className="mt-3 text-xl font-semibold">{t.title}</h3>
-              <p className="mt-3 text-base leading-relaxed text-muted-foreground">{t.scope}</p>
-            </article>
-          ))}
+          {tracks.map((t, i) => {
+            const wide = i === tracks.length - 1;
+            return (
+              <article
+                key={t.n}
+                className={cn(
+                  "track-card rounded-sm border border-border bg-card p-6",
+                  wide && "md:col-span-2 lg:col-span-2",
+                )}
+              >
+                <div
+                  className={
+                    wide ? "lg:grid lg:grid-cols-[1fr_1.15fr] lg:items-center lg:gap-10" : undefined
+                  }
+                >
+                  <div>
+                    <p className="eyebrow text-primary">
+                      {fr ? "Piste" : "Track"} 0{t.n}
+                    </p>
+                    <h3 className="mt-3 text-xl font-semibold">{t.title}</h3>
+                  </div>
+                  <p
+                    className={cn(
+                      "mt-3 text-base leading-relaxed text-muted-foreground",
+                      wide && "lg:mt-0",
+                    )}
+                  >
+                    {t.scope}
+                  </p>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </Section>
 
