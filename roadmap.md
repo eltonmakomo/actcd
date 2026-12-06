@@ -33,3 +33,4 @@
 - [x] Give every track card its own hover colour — border, top rule, label and a faint wash — across the About grid, home tracks and programme rows; six distinct hues verified in the browser.
 - [x] Put a pale tint of each card's own colour behind the text on the track cards, deepening on hover; checked on home at the preview width, About at desktop and phone, and the programme rows.
 - [x] Put the brand green behind the text on the speaker cards, capped with a lime rule; checked on home and the speakers page at desktop, the preview width, phone and in French.
+- [x] Use the uploaded World No Tobacco Day group photo as the About page banner, framed so all five faces stay visible on desktop, the 642px preview and a phone, in English and French
