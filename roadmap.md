@@ -37,3 +37,4 @@
 - [x] Use the supplied conference-hall photograph as the Program page banner, with the title at the bottom on phones so no face is covered; checked on desktop, your window size and phone, in English and French.
 - [x] Use the supplied children photograph as the home page banner: all faces in frame on desktop, the two front children whole on the phone, and the two front children whole at the 642px preview width where two background children are trimmed at the right edge.
 - [x] Give the partner logo tiles a soft drop shadow instead of an outline; verified on desktop and phone.
+- [x] Separate the Past editions and ACTCD in Numbers sections, which had almost the same colour: Past editions now sits on a pale lime tint, the numbers band stays cream; verified on desktop and the preview width.
