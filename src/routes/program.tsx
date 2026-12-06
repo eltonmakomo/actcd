@@ -145,7 +145,7 @@ function Program() {
                 key={it}
                 className="group relative mb-4 rounded-sm border border-border bg-card p-5 shadow-none animate-rise card-hover"
               >
-                <span className="card-dot absolute -left-[2.6rem] top-6 size-4 rounded-sm border-4 border-background bg-accent" />
+                <span className="card-dot absolute -left-[2.6rem] top-6 size-4 rounded-sm border-4 border-background bg-lime-deep" />
                 <span className="font-medium">{it}</span>
               </li>
             ))}
@@ -241,7 +241,7 @@ function Program() {
             <div className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
           </figure>
           <div className="flex flex-col gap-8">
-            <p className="border-l-4 border-accent pl-5 text-xl font-semibold leading-snug md:text-2xl">
+            <p className="border-l-4 border-lime-deep pl-5 text-xl font-semibold leading-snug md:text-2xl">
               {sideEvents[0]}
             </p>
             <ul className="grid gap-4 sm:grid-cols-3">
@@ -264,7 +264,7 @@ function Program() {
                     data-reveal
                     className="card-hover rounded-sm border border-border bg-card p-5"
                   >
-                    <span className="card-icon flex size-10 items-center justify-center rounded-sm bg-accent/15 text-primary">
+                    <span className="card-icon flex size-10 items-center justify-center rounded-sm bg-lime-soft text-primary">
                       <I className="size-5" />
                     </span>
                     <p className="mt-4 font-semibold">{label as string}</p>

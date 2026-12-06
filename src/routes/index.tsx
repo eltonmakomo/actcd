@@ -178,7 +178,7 @@ function Home() {
             </span>
           </div>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Button asChild variant="gold" size="lg">
+            <Button asChild variant="lime" size="lg">
               <a
                 href={`mailto:comms@theacbf.org?subject=${encodeURIComponent(fr ? "Inscription — ACTCD 2027" : "Registration — ACTCD 2027")}`}
               >
@@ -330,7 +330,7 @@ function Home() {
               key={d.day}
               className="relative overflow-hidden rounded-sm border border-border bg-card p-6 card-hover lg:p-7"
             >
-              <div className="card-rule absolute inset-x-0 top-0 h-1 bg-accent" />
+              <div className="card-rule absolute inset-x-0 top-0 h-1 bg-lime-deep" />
               <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
                 <h3 className="text-2xl font-bold text-primary">{d.day}</h3>
                 <p className="text-xs text-muted-foreground lg:text-sm">{d.date}</p>
@@ -443,7 +443,7 @@ function Home() {
         <div className="join-scrim absolute inset-0 -z-10" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-5 md:px-10 lg:grid-cols-[1fr_auto]">
           <div>
-            <p className="eyebrow text-accent">
+            <p className="eyebrow text-lime-soft">
               {fr ? "Conférence à venir · Hybride" : "Upcoming conference · Hybrid"}
             </p>
             <h2 id="join-heading" className="mt-3 text-3xl font-semibold md:text-4xl">
@@ -475,7 +475,7 @@ function Home() {
               </div>
             </dl>
           </div>
-          <Button asChild variant="gold" size="lg" className="justify-self-start">
+          <Button asChild variant="lime" size="lg" className="justify-self-start">
             <a
               href={`mailto:comms@theacbf.org?subject=${encodeURIComponent(fr ? "Inscription — ACTCD 2027" : "Registration — ACTCD 2027")}`}
             >

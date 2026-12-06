@@ -184,7 +184,7 @@ function Media() {
         <dl className="mt-8 grid w-full gap-4 sm:max-w-[70%] lg:max-w-[680px] lg:grid-cols-3">
           {impact.map((i) => (
             <div key={i.label} className="photo-panel media-stat rounded-sm p-5">
-              <dd className="text-[42px] font-bold leading-none text-gold md:text-[49px]">
+              <dd className="text-[42px] font-bold leading-none text-lime md:text-[49px]">
                 <CountUp value={i.figure} />
               </dd>
               <dt className="mt-3 text-sm leading-snug text-forest-foreground">{i.label}</dt>
@@ -195,13 +195,13 @@ function Media() {
         <div className="mt-6 flex flex-wrap items-center gap-2.5">
           <a
             href="#accreditation"
-            className="whitespace-normal rounded-sm bg-accent btn-gold px-6 py-3 text-sm font-semibold text-accent-foreground transition hover:opacity-90"
+            className="whitespace-normal rounded-sm bg-lime btn-lime px-6 py-3 text-sm font-semibold text-lime-foreground transition hover:opacity-90"
           >
             {fr ? "Demander une accréditation" : "Apply for accreditation"}
           </a>
           <a
             href="#feature"
-            className="whitespace-normal rounded-sm border border-accent/50 px-6 py-3 text-sm font-semibold text-forest-foreground transition hover:bg-accent/10"
+            className="whitespace-normal rounded-sm border border-lime/50 px-6 py-3 text-sm font-semibold text-forest-foreground transition hover:bg-lime/10"
           >
             {fr ? "Demander un reportage" : "Request a feature"}
           </a>

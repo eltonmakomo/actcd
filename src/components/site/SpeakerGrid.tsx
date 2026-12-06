@@ -124,7 +124,7 @@ export function SpeakerGrid() {
                 <p className="eyebrow text-primary">{s.role}</p>
                 <DialogTitle className="mt-2 text-2xl font-bold">{s.name}</DialogTitle>
                 <p className="text-sm text-muted-foreground">{s.org}</p>
-                <div className="mt-4 h-1 w-12 rounded-sm bg-accent" />
+                <div className="mt-4 h-1 w-12 rounded-sm bg-lime-deep" />
                 <DialogDescription className="mt-4 text-base leading-relaxed text-foreground/80">
                   {s.bio}
                 </DialogDescription>

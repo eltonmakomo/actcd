@@ -78,7 +78,7 @@ function About() {
       <Section id="about">
         <div className="grid gap-14 lg:grid-cols-2">
           <div>
-            <h2 className="border-l-4 border-accent pl-4 text-2xl font-bold text-forest md:text-3xl">
+            <h2 className="border-l-4 border-lime-deep pl-4 text-2xl font-bold text-forest md:text-3xl">
               {fr ? "Détails de l'événement" : "Event details"}
             </h2>
             <ul className="mt-8 divide-y divide-border">
@@ -113,7 +113,7 @@ function About() {
             </figure>
           </div>
           <div className="about-sticky lg:self-start">
-            <h2 className="border-l-4 border-accent pl-4 text-2xl font-bold text-forest md:text-3xl">
+            <h2 className="border-l-4 border-lime-deep pl-4 text-2xl font-bold text-forest md:text-3xl">
               {fr ? "À propos de l'ACTCD" : "About ACTCD"}
             </h2>
             <div className="mt-8 space-y-5 leading-relaxed text-foreground/80">
@@ -174,7 +174,7 @@ function About() {
                 </>
               )}
             </div>
-            <blockquote className="mt-8 border-l-2 border-accent bg-secondary/40 px-6 py-6">
+            <blockquote className="mt-8 border-l-2 border-lime-deep bg-secondary/40 px-6 py-6">
               <p className="eyebrow text-primary">
                 {fr ? "Thème de l'édition 2027" : "The 2027 edition theme"}
               </p>

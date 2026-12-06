@@ -49,6 +49,7 @@ export function PageHero({
           </ol>
         </nav>
         <h1 className="max-w-3xl text-4xl font-bold leading-tight md:text-5xl">{title}</h1>
+        <span aria-hidden className="mt-5 block h-1 w-16 bg-lime" />
         {children}
       </div>
     </section>

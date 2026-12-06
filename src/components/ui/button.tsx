@@ -13,12 +13,12 @@ const buttonVariants = cva(
         conference: "border border-primary bg-primary btn-forest text-primary-foreground",
         photo:
           "border border-forest-foreground/60 bg-transparent text-forest-foreground hover:bg-forest-foreground/10",
-        gold: "border border-accent bg-accent btn-gold text-accent-foreground",
+        lime: "border border-lime-deep bg-lime btn-lime text-lime-foreground",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
-          "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground",
+          "border border-input bg-background shadow-sm hover:bg-lime-soft hover:text-lime-foreground",
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
-        ghost: "hover:bg-accent hover:text-accent-foreground",
+        ghost: "hover:bg-lime-soft hover:text-lime-foreground",
         link: "text-primary underline-offset-4 hover:underline",
       },
       size: {

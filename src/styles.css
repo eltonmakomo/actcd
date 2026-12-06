@@ -33,7 +33,10 @@
   --font-display: "Source Sans 3", Arial, sans-serif;
   --color-forest: var(--forest);
   --color-forest-foreground: var(--forest-foreground);
-  --color-gold: var(--gold);
+  --color-lime: var(--lime);
+  --color-lime-deep: var(--lime-deep);
+  --color-lime-soft: var(--lime-soft);
+  --color-lime-foreground: var(--lime-foreground);
   --color-bronze: var(--bronze);
   --color-silver: var(--silver);
   --color-olive: var(--olive);
@@ -84,7 +87,15 @@
 :root {
   --forest: oklch(0.526 0.13 148);
   --forest-foreground: oklch(1 0 0);
-  --gold: oklch(0.757 0.147 83);
+  /*
+   * Lime accent, inspired by the reference site's chartreuse. The bright shade is for
+   * dark forest surfaces and fills; the deep shade carries text and hairlines on white
+   * or beige, where the bright one would read too faint.
+   */
+  --lime: oklch(0.855 0.185 132);
+  --lime-deep: oklch(0.68 0.17 134);
+  --lime-soft: oklch(0.955 0.06 130);
+  --lime-foreground: oklch(0.28 0.07 150);
   --bronze: oklch(0.52 0.08 55);
   --silver: oklch(0.56 0.015 255);
   --olive: oklch(0.63 0.11 117);
@@ -102,13 +113,18 @@
     var(--forest) 52%,
     color-mix(in oklab, var(--forest) 92%, white) 100%
   );
-  --grad-gold: linear-gradient(
+  --grad-lime: linear-gradient(
     140deg,
-    color-mix(in oklab, var(--gold) 82%, white) 0%,
-    var(--gold) 48%,
-    color-mix(in oklab, var(--gold) 74%, var(--bronze)) 100%
+    color-mix(in oklab, var(--lime) 80%, white) 0%,
+    var(--lime) 46%,
+    color-mix(in oklab, var(--lime) 70%, var(--lime-deep)) 100%
   );
-  --grad-brand: linear-gradient(90deg, var(--gold) 0%, var(--olive) 48%, var(--forest) 100%);
+  --grad-brand: linear-gradient(
+    90deg,
+    var(--lime) 0%,
+    var(--lime-deep) 48%,
+    var(--forest) 100%
+  );
   --radius: 0.25rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.24 0 0);
@@ -122,8 +138,8 @@
   --secondary-foreground: oklch(0.24 0 0);
   --muted: var(--cream);
   --muted-foreground: oklch(0.49 0 0);
-  --accent: oklch(0.757 0.147 83);
-  --accent-foreground: oklch(0.24 0 0);
+  --accent: var(--lime);
+  --accent-foreground: var(--lime-foreground);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(0.9 0 0);
@@ -175,8 +191,8 @@
 @utility bg-grad-forest {
   background-image: var(--grad-forest);
 }
-@utility bg-grad-gold {
-  background-image: var(--grad-gold);
+@utility bg-grad-lime {
+  background-image: var(--grad-lime);
 }
 @utility bg-grad-brand {
   background-image: var(--grad-brand);
@@ -279,13 +295,13 @@ main section img[alt]:not(.conference-hero-image) {
   box-shadow: var(--shadow-lift);
 }
 /* Gradient buttons: a brand wash over the flat fill, with a smooth hover. */
-.btn-gold {
-  background-image: var(--grad-gold);
+.btn-lime {
+  background-image: var(--grad-lime);
   transition:
     filter 0.2s ease,
     opacity 0.2s ease;
 }
-.btn-gold:hover {
+.btn-lime:hover {
   filter: brightness(0.95);
 }
 .btn-forest {
@@ -314,7 +330,7 @@ main section img[alt]:not(.conference-hero-image) {
 }
 .card-hover:hover .card-rule,
 .card-hover:focus-within .card-rule {
-  background-color: var(--accent);
+  background-color: var(--lime-deep);
 }
 .card-dot {
   transition: transform 0.35s ease, background-color 0.35s ease;
@@ -333,12 +349,12 @@ main section img[alt]:not(.conference-hero-image) {
 }
 .track-card {
   position: relative;
-  border-top: 3px solid var(--accent);
+  border-top: 3px solid var(--lime-deep);
   transition: transform 0.35s ease, border-color 0.35s ease, background-color 0.35s ease;
 }
 .track-card:hover {
   transform: translateY(-4px);
-  border-color: var(--accent);
+  border-color: var(--lime-deep);
   background-color: var(--secondary);
 }
 .impact-stat {
@@ -362,7 +378,7 @@ main section img[alt]:not(.conference-hero-image) {
 .media-stat {
   background: var(--media-panel);
   border: 1px solid color-mix(in oklab, var(--forest-foreground) 38%, transparent);
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--lime);
   box-shadow: 0 16px 32px -24px color-mix(in oklab, var(--foreground) 70%, transparent);
 }
 /* The rise entrance must not keep its final transform, or the hover lift is blocked. */
@@ -407,7 +423,7 @@ main section img[alt]:not(.conference-hero-image) {
   font-size: 31px;
   font-weight: 700;
   line-height: 1.3;
-  color: var(--gold);
+  color: var(--lime-soft);
 }
 .hero-edition {
   display: inline-flex;
@@ -415,9 +431,9 @@ main section img[alt]:not(.conference-hero-image) {
   width: fit-content;
   margin-bottom: 22px;
   padding: 8px 12px;
-  background: var(--gold);
-  background-image: var(--grad-gold);
-  color: var(--accent-foreground);
+  background: var(--lime);
+  background-image: var(--grad-lime);
+  color: var(--lime-foreground);
   font-size: 14px;
   font-weight: 700;
   text-transform: uppercase;
@@ -468,12 +484,12 @@ main section img[alt]:not(.conference-hero-image) {
   background:
     radial-gradient(
       55rem 22rem at 88% -12%,
-      color-mix(in oklab, var(--gold) 26%, transparent),
+      color-mix(in oklab, var(--lime) 26%, transparent),
       transparent 62%
     ),
     radial-gradient(
       40rem 18rem at 8% 110%,
-      color-mix(in oklab, var(--gold) 12%, transparent),
+      color-mix(in oklab, var(--lime) 12%, transparent),
       transparent 60%
     ),
     linear-gradient(
@@ -489,7 +505,7 @@ main section img[alt]:not(.conference-hero-image) {
   inset-inline: 0;
   bottom: 0;
   height: 2px;
-  background: color-mix(in oklab, var(--gold) 65%, transparent);
+  background: color-mix(in oklab, var(--lime) 65%, transparent);
 }
 .speaker-profile {
   border: 1px solid var(--border);
