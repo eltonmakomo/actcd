@@ -325,9 +325,14 @@ main section img[alt]:not(.conference-hero-image) {
 .card-accent:focus-within::before {
   transform: scaleX(1);
 }
+/* The surface the text sits on carries a pale wash of the card's own hue. */
+.card-accent,
+.track-card {
+  background-color: color-mix(in oklab, var(--card-accent, var(--primary)) 10%, var(--card));
+}
 .card-accent:hover,
 .card-accent:focus-within {
-  background-color: color-mix(in oklab, var(--card-accent, var(--primary)) 6%, var(--card));
+  background-color: color-mix(in oklab, var(--card-accent, var(--primary)) 16%, var(--card));
 }
 .card-label {
   transition: color 0.35s ease;
@@ -397,7 +402,7 @@ main section img[alt]:not(.conference-hero-image) {
 .track-card:hover {
   transform: translateY(-4px);
   border-color: var(--card-accent, var(--lime-deep));
-  background-color: color-mix(in oklab, var(--card-accent, var(--lime-deep)) 6%, var(--card));
+  background-color: color-mix(in oklab, var(--card-accent, var(--lime-deep)) 16%, var(--card));
 }
 .track-card:hover .card-label {
   color: var(--card-accent, var(--primary));
