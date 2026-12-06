@@ -407,6 +407,11 @@ main section img[alt]:not(.conference-hero-image) {
 .track-card:hover .card-label {
   color: var(--card-accent, var(--primary));
 }
+/* The speaker cards' text panel wears the brand green, capped with a lime rule. */
+.speaker-panel {
+  background-image: var(--grad-forest);
+  border-top: 3px solid var(--lime-deep);
+}
 .impact-stat {
   min-width: 0;
   padding: 32px 24px;

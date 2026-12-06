@@ -104,11 +104,12 @@ export function SpeakerGrid() {
                 height={1024}
                 className="aspect-[4/5] w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]"
               />
-              <div className="p-5">
-                <p className="font-semibold">{s.name}</p>
-                <p className="text-sm text-muted-foreground">{s.role}</p>
-                <p className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                  {fr ? "Voir le profil" : "View profile"} <ArrowRight className="size-3.5" />
+              <div className="speaker-panel p-5">
+                <p className="font-semibold text-forest-foreground">{s.name}</p>
+                <p className="text-sm text-forest-foreground/75">{s.role}</p>
+                <p className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-lime-soft">
+                  {fr ? "Voir le profil" : "View profile"}{" "}
+                  <ArrowRight className="size-3.5 transition-transform duration-300 group-hover:translate-x-1" />
                 </p>
               </div>
             </Button>
