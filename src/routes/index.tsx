@@ -358,7 +358,7 @@ function Home() {
       </Section>
 
       {/* Past editions */}
-      <section aria-labelledby="past-editions-heading" className="border-y border-border bg-secondary/35 py-16 md:py-20">
+      <section aria-labelledby="past-editions-heading" className="border-y border-border bg-lime-soft py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-10">
           <div className="grid items-center gap-4 border-b border-border pb-8 md:grid-cols-[1fr_auto_1fr]">
             <p className="eyebrow text-primary md:order-1">
