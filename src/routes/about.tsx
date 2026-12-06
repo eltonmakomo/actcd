@@ -21,6 +21,7 @@ import {
   TRACKS_FR,
 } from "@/lib/conference";
 import { useLang } from "@/lib/i18n";
+import { trackAccent } from "@/lib/accents";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -185,17 +186,24 @@ function About() {
           </div>
         </div>
         <ul className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {tracks.map((t) => (
-            <li key={t.n} className="rounded-sm border border-border bg-card p-6 card-hover">
-              <span className="text-xs font-semibold uppercase  text-primary">
+          {tracks.map((t, i) => (
+            <li
+              key={t.n}
+              style={trackAccent(i)}
+              className="card-accent card-hover rounded-sm border border-border bg-card p-6"
+            >
+              <span className="card-label text-xs font-semibold uppercase  text-primary">
                 {fr ? `Piste ${t.n}` : `Track ${t.n}`}
               </span>
               <h3 className="mt-2 text-lg font-semibold text-forest">{t.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.scope}</p>
             </li>
           ))}
-          <li className="card-hover rounded-sm border border-border bg-card p-6">
-            <span className="text-xs font-semibold uppercase  text-primary">
+          <li
+            style={trackAccent(tracks.length)}
+            className="card-accent card-hover rounded-sm border border-border bg-card p-6"
+          >
+            <span className="card-label text-xs font-semibold uppercase  text-primary">
               {fr ? "Thèmes transversaux" : "Cross-cutting themes"}
             </span>
             <div className="mt-3 flex flex-wrap gap-2">

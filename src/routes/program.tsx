@@ -17,6 +17,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { PageHero, Section } from "@/components/site/Bits";
 import { CROSS_CUTTING, CROSS_CUTTING_FR, TRACKS, TRACKS_FR } from "@/lib/conference";
+import { trackAccent } from "@/lib/accents";
 import { useLang } from "@/lib/i18n";
 
 export const Route = createFileRoute("/program")({
@@ -202,13 +203,14 @@ function Program() {
         }
       >
         <div className="space-y-4">
-          {tracks.map((t) => (
+          {tracks.map((t, i) => (
             <article
               id={`track-${t.n}`}
               key={t.n}
-              className="scroll-mt-28 grid gap-4 rounded-sm border border-border bg-card p-7 card-hover md:grid-cols-[6rem_1fr]"
+              style={trackAccent(i)}
+              className="card-accent scroll-mt-28 grid gap-4 rounded-sm border border-border bg-card p-7 card-hover md:grid-cols-[6rem_1fr]"
             >
-              <span className="text-5xl font-bold text-primary">0{t.n}</span>
+              <span className="card-label text-5xl font-bold text-primary">0{t.n}</span>
               <div>
                 <h3 className="text-xl font-semibold">{t.title}</h3>
                 <p className="mt-2 text-muted-foreground">{t.scope}</p>

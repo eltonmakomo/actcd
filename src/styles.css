@@ -100,6 +100,14 @@
   --silver: oklch(0.56 0.015 255);
   --olive: oklch(0.63 0.11 117);
   --cream: oklch(0.962 0.024 83);
+  /*
+   * Per-card hover accents: six distinct hues, none of them yellow or gold,
+   * so each track card reacts in its own colour.
+   */
+  --accent-teal: oklch(0.56 0.09 185);
+  --accent-slate: oklch(0.5 0.08 250);
+  --accent-clay: oklch(0.56 0.11 45);
+  --accent-wine: oklch(0.47 0.11 25);
   --photo-scrim: oklch(0.17 0.025 148 / 0.5);
   --photo-panel: oklch(0.17 0.025 148 / 0.3);
   --media-panel: oklch(0.24 0.055 148 / 0.82);
@@ -291,8 +299,42 @@ main section img[alt]:not(.conference-hero-image) {
 .card-hover:hover,
 .card-hover:focus-within {
   transform: translateY(-4px);
-  border-color: color-mix(in oklab, var(--primary) 55%, var(--border));
+  border-color: color-mix(in oklab, var(--card-accent, var(--primary)) 60%, var(--border));
   box-shadow: var(--shadow-lift);
+}
+/*
+ * Per-card accent: a card carrying --card-accent reacts in its own hue.
+ * A top rule sweeps in, the surface takes a faint wash, and the label
+ * marked card-label picks up the colour.
+ */
+.card-accent {
+  position: relative;
+}
+.card-accent::before {
+  content: "";
+  position: absolute;
+  inset-inline: -1px;
+  top: -1px;
+  height: 3px;
+  background: var(--card-accent, var(--primary));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
+}
+.card-accent:hover::before,
+.card-accent:focus-within::before {
+  transform: scaleX(1);
+}
+.card-accent:hover,
+.card-accent:focus-within {
+  background-color: color-mix(in oklab, var(--card-accent, var(--primary)) 6%, var(--card));
+}
+.card-label {
+  transition: color 0.35s ease;
+}
+.card-accent:hover .card-label,
+.card-accent:focus-within .card-label {
+  color: var(--card-accent, var(--primary));
 }
 /* Gradient buttons: a brand wash over the flat fill, with a smooth hover. */
 .btn-lime {
@@ -354,8 +396,11 @@ main section img[alt]:not(.conference-hero-image) {
 }
 .track-card:hover {
   transform: translateY(-4px);
-  border-color: var(--lime-deep);
-  background-color: var(--secondary);
+  border-color: var(--card-accent, var(--lime-deep));
+  background-color: color-mix(in oklab, var(--card-accent, var(--lime-deep)) 6%, var(--card));
+}
+.track-card:hover .card-label {
+  color: var(--card-accent, var(--primary));
 }
 .impact-stat {
   min-width: 0;

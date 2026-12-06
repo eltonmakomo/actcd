@@ -49,6 +49,7 @@ import {
   TRACKS_FR,
 } from "@/lib/conference";
 import { useLang } from "@/lib/i18n";
+import { trackAccent } from "@/lib/accents";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -277,6 +278,7 @@ function Home() {
             return (
               <article
                 key={t.n}
+                style={trackAccent(i)}
                 className={cn(
                   "track-card rounded-sm border border-border bg-card p-6",
                   span,
@@ -289,7 +291,7 @@ function Home() {
                   }
                 >
                   <div>
-                    <p className="eyebrow text-primary">
+                    <p className="eyebrow card-label text-primary">
                       {fr ? "Piste" : "Track"} 0{t.n}
                     </p>
                     <h3 className="mt-3 text-xl font-semibold">{t.title}</h3>

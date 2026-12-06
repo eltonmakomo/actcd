@@ -30,3 +30,4 @@
 - [x] Fill the empty area below the About ACTCD narrative with an official 2027 theme highlight, without moving either column; verified in English and French at desktop and tablet widths.
 - [x] Replace the yellow/gold accent with a lime green drawn from the ATTS reference: lime badge, hero theme, statistic figures, rules and calls to action, deeper grass lime for hairlines on white, forest header button; verified on every page in English, French and on a phone.
 - [x] Apply the supplied translucent green card style to the banner countdown, and restore all four impact statistics to their original beige section; verified desktop, tablet, phone and French layouts.
+- [x] Give every track card its own hover colour — border, top rule, label and a faint wash — across the About grid, home tracks and programme rows; six distinct hues verified in the browser.
