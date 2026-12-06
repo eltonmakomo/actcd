@@ -39,19 +39,22 @@ export function Countdown({ compact = false }: { compact?: boolean }) {
     [Math.floor((diff % 6e4) / 1e3), labels[3] ?? "Seconds"],
   ];
   return (
-    <div className={`grid grid-cols-4 text-center ${compact ? "gap-2.5" : "gap-3"}`}>
+    <div
+      aria-label={fr ? "Compte à rebours de la conférence" : "Conference countdown"}
+      className={`grid grid-cols-4 ${compact ? "gap-2.5 sm:gap-4" : "gap-3 text-center"}`}
+    >
       {units.map(([v, l]) => (
         <div
           key={l}
-          className={`photo-panel rounded-sm ${compact ? "px-2.5 py-3 md:px-3.5 md:py-4" : "px-3 py-4"}`}
+          className={`photo-panel rounded-sm ${compact ? "media-stat min-w-0 px-2.5 py-4 sm:p-5" : "px-3 py-4"}`}
         >
           <div
-            className={`font-bold tabular-nums ${compact ? "text-2xl md:text-4xl" : "text-3xl md:text-4xl"}`}
+            className={`font-bold leading-none tabular-nums ${compact ? "text-[32px] text-lime sm:text-[42px] md:text-[49px]" : "text-3xl md:text-4xl"}`}
           >
             {now === null ? "—" : String(Math.round(v * p)).padStart(2, "0")}
           </div>
           <div
-            className={`eyebrow mt-1 text-forest-foreground/75 ${compact ? "text-[0.72rem] md:text-[0.8rem]" : "text-[0.75rem]"}`}
+            className={compact ? "mt-3 text-xs leading-snug text-forest-foreground sm:text-sm" : "eyebrow mt-1 text-[0.75rem] text-forest-foreground/75"}
           >
             {l}
           </div>
