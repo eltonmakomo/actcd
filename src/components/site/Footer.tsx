@@ -49,7 +49,7 @@ export function Footer() {
             </div>
           </div>
         </aside>
-        <div aria-hidden="true" className="h-0.5 w-full bg-gold" />
+        <div aria-hidden="true" className="h-0.5 w-full bg-olive" />
         <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-20 md:grid-cols-12 md:px-10 md:py-24">
           <div className="md:col-span-4">
             <div className="inline-block">
