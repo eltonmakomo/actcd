@@ -265,20 +265,27 @@ function Home() {
         title={fr ? "Thèmes et priorités" : "Themes and focus areas"}
         className="border-t border-border"
       >
-        <div className="grid gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-x-10 gap-y-8 md:grid-cols-6 lg:grid-cols-6">
           {tracks.map((t, i) => {
             const wide = i === tracks.length - 1;
+            const span =
+              i === 2
+                ? "md:col-span-6 lg:col-span-2"
+                : i <= 1
+                  ? "md:col-span-3 lg:col-span-2"
+                  : "md:col-span-3 lg:col-span-3";
             return (
               <article
                 key={t.n}
                 className={cn(
                   "track-card rounded-sm border border-border bg-card p-6",
-                  wide && "md:col-span-2 lg:col-span-2 lg:grid lg:content-center",
+                  span,
+                  wide && "lg:grid lg:content-center",
                 )}
               >
                 <div
                   className={
-                    wide ? "lg:grid lg:grid-cols-2 lg:items-center lg:gap-10" : undefined
+                    wide ? "lg:grid lg:grid-cols-2 lg:items-center lg:gap-8" : undefined
                   }
                 >
                   <div>

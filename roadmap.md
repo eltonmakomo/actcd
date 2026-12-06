@@ -26,3 +26,4 @@
 - [x] Restrict subtle gradients to solid green/gold backgrounds; restore flat white cards, beige sections, statistic text, photo overlays and glass header; verified at desktop, 642px and phone sizes.
 - [x] Apply the supplied screenshot styles to the home statistics, Past editions and Article 5.3 statement; verified desktop, 642px, phone and French layouts, with all nine route checks passing.
 - [x] Make the two panels inside the wide Track 05 card equal width and vertically centred; measured 348px each with balanced top/bottom space.
+- [x] Make Track 04 and Track 05 equal in width (six-column grid: three equal cards on top, two equal cards below); verified at 1280, 1000, 642 and 390.
