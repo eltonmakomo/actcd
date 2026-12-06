@@ -220,7 +220,7 @@ function Home() {
       </section>
 
       {/* About */}
-      <section id="about" className="scroll-mt-24 py-16 md:py-24">
+      <section id="about" className="scroll-mt-24 bg-lime-soft py-16 md:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 md:grid-cols-2 md:px-10 lg:gap-20">
           <div>
             <p className="eyebrow text-primary">
@@ -312,7 +312,7 @@ function Home() {
       </Section>
 
       {/* Speakers */}
-      <Section title={fr ? "Intervenants vedettes" : "Featured Speakers"}>
+      <Section title={fr ? "Intervenants vedettes" : "Featured Speakers"} className="bg-lime-soft">
         <SpeakerGrid />
         <div className="mt-6 flex justify-end">
           <Link
@@ -330,7 +330,7 @@ function Home() {
           {agenda.map((d) => (
             <div
               key={d.day}
-              className="relative overflow-hidden rounded-sm border border-border bg-card p-6 card-hover lg:p-7"
+              className="lime-card relative overflow-hidden rounded-sm border border-border p-6 card-hover lg:p-7"
             >
               <div className="card-rule absolute inset-x-0 top-0 h-1 bg-lime-deep" />
               <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
@@ -428,7 +428,7 @@ function Home() {
       </section>
 
       {/* Partners */}
-      <Section title={fr ? "Nos partenaires" : "Our Partners"}>
+      <Section title={fr ? "Nos partenaires" : "Our Partners"} className="bg-lime-soft">
         <PartnerLogos />
       </Section>
       <section

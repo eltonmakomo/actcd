@@ -50,7 +50,7 @@ function PastEditions() {
           {editions.map((e) => (
             <div
               key={e.year}
-              className="relative overflow-hidden rounded-sm border border-border bg-card p-8 card-hover"
+              className="lime-card relative overflow-hidden rounded-sm border border-border p-8 card-hover"
             >
               <div className="absolute inset-x-0 top-0 h-1 bg-primary" />
               <div className="text-5xl font-bold text-primary">{e.year}</div>
@@ -64,7 +64,7 @@ function PastEditions() {
       </Section>
       <Section
         title={fr ? "Communiqué d'Accra 2024" : "2024 Accra Communiqué"}
-        className="border-t border-border/60"
+        className="border-t border-border/60 bg-lime-soft"
       >
         <ul className="grid gap-3 md:grid-cols-2">
           {resolutions.map((r) => (

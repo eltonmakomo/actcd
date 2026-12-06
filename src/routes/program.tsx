@@ -145,7 +145,7 @@ function Program() {
             {days[active]?.items.map((it) => (
               <li
                 key={it}
-                className="group relative mb-4 rounded-sm border border-border bg-card p-5 shadow-none animate-rise card-hover"
+                className="lime-card group relative mb-4 rounded-sm border border-border p-5 shadow-none animate-rise card-hover"
               >
                 <span className="card-dot absolute -left-[2.6rem] top-6 size-4 rounded-sm border-4 border-background bg-lime-deep" />
                 <span className="font-medium">{it}</span>
@@ -170,7 +170,7 @@ function Program() {
       <Section
         eyebrow={fr ? "Plénières et segments de haut niveau" : "Plenaries and high-level segments"}
         title={fr ? "Là où les engagements se prennent" : "Where commitments are made"}
-        className="border-t border-border/60"
+        className="border-t border-border/60 bg-lime-soft"
       >
         <div className="grid gap-6 md:grid-cols-2">
           <div className="rounded-sm border border-forest-foreground/25 bg-forest bg-grad-forest p-8 text-forest-foreground card-hover">
@@ -227,7 +227,7 @@ function Program() {
       <Section
         id="side-events"
         title={fr ? "Expositions" : "Exhibitions"}
-        className="border-t border-border/60"
+        className="border-t border-border/60 bg-lime-soft"
       >
         <div className="grid gap-8 lg:grid-cols-[5fr_7fr] lg:gap-12">
           <figure className="group relative overflow-hidden rounded-sm">

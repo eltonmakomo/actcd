@@ -39,7 +39,7 @@ function Legal() {
           fr ? "Protégée de l'ingérence de l'industrie" : "Protected from industry interference"
         }
       >
-        <p className="max-w-3xl rounded-sm border border-border border-l-4 border-l-lime-deep bg-card p-6 text-lg font-medium card-hover">
+        <p className="lime-card max-w-3xl rounded-sm border border-border border-l-4 border-l-lime-deep p-6 text-lg font-medium card-hover">
           {fr ? ARTICLE_53_FR : ARTICLE_53}
         </p>
       </Section>
@@ -47,7 +47,7 @@ function Legal() {
         id="privacy"
         eyebrow={fr ? "Politique de confidentialité" : "Privacy policy"}
         title={fr ? "Confidentialité" : "Privacy"}
-        className="border-t border-border/60"
+        className="border-t border-border/60 bg-lime-soft"
       >
         <div className="max-w-3xl space-y-4 text-lg text-foreground/80">
           {fr ? (

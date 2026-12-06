@@ -219,7 +219,7 @@ function About() {
 
       <Section
         id="objectives"
-        className="border-t border-border/60"
+        className="border-t border-border/60 bg-lime-soft"
         eyebrow={fr ? "Objectif général et objectifs" : "Goal and objectives"}
         title={
           fr

@@ -38,3 +38,4 @@
 - [x] Use the supplied children photograph as the home page banner: all faces in frame on desktop, the two front children whole on the phone, and the two front children whole at the 642px preview width where two background children are trimmed at the right edge.
 - [x] Give the partner logo tiles a soft drop shadow instead of an outline; verified on desktop and phone.
 - [x] Separate the Past editions and ACTCD in Numbers sections, which had almost the same colour: Past editions now sits on a pale lime tint, the numbers band stays cream; verified on desktop and the preview width.
+- [x] Spread the pale lime across the site: alternating section backgrounds on home, About, Program, Speakers, Resource Center, Media, Past editions, FAQ and Legal, plus pale-lime card surfaces that carry a soft lift; verified no two adjacent sections share a background, in English and French, at desktop, the preview width and phone, with all nine route checks passing.
