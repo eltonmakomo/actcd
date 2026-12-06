@@ -184,7 +184,7 @@ function Media() {
         <dl className="mt-8 grid w-full gap-4 sm:max-w-[70%] lg:max-w-[680px] lg:grid-cols-3">
           {impact.map((i) => (
             <div key={i.label} className="photo-panel media-stat rounded-sm p-5">
-              <dd className="text-[42px] font-bold leading-none text-accent md:text-[49px]">
+              <dd className="text-[42px] font-bold leading-none text-grad-gold md:text-[49px]">
                 <CountUp value={i.figure} />
               </dd>
               <dt className="mt-3 text-sm leading-snug text-forest-foreground">{i.label}</dt>
@@ -195,7 +195,7 @@ function Media() {
         <div className="mt-6 flex flex-wrap items-center gap-2.5">
           <a
             href="#accreditation"
-            className="whitespace-normal rounded-sm bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground transition hover:opacity-90"
+            className="whitespace-normal rounded-sm bg-accent btn-gold px-6 py-3 text-sm font-semibold text-accent-foreground transition hover:opacity-90"
           >
             {fr ? "Demander une accréditation" : "Apply for accreditation"}
           </a>
@@ -225,7 +225,7 @@ function Media() {
             : "Apply for official press access to the 3rd ACTCD. Complete the form below to request media accreditation."}
         </p>
 
-        <form onSubmit={sendAcc} className="mt-10 rounded-sm border border-border bg-muted p-6 md:p-10">
+        <form onSubmit={sendAcc} className="mt-10 rounded-sm border border-border bg-muted bg-grad-cream p-6 md:p-10">
           <div className="grid gap-5 md:grid-cols-2">
             <Field
               label={fr ? "Nom complet *" : "Full name *"}
@@ -301,7 +301,7 @@ function Media() {
           </p>
           <Button
             type="submit"
-            className="mt-6 inline-flex items-center gap-2 rounded-sm bg-primary px-7 py-3.5 font-semibold text-primary-foreground transition hover:opacity-90"
+            className="mt-6 inline-flex items-center gap-2 rounded-sm bg-primary btn-forest px-7 py-3.5 font-semibold text-primary-foreground transition hover:opacity-90"
           >
             {fr ? "Demander l'accréditation" : "Apply for accreditation"}
             <ArrowRight className="size-4" />
@@ -339,7 +339,7 @@ function Media() {
               ).map((b) => (
                 <li
                   key={b}
-                  className="rounded-sm border border-border bg-card p-4 text-sm font-medium shadow-none"
+                  className="rounded-sm border border-border bg-card bg-grad-cream p-4 text-sm font-medium shadow-none"
                 >
                   {b}
                 </li>
@@ -347,7 +347,7 @@ function Media() {
             </ul>
             <a
               href={`mailto:${COMMS}?subject=${encodeURIComponent(fr ? "Demande de reportage — ACTCD 2027" : "Feature request — ACTCD 2027")}`}
-              className="mt-8 inline-flex items-center gap-2 rounded-sm bg-primary px-7 py-3.5 font-semibold text-primary-foreground transition hover:opacity-90"
+              className="mt-8 inline-flex items-center gap-2 rounded-sm bg-primary btn-forest px-7 py-3.5 font-semibold text-primary-foreground transition hover:opacity-90"
             >
               {fr ? "Demander un reportage" : "Request a feature"}
               <ArrowRight className="size-4" />
@@ -375,7 +375,7 @@ function Media() {
         title={fr ? "Soumettre votre couverture" : "Submit your coverage"}
         className="border-t border-border/60"
       >
-        <form onSubmit={sendCov} className="rounded-sm border border-border bg-muted p-6 md:p-10">
+        <form onSubmit={sendCov} className="rounded-sm border border-border bg-muted bg-grad-cream p-6 md:p-10">
           <div className="grid gap-5 md:grid-cols-2">
             <Field
               label={fr ? "Nom complet *" : "Full name *"}
@@ -409,7 +409,7 @@ function Media() {
           </div>
           <Button
             type="submit"
-            className="mt-6 inline-flex items-center gap-2 rounded-sm bg-primary px-7 py-3.5 font-semibold text-primary-foreground transition hover:opacity-90"
+            className="mt-6 inline-flex items-center gap-2 rounded-sm bg-primary btn-forest px-7 py-3.5 font-semibold text-primary-foreground transition hover:opacity-90"
           >
             {fr ? "Soumettre la couverture" : "Submit coverage"}
             <ArrowRight className="size-4" />
@@ -427,7 +427,7 @@ function Media() {
           {kit.map((d) => (
             <li
               key={d.title}
-              className="group flex items-start gap-4 rounded-sm border border-border bg-card p-6 card-hover"
+              className="group flex items-start gap-4 rounded-sm border border-border bg-card bg-grad-cream p-6 card-hover"
             >
               <span className="card-icon flex size-12 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
                 <Download />
@@ -438,7 +438,7 @@ function Media() {
                 <a
                   href={d.url}
                   download
-                  className="mt-3 inline-flex items-center gap-1 rounded-sm bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground hover:opacity-90"
+                  className="mt-3 inline-flex items-center gap-1 rounded-sm bg-primary btn-forest px-3 py-1 text-xs font-semibold text-primary-foreground hover:opacity-90"
                 >
                   <Download className="size-3" />
                   {fr ? "Télécharger" : "Download"}
@@ -463,7 +463,7 @@ function Media() {
         <div className="mt-8 grid gap-4 sm:grid-cols-2 md:max-w-3xl">
           <a
             href={`mailto:${COMMS}`}
-            className="flex items-center gap-3 rounded-sm border border-border bg-card p-5 card-hover"
+            className="flex items-center gap-3 rounded-sm border border-border bg-card bg-grad-cream p-5 card-hover"
           >
             <span className="card-icon flex size-10 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
               <Mail className="size-4" />
@@ -477,7 +477,7 @@ function Media() {
             href={SITE}
             target="_blank"
             rel="noreferrer"
-            className="flex items-center gap-3 rounded-sm border border-border bg-card p-5 card-hover"
+            className="flex items-center gap-3 rounded-sm border border-border bg-card bg-grad-cream p-5 card-hover"
           >
             <span className="card-icon flex size-10 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
               <Globe className="size-4" />

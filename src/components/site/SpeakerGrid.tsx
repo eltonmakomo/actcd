@@ -104,7 +104,7 @@ export function SpeakerGrid() {
                 height={1024}
                 className="aspect-[4/5] w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]"
               />
-              <div className="p-5">
+              <div className="bg-grad-cream p-5">
                 <p className="font-semibold">{s.name}</p>
                 <p className="text-sm text-muted-foreground">{s.role}</p>
                 <p className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
@@ -124,7 +124,7 @@ export function SpeakerGrid() {
                 <p className="eyebrow text-primary">{s.role}</p>
                 <DialogTitle className="mt-2 text-2xl font-bold">{s.name}</DialogTitle>
                 <p className="text-sm text-muted-foreground">{s.org}</p>
-                <div className="mt-4 h-1 w-12 rounded-sm bg-primary" />
+                <div className="mt-4 h-1 w-12 rounded-sm bg-grad-brand" />
                 <DialogDescription className="mt-4 text-base leading-relaxed text-foreground/80">
                   {s.bio}
                 </DialogDescription>

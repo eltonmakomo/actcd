@@ -143,7 +143,7 @@ function Program() {
             {days[active]?.items.map((it) => (
               <li
                 key={it}
-                className="group relative mb-4 rounded-sm border border-border bg-card p-5 shadow-none animate-rise card-hover"
+                className="group relative mb-4 rounded-sm border border-border bg-card bg-grad-cream p-5 shadow-none animate-rise card-hover"
               >
                 <span className="card-dot absolute -left-[2.6rem] top-6 size-4 rounded-sm border-4 border-background bg-accent" />
                 <span className="font-medium">{it}</span>
@@ -171,7 +171,7 @@ function Program() {
         className="border-t border-border/60"
       >
         <div className="grid gap-6 md:grid-cols-2">
-          <div className="rounded-sm border border-forest-foreground/25 bg-forest p-8 text-forest-foreground card-hover">
+          <div className="rounded-sm border border-forest-foreground/25 bg-forest bg-grad-forest p-8 text-forest-foreground card-hover">
             <h3 className="text-2xl font-semibold text-forest-foreground">
               {fr ? "Plénière d'ouverture" : "Opening Plenary"}
             </h3>
@@ -181,7 +181,7 @@ function Program() {
                 : "Brings together ministers, senior officials of the African Union Commission and the Africa CDC, WHO representatives and civil society leaders to frame the strategic priorities."}
             </p>
           </div>
-          <div className="rounded-sm border border-primary-foreground/25 bg-primary p-8 text-primary-foreground card-hover">
+          <div className="rounded-sm border border-primary-foreground/25 bg-primary bg-grad-forest p-8 text-primary-foreground card-hover">
             <h3 className="text-2xl font-semibold">
               {fr ? "Plénière de clôture" : "Closing Plenary"}
             </h3>
@@ -206,7 +206,7 @@ function Program() {
             <article
               id={`track-${t.n}`}
               key={t.n}
-              className="scroll-mt-28 grid gap-4 rounded-sm border border-border bg-card p-7 card-hover md:grid-cols-[6rem_1fr]"
+              className="scroll-mt-28 grid gap-4 rounded-sm border border-border bg-card bg-grad-cream p-7 card-hover md:grid-cols-[6rem_1fr]"
             >
               <span className="text-5xl font-bold text-primary">0{t.n}</span>
               <div>
@@ -262,7 +262,7 @@ function Program() {
                   <li
                     key={label as string}
                     data-reveal
-                    className="card-hover rounded-sm border border-border bg-card p-5"
+                    className="card-hover rounded-sm border border-border bg-card bg-grad-cream p-5"
                   >
                     <span className="card-icon flex size-10 items-center justify-center rounded-sm bg-accent/15 text-primary">
                       <I className="size-5" />

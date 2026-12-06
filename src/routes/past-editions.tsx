@@ -50,7 +50,7 @@ function PastEditions() {
           {editions.map((e) => (
             <div
               key={e.year}
-              className="relative overflow-hidden rounded-sm border border-border bg-card p-8 card-hover"
+              className="relative overflow-hidden rounded-sm border border-border bg-card bg-grad-cream p-8 card-hover"
             >
               <div className="absolute inset-x-0 top-0 h-1 bg-primary" />
               <div className="text-5xl font-bold text-primary">{e.year}</div>
@@ -70,7 +70,7 @@ function PastEditions() {
           {resolutions.map((r) => (
             <li
               key={r}
-              className="flex gap-3 rounded-sm border border-border bg-card p-5 text-foreground/85 card-hover"
+              className="flex gap-3 rounded-sm border border-border bg-card bg-grad-cream p-5 text-foreground/85 card-hover"
             >
               <span className="mt-2 size-2 shrink-0 rounded-sm bg-primary" />
               {r}

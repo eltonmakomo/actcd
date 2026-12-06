@@ -92,6 +92,45 @@
   --photo-scrim: oklch(0.17 0.025 148 / 0.5);
   --photo-panel: oklch(0.17 0.025 148 / 0.3);
   --media-panel: oklch(0.24 0.055 148 / 0.82);
+  /*
+   * Subtle brand gradients. Each one is a near-flat wash between two brand colours,
+   * so surfaces gain depth without ever reading as a decorative gradient.
+   */
+  --grad-cream: linear-gradient(
+    180deg,
+    color-mix(in oklab, var(--muted) 100%, var(--background)) 0%,
+    color-mix(in oklab, var(--muted) 12%, var(--background)) 100%
+  );
+  --grad-forest: linear-gradient(
+    150deg,
+    color-mix(in oklab, var(--forest) 82%, black) 0%,
+    var(--forest) 52%,
+    color-mix(in oklab, var(--forest) 92%, white) 100%
+  );
+  --grad-gold: linear-gradient(
+    140deg,
+    color-mix(in oklab, var(--gold) 82%, white) 0%,
+    var(--gold) 48%,
+    color-mix(in oklab, var(--gold) 74%, var(--bronze)) 100%
+  );
+  --grad-brand: linear-gradient(90deg, var(--gold) 0%, var(--olive) 48%, var(--forest) 100%);
+  --grad-scrim: linear-gradient(
+    180deg,
+    oklch(0.17 0.025 148 / 0.62) 0%,
+    oklch(0.17 0.025 148 / 0.4) 44%,
+    oklch(0.17 0.025 148 / 0.58) 100%
+  );
+  --grad-number: linear-gradient(
+    180deg,
+    color-mix(in oklab, var(--gold) 72%, white) 0%,
+    var(--gold) 55%,
+    color-mix(in oklab, var(--gold) 70%, var(--bronze)) 100%
+  );
+  --grad-glass: linear-gradient(
+    180deg,
+    color-mix(in oklab, var(--muted) 62%, transparent) 0%,
+    transparent 100%
+  );
   --radius: 0.25rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.24 0 0);
@@ -148,11 +187,38 @@
   letter-spacing: 0.055em;
 }
 @utility photo-overlay {
-  background: var(--photo-scrim);
+  background-image: var(--grad-scrim);
 }
 @utility photo-panel {
   background: var(--photo-panel);
+  background-image: linear-gradient(
+    165deg,
+    oklch(0.32 0.055 148 / 0.5) 0%,
+    oklch(0.15 0.03 148 / 0.42) 100%
+  );
   border: 1px solid color-mix(in oklab, var(--forest-foreground) 30%, transparent);
+}
+/* Subtle gradient surfaces: applied over an existing background colour. */
+@utility bg-grad-cream {
+  background-image: var(--grad-cream);
+}
+@utility bg-grad-forest {
+  background-image: var(--grad-forest);
+}
+@utility bg-grad-gold {
+  background-image: var(--grad-gold);
+}
+@utility bg-grad-brand {
+  background-image: var(--grad-brand);
+}
+@utility bg-grad-glass {
+  background-image: var(--grad-glass);
+}
+@utility text-grad-gold {
+  background-image: var(--grad-number);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 @utility bg-swirl {
   background-image: repeating-conic-gradient(
@@ -251,6 +317,25 @@ main section img[alt]:not(.conference-hero-image) {
   border-color: color-mix(in oklab, var(--primary) 55%, var(--border));
   box-shadow: var(--shadow-lift);
 }
+/* Gradient buttons: a brand wash over the flat fill, with a smooth hover. */
+.btn-gold {
+  background-image: var(--grad-gold);
+  transition:
+    filter 0.2s ease,
+    opacity 0.2s ease;
+}
+.btn-gold:hover {
+  filter: brightness(0.95);
+}
+.btn-forest {
+  background-image: var(--grad-forest);
+  transition:
+    filter 0.2s ease,
+    opacity 0.2s ease;
+}
+.btn-forest:hover {
+  filter: brightness(1.1);
+}
 .card-icon {
   transition:
     background-color 0.35s ease,
@@ -293,7 +378,16 @@ main section img[alt]:not(.conference-hero-image) {
 .track-card:hover {
   transform: translateY(-4px);
   border-color: var(--accent);
-  background: var(--secondary);
+  background-color: var(--secondary);
+}
+.stats-band {
+  background-image:
+    radial-gradient(
+      46rem 18rem at 10% -12%,
+      color-mix(in oklab, var(--gold) 20%, transparent),
+      transparent 62%
+    ),
+    var(--grad-forest);
 }
 .impact-stat {
   padding-left: 20px;
@@ -301,6 +395,11 @@ main section img[alt]:not(.conference-hero-image) {
 }
 .media-stat {
   background: var(--media-panel);
+  background-image: linear-gradient(
+    160deg,
+    color-mix(in oklab, var(--gold) 9%, transparent) 0%,
+    color-mix(in oklab, var(--forest) 30%, transparent) 100%
+  );
   border: 1px solid color-mix(in oklab, var(--forest-foreground) 38%, transparent);
   border-left: 3px solid var(--accent);
   box-shadow: 0 16px 32px -24px color-mix(in oklab, var(--foreground) 70%, transparent);
@@ -356,6 +455,7 @@ main section img[alt]:not(.conference-hero-image) {
   margin-bottom: 22px;
   padding: 8px 12px;
   background: var(--gold);
+  background-image: var(--grad-gold);
   color: var(--accent-foreground);
   font-size: 14px;
   font-weight: 700;
