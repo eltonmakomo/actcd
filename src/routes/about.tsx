@@ -77,7 +77,7 @@ function About() {
 
       <Section id="about">
         <div className="grid gap-14 lg:grid-cols-2">
-          <div>
+          <div className="lg:flex lg:flex-col">
             <h2 className="border-l-4 border-lime-deep pl-4 text-2xl font-bold text-forest md:text-3xl">
               {fr ? "Détails de l'événement" : "Event details"}
             </h2>
@@ -95,7 +95,7 @@ function About() {
                 </li>
               ))}
             </ul>
-            <figure className="relative mt-6 overflow-hidden rounded-sm">
+            <figure className="relative mt-6 aspect-[16/10] overflow-hidden rounded-sm lg:aspect-auto lg:min-h-[240px] lg:flex-1">
               <img
                 src={themeImg}
                 alt={
@@ -104,7 +104,7 @@ function About() {
                     : "Panellists at a session of the 2nd ACTCD, Accra 2024"
                 }
                 loading="lazy"
-                className="aspect-[16/10] w-full object-cover"
+                className="absolute inset-0 h-full w-full object-cover"
               />
               <figcaption className="absolute inset-x-0 bottom-0 photo-overlay p-5 text-forest-foreground">
                 <span className="text-xs font-semibold uppercase  text-accent">ACTCD 2027</span>
@@ -174,11 +174,11 @@ function About() {
                 </>
               )}
             </div>
-            <blockquote className="mt-8 border-l-2 border-lime-deep bg-secondary/40 px-6 py-6">
-              <p className="eyebrow text-primary">
+            <blockquote className="mt-8 border-l-4 border-lime-deep bg-secondary px-6 py-7 xl:px-10 xl:py-12">
+              <p className="eyebrow text-sm text-primary">
                 {fr ? "Thème de l'édition 2027" : "The 2027 edition theme"}
               </p>
-              <p className="mt-3 text-xl font-semibold leading-snug text-forest">
+              <p className="mt-3 text-xl font-semibold leading-snug text-forest xl:mt-5 xl:text-3xl">
                 “{ev.theme}”
               </p>
             </blockquote>
