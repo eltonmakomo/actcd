@@ -29,14 +29,13 @@ export function Footer() {
 
   return (
       <footer className="relative overflow-hidden bg-forest text-forest-foreground">
-        <div aria-hidden="true" className="h-0.5 w-full bg-gold" />
         <div
           aria-hidden="true"
-          className="animate-spin-slow bg-swirl pointer-events-none absolute -right-40 -top-40 size-[34rem] rounded-full opacity-30"
+          className="animate-spin-slow bg-swirl pointer-events-none absolute -right-40 top-10 size-[34rem] rounded-full opacity-30"
         />
         <aside
           aria-label={fr ? "Déclaration Article 5.3" : "Article 5.3 statement"}
-          className="relative border-b border-forest-foreground/15"
+          className="relative border-t border-border bg-card text-card-foreground"
         >
           <div className="mx-auto max-w-7xl px-5 py-10 md:px-10 md:py-12">
             <div className="grid gap-3 md:grid-cols-12 md:items-baseline md:gap-10">
@@ -44,12 +43,13 @@ export function Footer() {
                 <ShieldCheck className="size-4" aria-hidden="true" />
                 {fr ? "Article 5.3 de la CCLAT de l’OMS" : "WHO FCTC Article 5.3"}
               </h3>
-              <p className="max-w-3xl text-sm leading-relaxed text-forest-foreground/85 md:col-span-9 md:text-base">
+              <p className="max-w-3xl text-sm leading-relaxed text-foreground/80 md:col-span-9 md:text-base">
                 {fr ? ARTICLE_53_FR : ARTICLE_53}
               </p>
             </div>
           </div>
         </aside>
+        <div aria-hidden="true" className="h-0.5 w-full bg-gold" />
         <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-20 md:grid-cols-12 md:px-10 md:py-24">
           <div className="md:col-span-4">
             <div className="inline-block">
