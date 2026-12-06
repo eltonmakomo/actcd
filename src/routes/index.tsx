@@ -184,7 +184,7 @@ function Home() {
       </section>
 
       {/* Host logos */}
-      <section className="border-b border-border bg-card bg-grad-cream">
+      <section className="border-b border-border bg-card">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-6 px-5 py-10 md:flex-row md:gap-16 md:px-10">
           <p className="eyebrow text-muted-foreground md:mr-4">
             {fr ? "Organisée par" : "Hosted by"}
@@ -247,11 +247,11 @@ function Home() {
       <Section
         eyebrow={fr ? "Pistes de la Conférence" : "Conference tracks"}
         title={fr ? "Thèmes et priorités" : "Themes and focus areas"}
-        className="border-t border-border bg-grad-cream"
+        className="border-t border-border"
       >
         <div className="grid gap-x-10 gap-y-8 md:grid-cols-2 lg:grid-cols-3">
           {tracks.map((t) => (
-            <article key={t.n} className="track-card rounded-sm border border-border bg-card bg-grad-cream p-6">
+            <article key={t.n} className="track-card rounded-sm border border-border bg-card p-6">
               <p className="eyebrow text-primary">
                 {fr ? "Piste" : "Track"} 0{t.n}
               </p>
@@ -281,7 +281,7 @@ function Home() {
           {agenda.map((d) => (
             <div
               key={d.day}
-              className="relative overflow-hidden rounded-sm border border-border bg-card bg-grad-cream p-6 card-hover lg:p-7"
+              className="relative overflow-hidden rounded-sm border border-border bg-card p-6 card-hover lg:p-7"
             >
               <div className="card-rule absolute inset-x-0 top-0 h-1 bg-accent" />
               <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
@@ -314,7 +314,7 @@ function Home() {
           {editions.map((e) => (
             <div
               key={e.year}
-              className="group relative overflow-hidden rounded-sm border border-border bg-card bg-grad-cream p-7 card-hover"
+              className="group relative overflow-hidden rounded-sm border border-border bg-card p-7 card-hover"
             >
               <div className="card-rule absolute inset-x-0 top-0 h-1 bg-primary" />
               <span className="text-5xl font-bold text-primary">{e.year}</span>
@@ -341,7 +341,7 @@ function Home() {
           <div className="mt-9 grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-4 md:gap-8">
             {impact.map((n) => (
               <div key={n.label} className="impact-stat">
-                <p className="text-[49px] font-bold leading-none text-grad-gold md:text-[65px]">
+                <p className="text-[49px] font-bold leading-none text-gold md:text-[65px]">
                   <CountUp value={n.figure} />
                 </p>
                 <p className="mt-3 max-w-48 text-base leading-snug text-forest-foreground/85 md:text-lg">
@@ -354,7 +354,7 @@ function Home() {
       </section>
 
       {/* Partners */}
-      <Section title={fr ? "Nos partenaires" : "Our Partners"} className="bg-grad-cream">
+      <Section title={fr ? "Nos partenaires" : "Our Partners"}>
         <PartnerLogos />
       </Section>
       <section

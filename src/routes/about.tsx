@@ -178,7 +178,7 @@ function About() {
         </div>
         <ul className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {tracks.map((t) => (
-            <li key={t.n} className="rounded-sm border border-border bg-card bg-grad-cream p-6 card-hover">
+            <li key={t.n} className="rounded-sm border border-border bg-card p-6 card-hover">
               <span className="text-xs font-semibold uppercase  text-primary">
                 {fr ? `Piste ${t.n}` : `Track ${t.n}`}
               </span>
@@ -186,7 +186,7 @@ function About() {
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t.scope}</p>
             </li>
           ))}
-          <li className="card-hover rounded-sm border border-border bg-card bg-grad-cream p-6">
+          <li className="card-hover rounded-sm border border-border bg-card p-6">
             <span className="text-xs font-semibold uppercase  text-primary">
               {fr ? "Thèmes transversaux" : "Cross-cutting themes"}
             </span>
@@ -235,7 +235,7 @@ function About() {
           {objectives.map((o, i) => (
             <li
               key={i}
-              className="group flex gap-5 rounded-sm border border-border bg-card bg-grad-cream p-7 card-hover"
+              className="group flex gap-5 rounded-sm border border-border bg-card p-7 card-hover"
             >
               <span className="flex size-11 shrink-0 items-center justify-center rounded-sm bg-primary font-bold text-primary-foreground transition-colors duration-300 group-hover:bg-accent group-hover:text-accent-foreground">
                 {i + 1}

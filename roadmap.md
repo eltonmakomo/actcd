@@ -23,4 +23,4 @@
 - [x] Give the overall home page a more distinctive, polished visual impact than ATTS without changing its content or layout structure; gold edition badge and calls to action, accented cards and a forest-green statistics band verified on desktop and mobile.
 - [x] Put the Article 5.3 disclaimer on a white band at the top of the footer and swap the thin rule above it with the gold rule below; verified on desktop and phone.
 - [x] Give the line below the Article 5.3 statement a different colour from the one above it; olive green applied and verified on desktop and phone, final colour awaiting the client.
-- [x] Make use of subtle gradients across the site: beige washes on cards and light sections, forest-green gradient bands, gold gradient buttons and badge, a brand-colour gradient line under the Article 5.3 statement, gradient photo scrims and statistic numbers; verified on desktop and phone.
+- [x] Restrict subtle gradients to solid green/gold backgrounds; restore flat white cards, beige sections, statistic text, photo overlays and glass header; verified at desktop, 642px and phone sizes.

@@ -169,7 +169,7 @@ function Hub() {
           {docs.map((d) => (
             <div
               key={d.title}
-              className="group flex gap-4 rounded-sm border border-border bg-card bg-grad-cream p-6 card-hover"
+              className="group flex gap-4 rounded-sm border border-border bg-card p-6 card-hover"
             >
               <span className="card-icon flex size-12 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
                 <FileText />

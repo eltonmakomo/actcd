@@ -27,7 +27,7 @@ export function Header() {
   const { setLang, fr } = useLang();
   const nav = fr ? NAV_FR : NAV_EN;
   return (
-    <header className="sticky top-0 z-50 border-b border-border/70 bg-card/80 bg-grad-glass shadow-sm backdrop-blur-xl backdrop-saturate-150">
+    <header className="sticky top-0 z-50 border-b border-border/70 bg-card/80 shadow-sm backdrop-blur-xl backdrop-saturate-150">
       <div className="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-4 px-5 md:px-10">
         <Link
           to="/"

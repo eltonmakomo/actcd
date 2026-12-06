@@ -39,7 +39,7 @@ function Legal() {
           fr ? "Protégée de l'ingérence de l'industrie" : "Protected from industry interference"
         }
       >
-        <p className="max-w-3xl rounded-sm border border-border border-l-4 border-l-accent bg-card bg-grad-cream p-6 text-lg font-medium card-hover">
+        <p className="max-w-3xl rounded-sm border border-border border-l-4 border-l-accent bg-card p-6 text-lg font-medium card-hover">
           {fr ? ARTICLE_53_FR : ARTICLE_53}
         </p>
       </Section>
