@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import heroImgAssetUrl from "@/assets/lounge-talk.jpg?url";
+import heroImgAssetUrl from "@/assets/program-conference-hall.jpg?url";
 const heroImgAsset = { url: heroImgAssetUrl };
 const heroImg = heroImgAsset.url;
 import agendaImgAssetUrl from "@/assets/program-agenda.jpg?url";
@@ -121,7 +121,8 @@ function Program() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-[center_65%] sm:object-[center_26%]"
+        imgClassName="object-[center_20%]"
+        className="program-hero"
         title={fr ? "Programme" : "Program"}
       />
       <Section id="agenda" title={fr ? "Ordre du jour" : "Agenda"}>

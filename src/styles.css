@@ -624,6 +624,26 @@ main section img[alt]:not(.conference-hero-image) {
   .about-hero > div {
     padding-top: 40px;
   }
+  /* Program banner: the whole photo height is visible on phones, so the title
+     sits at the bottom over the tables instead of over anyone's face. */
+  .program-hero {
+    min-height: 340px;
+    align-items: flex-end;
+  }
+  .program-hero > .photo-overlay {
+    background: linear-gradient(
+      to bottom,
+      oklch(0.17 0.025 148 / 0.25) 0%,
+      oklch(0.17 0.025 148 / 0.45) 45%,
+      oklch(0.17 0.025 148 / 0.8) 100%
+    );
+  }
+  .program-hero h1 {
+    font-size: 32px;
+  }
+  .program-hero > div {
+    padding-top: 40px;
+  }
   .page-intro-gradient {
     min-height: 280px;
   }
