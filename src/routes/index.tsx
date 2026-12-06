@@ -278,7 +278,7 @@ function Home() {
               >
                 <div
                   className={
-                    wide ? "lg:grid lg:grid-cols-[1fr_1.15fr] lg:items-center lg:gap-10" : undefined
+                    wide ? "lg:grid lg:grid-cols-2 lg:items-center lg:gap-10" : undefined
                   }
                 >
                   <div>
