@@ -69,14 +69,11 @@ function PastEditions() {
         className="border-t border-border/60"
       >
         <ul className="grid gap-3 md:grid-cols-2">
-          {resolutions.map((r, i) => (
+          {resolutions.map((r) => (
             <li
               key={r}
               className="resolution-card flex items-start gap-4 rounded-sm border border-border bg-card p-5 text-foreground/85 card-hover"
             >
-              <span aria-hidden className="resolution-num">
-                {String(i + 1).padStart(2, "0")}
-              </span>
               <span className="pt-1">{r}</span>
             </li>
           ))}

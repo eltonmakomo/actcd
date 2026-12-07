@@ -855,21 +855,4 @@ main section img[alt]:not(.conference-hero-image) {
 .resolution-card:hover::before {
   transform: scaleY(1);
 }
-.resolution-num {
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: 999px;
-  border: 1px solid color-mix(in oklab, var(--primary) 35%, transparent);
-  color: var(--primary);
-  font-weight: 700;
-  font-size: 0.875rem;
-  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
-}
-.resolution-card:hover .resolution-num {
-  background-color: var(--primary);
-  color: var(--primary-foreground);
-  transform: rotate(-8deg) scale(1.06);
-}
+
