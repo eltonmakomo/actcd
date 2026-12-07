@@ -420,18 +420,6 @@ main section img[alt]:not(.conference-hero-image) {
 .track-card:hover .card-label {
   color: var(--card-accent, var(--primary));
 }
-/*
- * Pale-lime card surfaces. The brand tint alone reads faint against a white
- * section, so these panels carry a soft downward lift as well as their border.
- */
-.lime-card {
-  background-color: var(--lime-soft);
-  box-shadow: 0 12px 26px -20px oklch(0.34 0.06 148 / 0.5);
-}
-.lime-card:hover,
-.lime-card:focus-within {
-  box-shadow: 0 18px 34px -22px oklch(0.34 0.06 148 / 0.6);
-}
 /* The speaker cards' text panel wears the brand green, capped with a lime rule. */
 .speaker-panel {
   background-image: var(--grad-forest);

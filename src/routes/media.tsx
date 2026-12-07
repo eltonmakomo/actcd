@@ -221,7 +221,6 @@ function Media() {
         id="accreditation"
         eyebrow={fr ? "Accréditation" : "Accreditation"}
         title={fr ? "Accréditation des médias" : "Media accreditation"}
-        className="bg-lime-soft"
       >
         <p className="max-w-3xl text-foreground/80">
           {fr
@@ -343,7 +342,7 @@ function Media() {
               ).map((b) => (
                 <li
                   key={b}
-                  className="lime-card rounded-sm border border-border p-4 text-sm font-medium shadow-none"
+                  className="rounded-sm border border-border bg-card p-4 text-sm font-medium shadow-none"
                 >
                   {b}
                 </li>
@@ -377,7 +376,7 @@ function Media() {
         id="submit-coverage"
         eyebrow={fr ? "Vos contenus" : "Your coverage"}
         title={fr ? "Soumettre votre couverture" : "Submit your coverage"}
-        className="border-t border-border/60 bg-lime-soft"
+        className="border-t border-border/60"
       >
         <form onSubmit={sendCov} className="rounded-sm border border-border bg-muted p-6 md:p-10">
           <div className="grid gap-5 md:grid-cols-2">
@@ -431,9 +430,9 @@ function Media() {
           {kit.map((d) => (
             <li
               key={d.title}
-              className="lime-card group flex items-start gap-4 rounded-sm border border-border p-6 card-hover"
+              className="group flex items-start gap-4 rounded-sm border border-border bg-card p-6 card-hover"
             >
-              <span className="card-icon flex size-12 shrink-0 items-center justify-center rounded-sm bg-primary text-primary-foreground">
+              <span className="card-icon flex size-12 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
                 <Download />
               </span>
               <div className="min-w-0">
@@ -457,7 +456,7 @@ function Media() {
         id="comms"
         eyebrow={fr ? "Contact" : "Contact"}
         title={fr ? "Équipe de communication" : "Communications team"}
-        className="border-t border-border/60 bg-lime-soft"
+        className="border-t border-border/60"
       >
         <p className="max-w-3xl text-foreground/80">
           {fr
@@ -469,7 +468,7 @@ function Media() {
             href={`mailto:${COMMS}`}
             className="flex items-center gap-3 rounded-sm border border-border bg-card p-5 card-hover"
           >
-            <span className="card-icon flex size-10 shrink-0 items-center justify-center rounded-sm bg-lime-soft text-primary">
+            <span className="card-icon flex size-10 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
               <Mail className="size-4" />
             </span>
             <span className="min-w-0">
@@ -483,7 +482,7 @@ function Media() {
             rel="noreferrer"
             className="flex items-center gap-3 rounded-sm border border-border bg-card p-5 card-hover"
           >
-            <span className="card-icon flex size-10 shrink-0 items-center justify-center rounded-sm bg-lime-soft text-primary">
+            <span className="card-icon flex size-10 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
               <Globe className="size-4" />
             </span>
             <span className="min-w-0">

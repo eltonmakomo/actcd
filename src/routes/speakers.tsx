@@ -26,7 +26,7 @@ function Speakers() {
   return (
     <>
       <PageHero title={fr ? "Intervenants" : "Speakers"} gradient />
-      <Section className="bg-lime-soft">
+      <Section>
         <SpeakerGrid />
       </Section>
     </>

@@ -164,7 +164,6 @@ function Hub() {
             ? "Note conceptuelle, rapports et communiqués"
             : "Concept note, reports and communiqués"
         }
-        className="bg-lime-soft"
       >
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {docs.map((d) => (
@@ -172,7 +171,7 @@ function Hub() {
               key={d.title}
               className="group flex gap-4 rounded-sm border border-border bg-card p-6 card-hover"
             >
-              <span className="card-icon flex size-12 shrink-0 items-center justify-center rounded-sm bg-lime-soft text-primary">
+              <span className="card-icon flex size-12 shrink-0 items-center justify-center rounded-sm bg-secondary text-primary">
                 <FileText />
               </span>
               <div>

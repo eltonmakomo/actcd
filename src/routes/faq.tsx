@@ -76,7 +76,7 @@ function FAQ() {
   return (
     <>
       <PageHero image={heroImg} imgClassName="object-[center_12%]" title={fr ? "FAQ" : "FAQs"} />
-      <Section className="bg-lime-soft">
+      <Section>
         <div className="grid items-start gap-10 lg:grid-cols-5">
           <Accordion type="single" collapsible className="lg:col-span-3">
             {qa.map(([q, a]) => (

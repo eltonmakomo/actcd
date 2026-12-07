@@ -52,7 +52,7 @@ function PastEditions() {
             <div
               key={e.year}
               style={trackAccent(i + 1)}
-              className="lime-card card-accent relative overflow-hidden rounded-sm border border-border p-8 card-hover"
+              className="card-accent relative overflow-hidden rounded-sm border border-border p-8 card-hover"
             >
               <div className="card-rule absolute inset-x-0 top-0 h-1 bg-primary" />
               <div className="card-label text-5xl font-bold text-primary">{e.year}</div>
@@ -66,7 +66,7 @@ function PastEditions() {
       </Section>
       <Section
         title={fr ? "Communiqué d'Accra 2024" : "2024 Accra Communiqué"}
-        className="border-t border-border/60 bg-lime-soft"
+        className="border-t border-border/60"
       >
         <ul className="grid gap-3 md:grid-cols-2">
           {resolutions.map((r) => (
