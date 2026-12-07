@@ -794,3 +794,40 @@ main section img[alt]:not(.conference-hero-image) {
     letter-spacing: 0;
   }
 }
+
+/* Inside page banners: slow settle-in zoom on the photo, a lime bar that
+   draws in under the title, and a soft light sweep across the banner. */
+.page-intro-image {
+  animation: hero-zoom 12s ease-out both;
+}
+.page-intro h1 + span {
+  animation: bar-draw 0.9s 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes bar-draw {
+  from { width: 0; }
+  to { width: 4rem; }
+}
+.page-intro-photo::after,
+.page-intro-gradient::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 35%,
+    oklch(0.9 0.15 130 / 0.14) 50%,
+    transparent 65%
+  );
+  transform: translateX(-100%);
+  animation: banner-sweep 2.4s 0.3s ease-out both;
+}
+@keyframes banner-sweep {
+  to { transform: translateX(100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-intro h1 + span { width: 4rem; }
+  .page-intro-photo::after,
+  .page-intro-gradient::before { display: none; }
+}
