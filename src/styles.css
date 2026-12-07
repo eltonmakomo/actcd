@@ -831,3 +831,45 @@ main section img[alt]:not(.conference-hero-image) {
   .page-intro-photo::after,
   .page-intro-gradient::before { display: none; }
 }
+
+/* Past editions communiqué points: numbered chip, a lime bar that grows down
+   the left edge and a chip that fills on hover. */
+.resolution-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+.resolution-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: var(--lime);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.resolution-card:hover {
+  background-color: var(--lime-soft);
+}
+.resolution-card:hover::before {
+  transform: scaleY(1);
+}
+.resolution-num {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in oklab, var(--primary) 35%, transparent);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.875rem;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+.resolution-card:hover .resolution-num {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  transform: rotate(-8deg) scale(1.06);
+}
