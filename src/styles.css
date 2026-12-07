@@ -475,15 +475,6 @@ main section img[alt]:not(.conference-hero-image) {
 .conference-hero .photo-overlay {
   z-index: -1;
 }
-/* Wide screens: the headline needs the photo's empty left third, so the crop is
-   eased a little right to keep the front student's face clear of the text. */
-@media (min-width: 1024px) {
-  .conference-hero-image {
-    max-width: none;
-    width: 103%;
-    object-position: 0% 0%;
-  }
-}
 .conference-hero-inner {
   min-height: min(720px, calc(100svh - 140px));
   display: flex;
@@ -492,13 +483,13 @@ main section img[alt]:not(.conference-hero-image) {
   padding-block: 64px;
 }
 .hero-title {
-  max-width: 640px;
+  max-width: 660px;
   font-size: 49px;
   font-weight: 700;
   line-height: 1.12;
 }
 .hero-theme {
-  max-width: 640px;
+  max-width: 700px;
   font-size: 31px;
   font-weight: 700;
   line-height: 1.3;
@@ -614,11 +605,10 @@ main section img[alt]:not(.conference-hero-image) {
 .skip-link:focus {
   transform: translateY(0);
 }
-/* Home banner on tablet widths: the tall hero crops the photo sideways, so the
-   band is placed where no child's face is split. */
+/* The edited portrait keeps the heading over empty campus background. */
 @media (min-width: 640px) and (max-width: 1023px) {
   .conference-hero-image {
-    object-position: 81% 40%;
+    object-position: center bottom;
   }
   /* The narrower column keeps the heading and the theme on two lines each. */
   .hero-title {
@@ -635,10 +625,9 @@ main section img[alt]:not(.conference-hero-image) {
     min-height: 640px;
     padding-block: 44px;
   }
-  /* Home banner on phones: the frame shows the three students at the front of
-     the line, whole, with the title over the softer background beside them. */
+  /* The phone photo keeps the smaller group below the heading, fully in frame. */
   .conference-hero-image {
-    object-position: 52% 40%;
+    object-position: center bottom;
   }
   /* A slightly deeper scrim keeps the white title readable where the students'
      faces sit behind the text. */

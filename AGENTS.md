@@ -37,3 +37,5 @@ use the editor.
 - Scroll reveals must not mutate React-owned DOM attributes; use the Web Animations API to avoid racing lazy-route hydration.
 - Keep the original conference content and bilingual state in shared modules, and render the shared header and footer in the root layout; this preserves one coherent navigation and translation contract.
 - Import media and documents as real files in `src/assets` via `?url` imports, not `.asset.json` CDN pointers; pointer URLs only resolve on Lovable hosting, so images broke on other dev servers and hosts.
+
+- Use separate edited landscape and portrait home-banner photos with `<picture>` sources; this keeps the shared text alignment intact while adapting the photo composition.

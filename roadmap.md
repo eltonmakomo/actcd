@@ -44,3 +44,5 @@
 - [x] Give the Past editions page cards the home page card hover: each card lifts, its border and top rule turn its own hue, the year picks up that hue and the surface takes a faint wash; checked at rest and on hover.
 - [x] Reduce the overlay on the banners so the photographs read clearly while the banner text stays readable: flat scrim 0.5 to 0.38, phone home scrim 0.62 to 0.52, phone banner gradients lightened; home, About, Program, Resource Center and Media checked in the browser.
 - [x] Use the uploaded camera-and-audio-gear photograph as the Media page banner: on wide screens it covers the banner with the equipment behind the copy, and on phones and the preview width it becomes a band across the top that fades into forest green so the gear is never cropped to a sliver; checked at desktop, the preview width and phone, in English and French, with the secondary buttons given an opaque fill so they read over the photo.
+
+- [x] Edit the students photo instead of moving the home banner text; restore its centred container and previous heading widths, with separate landscape and narrow photo compositions.
