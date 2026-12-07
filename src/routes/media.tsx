@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import heroImgAssetUrl from "@/assets/media-banner.jpg?url";
+import heroImgAssetUrl from "@/assets/media-banner-gear.png?url";
 const heroImgAsset = { url: heroImgAssetUrl };
 const heroImg = heroImgAsset.url;
 import featureImgAssetUrl from "@/assets/africa-tobacco-day-2e-18-of-50.jpg?url";
@@ -179,15 +179,18 @@ function Media() {
         image={heroImg}
         imgClassName="object-center"
         minH="min-h-[780px]"
+        className="media-hero"
         title={fr ? "Médias" : "Media"}
       >
-        <dl className="mt-8 grid w-full gap-4 sm:max-w-[70%] lg:max-w-[680px] lg:grid-cols-3">
+        <dl className="mt-8 grid w-full grid-cols-3 gap-2 sm:max-w-[70%] sm:gap-4 lg:max-w-[680px]">
           {impact.map((i) => (
-            <div key={i.label} className="photo-panel media-stat rounded-sm p-5">
-              <dd className="text-[42px] font-bold leading-none text-lime md:text-[49px]">
+            <div key={i.label} className="photo-panel media-stat rounded-sm p-2.5 sm:p-5">
+              <dd className="text-[22px] font-bold leading-none text-lime sm:text-[42px] md:text-[49px]">
                 <CountUp value={i.figure} />
               </dd>
-              <dt className="mt-3 text-sm leading-snug text-forest-foreground">{i.label}</dt>
+              <dt className="mt-2 text-[11px] leading-snug text-forest-foreground sm:mt-3 sm:text-sm">
+                {i.label}
+              </dt>
             </div>
           ))}
         </dl>
@@ -201,13 +204,13 @@ function Media() {
           </a>
           <a
             href="#feature"
-            className="whitespace-normal rounded-sm border border-lime/50 px-6 py-3 text-sm font-semibold text-forest-foreground transition hover:bg-lime/10"
+            className="whitespace-normal rounded-sm border border-lime/50 px-6 py-3 text-sm font-semibold text-forest-foreground transition hover:bg-lime/10 md:bg-forest/85 md:hover:bg-lime/25"
           >
             {fr ? "Demander un reportage" : "Request a feature"}
           </a>
           <a
             href="#submit-coverage"
-            className="whitespace-normal rounded-sm border border-forest-foreground/25 px-6 py-3 text-sm font-semibold text-forest-foreground transition hover:bg-forest-foreground/10"
+            className="whitespace-normal rounded-sm border border-forest-foreground/25 px-6 py-3 text-sm font-semibold text-forest-foreground transition hover:bg-forest-foreground/10 md:bg-forest/85 md:hover:bg-forest-foreground/25"
           >
             {fr ? "Soumettre votre couverture" : "Submit your coverage"}
           </a>

@@ -718,6 +718,38 @@ main section img[alt]:not(.conference-hero-image) {
     min-height: 280px;
   }
 }
+/* Media banner: the photo is a 4.5:1 panorama of camera and audio gear. On a
+   narrow, tall banner a cover crop would show only a vertical sliver of it, so
+   below the tablet breakpoint the photo becomes a band across the top and the
+   copy sits on forest green underneath. */
+.media-hero {
+  min-height: 560px;
+}
+@media (max-width: 767px) {
+  .media-hero {
+    align-items: flex-start;
+    min-height: 0;
+    background: var(--forest);
+  }
+  .media-hero > .page-intro-image {
+    inset: 0 0 auto 0;
+    height: 250px;
+    object-position: 50% 50%;
+  }
+  .media-hero > .photo-overlay {
+    inset: 0 0 auto 0;
+    height: 250px;
+    background: linear-gradient(
+      to bottom,
+      oklch(0.17 0.025 148 / 0.3) 0%,
+      oklch(0.17 0.025 148 / 0.12) 55%,
+      var(--forest) 100%
+    );
+  }
+  .media-hero > div:last-of-type {
+    padding-top: 274px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
