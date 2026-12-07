@@ -46,3 +46,4 @@
 - [x] Use the uploaded camera-and-audio-gear photograph as the Media page banner: on wide screens it covers the banner with the equipment behind the copy, and on phones and the preview width it becomes a band across the top that fades into forest green so the gear is never cropped to a sliver; checked at desktop, the preview width and phone, in English and French, with the secondary buttons given an opaque fill so they read over the photo.
 
 - [x] Edit the students photo instead of moving the home banner text; restore its centred container and previous heading widths, with separate landscape and narrow photo compositions.
+- [x] Make the partner logo tiles read as raised 3D slabs: an all-round shadow wrap that bounds every corner, plus wider spacing between tiles; checked at desktop and the preview width.

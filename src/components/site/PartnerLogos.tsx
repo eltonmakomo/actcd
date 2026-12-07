@@ -10,7 +10,7 @@ export function PartnerLogos({
   padded?: boolean;
 }) {
   return (
-    <div className={`grid gap-4 ${columns}`}>
+    <div className={`grid gap-5 md:gap-6 ${columns}`}>
       {PARTNERS.map((p) => (
         <div
           key={p.short}
