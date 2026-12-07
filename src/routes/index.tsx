@@ -360,16 +360,13 @@ function Home() {
       {/* Past editions */}
       <section aria-labelledby="past-editions-heading" className="border-y border-border bg-lime-soft py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-10">
-          <div className="grid items-center gap-4 border-b border-border pb-8 md:grid-cols-[1fr_auto_1fr]">
-            <p className="eyebrow text-primary md:order-1">
-              06 / {fr ? "Notre histoire" : "Our history"}
-            </p>
-            <h2 id="past-editions-heading" className="text-4xl font-bold leading-tight tracking-tight md:order-2 md:text-5xl">
+          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border pb-8">
+            <h2 id="past-editions-heading" className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">
               {fr ? "Éditions passées" : "Past editions"}
             </h2>
             <Link
               to="/past-editions"
-              className="inline-flex w-fit items-center gap-3 border-b border-primary/60 pb-1 text-sm font-semibold text-primary md:order-3 md:justify-self-end"
+              className="inline-flex w-fit items-center gap-3 border-b border-primary/60 pb-1 text-sm font-semibold text-primary"
             >
               {fr ? "Voir les éditions passées" : "View past editions"}
               <ArrowRight className="size-4" />
@@ -407,9 +404,9 @@ function Home() {
       <section aria-labelledby="numbers-heading" className="border-b border-border bg-secondary/45 py-14 md:py-16">
         <div className="mx-auto max-w-7xl px-5 md:px-10">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <p id="numbers-heading" className="eyebrow text-primary">
-              02 / {fr ? "L’ACTCD en chiffres" : "ACTCD in numbers"}
-            </p>
+            <h2 id="numbers-heading" className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">
+              {fr ? "L’ACTCD en chiffres" : "ACTCD in numbers"}
+            </h2>
             <p className="eyebrow text-primary">2021 — 2024 — 2027</p>
           </div>
           <div className="mt-9 grid grid-cols-2 border-y border-border md:grid-cols-4">
