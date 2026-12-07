@@ -510,13 +510,17 @@ main section img[alt]:not(.conference-hero-image) {
   letter-spacing: 0.04em;
 }
 .page-intro {
+  min-height: 460px;
+  display: flex;
+  align-items: center;
   position: relative;
   isolation: isolate;
   overflow: hidden;
   background: var(--muted);
 }
-.page-intro-photo {
-  min-height: 390px;
+.page-intro-photo,
+.page-intro-gradient {
+  min-height: 460px;
   display: flex;
   align-items: center;
   color: var(--forest-foreground);
@@ -527,16 +531,8 @@ main section img[alt]:not(.conference-hero-image) {
 }
 /* Resource Center banner: a taller banner so the seated delegates' heads all
    stay inside the frame on wide screens. */
-.hub-hero {
-  min-height: 640px;
-}
 /* Between tablet and desktop the photo is shown at its full width, so nobody
    is sliced by the left or right edge. */
-@media (min-width: 640px) and (max-width: 1279px) {
-  .hub-hero {
-    min-height: 350px;
-  }
-}
 
 /* About page: the "About ACTCD" text stays pinned while the details and photo
    column scrolls. Enabled only when the text fits the viewport, so
@@ -559,7 +555,7 @@ main section img[alt]:not(.conference-hero-image) {
   z-index: -1;
 }
 .page-intro-gradient {
-  min-height: 340px;
+  min-height: 460px;
   display: flex;
   align-items: center;
   color: var(--forest-foreground);
@@ -646,11 +642,11 @@ main section img[alt]:not(.conference-hero-image) {
   .hero-theme {
     font-size: 24px;
   }
+  .page-intro,
   .page-intro-photo {
-    min-height: 300px;
+    min-height: 320px;
   }
   .hub-hero {
-    min-height: 460px;
     align-items: flex-end;
   }
   .hub-hero .page-intro-image {
@@ -685,7 +681,7 @@ main section img[alt]:not(.conference-hero-image) {
   /* Program banner: the whole photo height is visible on phones, so the title
      sits at the bottom over the tables instead of over anyone's face. */
   .program-hero {
-    min-height: 340px;
+    min-height: 320px;
     align-items: flex-end;
   }
   .program-hero > .photo-overlay {
@@ -703,7 +699,7 @@ main section img[alt]:not(.conference-hero-image) {
     padding-top: 40px;
   }
   .page-intro-gradient {
-    min-height: 280px;
+    min-height: 320px;
   }
 }
 /* Media banner: the photo is a 4.5:1 panorama of camera and audio gear. On a
