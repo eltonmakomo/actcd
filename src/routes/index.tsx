@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarDays, Download, MapPin } from "lucide-react";
 import { Countdown } from "@/components/site/Countdown";
-import heroAssetUrl from "@/assets/home-children.jpg?url";
+import heroAssetUrl from "@/assets/home-students.jpg?url";
 const heroAsset = { url: heroAssetUrl };
 const hero = heroAsset.url;
 import delegatesAssetUrl from "@/assets/delegates-banner.jpg?url";
@@ -153,8 +153,8 @@ function Home() {
           src={hero}
           alt={
             fr
-              ? "Groupe d'enfants souriants rassemblés dehors, palmiers et ciel bleu derrière eux"
-              : "Group of smiling children gathered outdoors, palm fronds and blue sky behind them"
+              ? "Étudiants souriants debout en groupe sur un campus, l'un tenant un dossier vert"
+              : "Smiling students standing together on a campus, one holding a green folder"
           }
           className="conference-hero-image"
           fetchPriority="high"

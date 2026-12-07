@@ -108,7 +108,7 @@
   --accent-slate: oklch(0.5 0.08 250);
   --accent-clay: oklch(0.56 0.11 45);
   --accent-wine: oklch(0.47 0.11 25);
-  --photo-scrim: oklch(0.17 0.025 148 / 0.5);
+  --photo-scrim: oklch(0.17 0.025 148 / 0.38);
   --photo-panel: oklch(0.17 0.025 148 / 0.3);
   --media-panel: oklch(0.24 0.055 148 / 0.82);
   /*
@@ -480,7 +480,9 @@ main section img[alt]:not(.conference-hero-image) {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 30%;
+  /* Wide screens crop the photo vertically, so the band is held at the very top
+     where every head sits — nothing above a head is ever cut. */
+  object-position: center 0%;
 }
 .conference-hero .photo-overlay {
   z-index: -1;
@@ -493,13 +495,13 @@ main section img[alt]:not(.conference-hero-image) {
   padding-block: 64px;
 }
 .hero-title {
-  max-width: 900px;
+  max-width: 660px;
   font-size: 49px;
   font-weight: 700;
   line-height: 1.12;
 }
 .hero-theme {
-  max-width: 960px;
+  max-width: 700px;
   font-size: 31px;
   font-weight: 700;
   line-height: 1.3;
@@ -623,7 +625,16 @@ main section img[alt]:not(.conference-hero-image) {
    band is placed where no child's face is split. */
 @media (min-width: 640px) and (max-width: 1023px) {
   .conference-hero-image {
-    object-position: 26% 50%;
+    object-position: 81% 40%;
+  }
+  /* The narrower column keeps the heading and the theme on two lines each. */
+  .hero-title {
+    max-width: 560px;
+    font-size: 40px;
+  }
+  .hero-theme {
+    max-width: 520px;
+    font-size: 28px;
   }
 }
 @media (max-width: 639px) {
@@ -631,15 +642,15 @@ main section img[alt]:not(.conference-hero-image) {
     min-height: 640px;
     padding-block: 44px;
   }
-  /* Home banner on phones: the group is shown from the left so the children's
-     faces stay whole and the title sits over the softer background. */
+  /* Home banner on phones: the frame shows the three students at the front of
+     the line, whole, with the title over the softer background beside them. */
   .conference-hero-image {
-    object-position: 19% 50%;
+    object-position: 52% 40%;
   }
-  /* A slightly deeper scrim keeps the white title readable where the children's
+  /* A slightly deeper scrim keeps the white title readable where the students'
      faces sit behind the text. */
   .conference-hero .photo-overlay {
-    background: oklch(0.17 0.025 148 / 0.62);
+    background: oklch(0.17 0.025 148 / 0.52);
   }
   .hero-title {
     font-size: 36px;
@@ -660,9 +671,9 @@ main section img[alt]:not(.conference-hero-image) {
   .hub-hero > .photo-overlay {
     background: linear-gradient(
       to bottom,
-      oklch(0.17 0.025 148 / 0.25) 0%,
-      oklch(0.17 0.025 148 / 0.45) 45%,
-      oklch(0.17 0.025 148 / 0.8) 100%
+      oklch(0.17 0.025 148 / 0.18) 0%,
+      oklch(0.17 0.025 148 / 0.36) 45%,
+      oklch(0.17 0.025 148 / 0.66) 100%
     );
   }
   .about-hero {
@@ -672,9 +683,9 @@ main section img[alt]:not(.conference-hero-image) {
   .about-hero > .photo-overlay {
     background: linear-gradient(
       to bottom,
-      oklch(0.17 0.025 148 / 0.22) 0%,
-      oklch(0.17 0.025 148 / 0.45) 45%,
-      oklch(0.17 0.025 148 / 0.8) 100%
+      oklch(0.17 0.025 148 / 0.16) 0%,
+      oklch(0.17 0.025 148 / 0.36) 45%,
+      oklch(0.17 0.025 148 / 0.66) 100%
     );
   }
   .about-hero h1 {
@@ -692,9 +703,9 @@ main section img[alt]:not(.conference-hero-image) {
   .program-hero > .photo-overlay {
     background: linear-gradient(
       to bottom,
-      oklch(0.17 0.025 148 / 0.25) 0%,
-      oklch(0.17 0.025 148 / 0.45) 45%,
-      oklch(0.17 0.025 148 / 0.8) 100%
+      oklch(0.17 0.025 148 / 0.18) 0%,
+      oklch(0.17 0.025 148 / 0.36) 45%,
+      oklch(0.17 0.025 148 / 0.66) 100%
     );
   }
   .program-hero h1 {

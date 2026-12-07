@@ -4,6 +4,7 @@ const heroImg = heroImgAsset.url;
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { PageHero, Section } from "@/components/site/Bits";
+import { trackAccent } from "@/lib/accents";
 import {
   PAST_EDITIONS,
   PAST_EDITIONS_FR,
@@ -47,13 +48,14 @@ function PastEditions() {
       />
       <Section title={fr ? "2021 et 2024" : "2021 and 2024"}>
         <div className="grid gap-6 md:grid-cols-2">
-          {editions.map((e) => (
+          {editions.map((e, i) => (
             <div
               key={e.year}
-              className="lime-card relative overflow-hidden rounded-sm border border-border p-8 card-hover"
+              style={trackAccent(i + 1)}
+              className="lime-card card-accent relative overflow-hidden rounded-sm border border-border p-8 card-hover"
             >
-              <div className="absolute inset-x-0 top-0 h-1 bg-primary" />
-              <div className="text-5xl font-bold text-primary">{e.year}</div>
+              <div className="card-rule absolute inset-x-0 top-0 h-1 bg-primary" />
+              <div className="card-label text-5xl font-bold text-primary">{e.year}</div>
               <p className="mt-3 font-semibold">{e.title}</p>
               <p className="text-sm text-muted-foreground">{e.dates}</p>
               <p className="mt-4 font-medium italic">“{e.theme}”</p>
