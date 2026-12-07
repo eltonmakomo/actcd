@@ -160,7 +160,7 @@ function Home() {
           fetchPriority="high"
         />
         <div className="photo-overlay absolute inset-0" />
-        <div className="conference-hero-inner mx-auto max-w-7xl px-5 md:px-10">
+        <div className="conference-hero-inner px-5 md:px-10">
           <div className="hero-edition">{fr ? "3e édition · 2027" : "3rd edition · 2027"}</div>
           <h1 className="hero-title">
             {fr
