@@ -153,7 +153,7 @@ function Hub() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-[center_1%]"
+        imgClassName="object-[center_20%]"
         className="hub-hero"
         title={fr ? "Centre de ressources" : "Resource Center"}
       />
