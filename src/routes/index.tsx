@@ -3,9 +3,7 @@ import { cn } from "@/lib/utils";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarDays, Download, MapPin } from "lucide-react";
 import { Countdown } from "@/components/site/Countdown";
-import heroAssetUrl from "@/assets/home-students-right.jpg?url";
-import heroPortraitUrl from "@/assets/home-students-right-portrait.jpg?url";
-import heroPhoneUrl from "@/assets/home-students-right-phone.jpg?url";
+import heroAssetUrl from "@/assets/home-savanna.jpg?url";
 const heroAsset = { url: heroAssetUrl };
 const hero = heroAsset.url;
 import delegatesAssetUrl from "@/assets/delegates-banner.jpg?url";
@@ -138,19 +136,17 @@ function Home() {
     <>
       <section className="conference-hero">
         <picture>
-          <source media="(max-width: 639px)" srcSet={heroPhoneUrl} />
-          <source media="(max-width: 1023px)" srcSet={heroPortraitUrl} />
         <img
           src={hero}
           alt={
             fr
-              ? "Étudiants souriants debout en groupe sur un campus, l'un tenant un dossier vert"
-              : "Smiling students standing together on a campus, one holding a green folder"
+              ? "Savane africaine verdoyante sous un ciel nuageux, avec des acacias et des collines"
+              : "Lush African savanna with acacia trees and hills under a dramatic cloudy sky"
           }
           className="conference-hero-image"
           fetchPriority="high"
-          width={1792}
-          height={1008}
+          width={2560}
+          height={1622}
         />
         </picture>
         <div className="photo-overlay absolute inset-0" />

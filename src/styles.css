@@ -700,7 +700,7 @@ main section img[alt]:not(.conference-hero-image) {
 /* The edited portrait keeps the heading over empty campus background. */
 @media (min-width: 640px) and (max-width: 1023px) {
   .conference-hero-image {
-    object-position: center bottom;
+    object-position: center center;
   }
   /* The narrower column keeps the heading and the theme on two lines each. */
   .hero-title {
@@ -719,7 +719,7 @@ main section img[alt]:not(.conference-hero-image) {
   }
   /* The phone photo keeps the smaller group below the heading, fully in frame. */
   .conference-hero-image {
-    object-position: center bottom;
+    object-position: center center;
   }
   /* A slightly deeper scrim keeps the white title readable where the students'
      faces sit behind the text. */
