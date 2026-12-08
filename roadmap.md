@@ -56,3 +56,4 @@
 
 - [x] Update the media-house figure to +20 in both languages; Home and Media checked in the browser.
 - [x] Restore the previous text-only Past editions cards, preserving Home photos and the communiqué download; verified at desktop and preview widths.
+- [x] Give the Program plenary cards a richer hover: lift, lime top rule sweep, light sheen, lime heading and drawn rule; verified at desktop and phone.

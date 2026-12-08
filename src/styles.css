@@ -461,6 +461,91 @@ main section img[alt]:not(.conference-hero-image) {
   animation-fill-mode: backwards;
 }
 
+/* Plenary cards: solid forest surfaces. On hover the card lifts on a deep
+   green shadow, a lime rule draws across the top edge, a soft light sheen
+   sweeps once across the surface, the heading turns lime and a short lime
+   rule draws out under it. */
+.plenary-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+}
+.plenary-card > * {
+  position: relative;
+  z-index: 1;
+}
+.plenary-card::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 3px;
+  z-index: 2;
+  background: linear-gradient(90deg, var(--lime), var(--lime-deep));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.plenary-card::after {
+  content: "";
+  position: absolute;
+  top: -25%;
+  bottom: -25%;
+  left: -70%;
+  width: 55%;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    oklch(0.9 0.15 130 / 0.2),
+    transparent
+  );
+  transform: skewX(-14deg);
+}
+.plenary-card:hover,
+.plenary-card:focus-within {
+  transform: translateY(-6px);
+  border-color: color-mix(in oklab, var(--lime) 45%, transparent);
+  box-shadow:
+    0 24px 46px -22px color-mix(in oklab, var(--forest) 75%, transparent),
+    0 0 0 1px color-mix(in oklab, var(--lime) 16%, transparent);
+}
+.plenary-card:hover::before,
+.plenary-card:focus-within::before {
+  transform: scaleX(1);
+}
+.plenary-card:hover::after,
+.plenary-card:focus-within::after {
+  animation: plenary-sheen 0.9s ease-out;
+}
+@keyframes plenary-sheen {
+  to {
+    left: 125%;
+  }
+}
+.plenary-title {
+  transition: color 0.35s ease;
+}
+.plenary-card:hover .plenary-title,
+.plenary-card:focus-within .plenary-title {
+  color: var(--lime);
+}
+.plenary-rule {
+  display: block;
+  height: 3px;
+  width: 0;
+  margin-top: 12px;
+  background: var(--lime);
+  transition: width 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.plenary-card:hover .plenary-rule,
+.plenary-card:focus-within .plenary-rule {
+  width: 3rem;
+}
+
 .conference-hero {
   position: relative;
   isolation: isolate;
