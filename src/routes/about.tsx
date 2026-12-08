@@ -121,56 +121,43 @@ function About() {
               {fr ? (
                 <>
                   <p>
-                    Deux décennies après l'entrée en vigueur de la Convention-cadre de l'OMS pour la
-                    lutte antitabac, l'Afrique a réalisé de réels progrès : 44 des 47 pays de la
-                    Région africaine de l'OMS ont ratifié la Convention. L'environnement continue
-                    d'évoluer avec les nouveaux produits de la nicotine, l'ingérence de l'industrie,
-                    le commerce illicite et des financements limités.
+                    La 3e Conférence africaine sur la lutte antitabac et le développement est la
+                    plateforme phare du continent pour faire avancer la lutte antitabac comme facteur
+                    de santé, de développement et de souveraineté. The African Capacity Building
+                    Foundation convoque la Conférence en tant qu'agence spécialisée de l'Union
+                    africaine pour le développement des capacités, avec le ministère de la Santé du
+                    Kenya, la Commission de l'Union africaine, l'Africa CDC et d'autres partenaires
+                    stratégiques.
                   </p>
                   <p>
-                    L'Afrique compte la population la plus jeune du monde, avec plus de 60 % de ses
-                    habitants âgés de moins de 25 ans. L'urbanisation rapide, la mise en œuvre
-                    inégale des politiques et le marketing agressif de l'industrie créent les
-                    conditions d'une hausse du tabagisme en l'absence d'action décisive. The African
-                    Capacity Building Foundation convoque la Conférence en tant qu'agence
-                    spécialisée de l'Union africaine pour le développement des capacités, dans la
-                    continuité de la première édition de 2021 et de la deuxième à Accra, au Ghana,
-                    en 2024.
-                  </p>
-                  <p>
-                    Le thème traduit la nécessité de consolider les acquis africains de la lutte
-                    antitabac tout en inscrivant celle-ci dans la volonté du continent d'affirmer sa
-                    souveraineté sanitaire. La souveraineté sanitaire signifie renforcer la capacité
-                    de l'Afrique à déterminer, financer et mettre en œuvre ses priorités de santé
-                    publique dans l'intérêt public, grâce à des institutions capables, à une
-                    élaboration des politiques protégée des intérêts commerciaux, à des données
-                    produites en Afrique et à un financement intérieur durable.
+                    La Conférence réunit des décideurs, des chercheurs, des responsables de santé
+                    publique, la société civile, des jeunes et des partenaires du développement de
+                    toute l'Afrique et d'ailleurs. Pendant deux jours à Nairobi, elle transforme les
+                    données probantes africaines en politiques et en actions, renforce les capacités
+                    institutionnelles et individuelles en matière de lutte antitabac et bâtit les
+                    partenariats et l'engagement qui protègent les générations présentes et futures.
+                    La troisième édition s'appuie sur la première, tenue en ligne en 2021, et sur la
+                    deuxième, convoquée à Accra, au Ghana, en 2024.
                   </p>
                 </>
               ) : (
                 <>
                   <p>
-                    Two decades after the WHO Framework Convention on Tobacco Control entered into
-                    force, Africa has made real progress, with 44 of the 47 countries in the WHO
-                    African Region having ratified the Convention. The environment continues to
-                    shift through emerging nicotine products, industry interference, illicit trade
-                    and constrained financing.
+                    The 3rd Africa Conference on Tobacco Control and Development is the continent's
+                    flagship platform for advancing tobacco control as a driver of health,
+                    development and sovereignty. The African Capacity Building Foundation convenes
+                    the Conference as the African Union's specialized agency for capacity
+                    development, with the Ministry of Health of Kenya, the African Union Commission,
+                    the Africa CDC and other strategic partners.
                   </p>
                   <p>
-                    Africa holds the world's youngest population, with more than 60% of its people
-                    under the age of 25. Rapid urbanization, uneven policy implementation and
-                    aggressive industry marketing create conditions for a rise in tobacco use
-                    without decisive action. The African Capacity Building Foundation convenes the
-                    Conference as the African Union's specialized agency for capacity development,
-                    building on the first edition in 2021 and the second in Accra, Ghana, in 2024.
-                  </p>
-                  <p>
-                    The theme reflects the need to secure Africa's tobacco control gains while
-                    positioning tobacco control within the continent's drive for health sovereignty.
-                    Health sovereignty means strengthening Africa's capacity to determine, finance
-                    and implement its public health priorities in the public interest, through
-                    capable institutions, policymaking protected from commercial interests,
-                    African-generated evidence and sustainable domestic financing.
+                    The Conference brings together policymakers, researchers, public health leaders,
+                    civil society, youth and development partners from across Africa and beyond.
+                    Over two days in Nairobi, it turns African evidence into policy and action,
+                    strengthens institutional and individual capacity for tobacco control, and
+                    builds the partnerships and commitment that protect present and future
+                    generations. The third edition builds on the first, held virtually in 2021, and
+                    the second, convened in Accra, Ghana, in 2024.
                   </p>
                 </>
               )}

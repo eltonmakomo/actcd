@@ -48,3 +48,4 @@
 - [x] Edit the students photo instead of moving the home banner text; restore its centred container and previous heading widths, with separate landscape and narrow photo compositions.
 - [x] Make the partner logo tiles read as raised 3D slabs: an all-round shadow wrap that bounds every corner, plus wider spacing between tiles; checked at desktop and the preview width.
 - [x] Soften the partner logo tile shadow a little while keeping every corner defined; measured at desktop and the preview width.
+- [x] Replace the About page narrative with the owner-supplied two-paragraph copy in English and French; checked both languages at desktop, the preview width and phone, with columns still equal height and no blank area below the theme panel.
