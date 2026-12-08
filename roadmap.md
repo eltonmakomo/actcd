@@ -60,4 +60,4 @@
 - [x] Put a photo on the Speakers banner: the delegate speaking at the microphone, cropped to a wide strip so his whole face stays in frame at every width and the title sits on the clear wall to his left; checked at desktop, preview and phone, in English and French.
 - [x] Replace the repeated Speakers banner photo with a fresh front-facing group image from Elton’s Drive; checked at desktop, preview and phone widths.
 - [x] Audit all pages and replace duplicate editorial photos with unique Drive selections; browser audit found no repeated editorial image URLs.
-- [ ] Confirm whether matching speaker portraits should remain on Home, Speakers and profile pop-ups; awaiting the owner’s answer.
+- [x] Keep speaker profiles and matching portraits unchanged on Home, Speakers and profile pop-ups, as confirmed by the owner.
