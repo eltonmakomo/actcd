@@ -4,7 +4,7 @@ const heroImg = heroImgAsset.url;
 import themeImgAssetUrl from "@/assets/panel-session.jpg?url";
 const themeImgAsset = { url: themeImgAssetUrl };
 const themeImg = themeImgAsset.url;
-import objectivesImgAssetUrl from "@/assets/africa-tobacco-day-2e-44-of-50.jpg?url";
+import objectivesImgAssetUrl from "@/assets/edition-2024.jpg?url";
 const objectivesImgAsset = { url: objectivesImgAssetUrl };
 const objectivesImg = objectivesImgAsset.url;
 import { CalendarDays, Globe, Languages, MapPin } from "lucide-react";
@@ -225,8 +225,8 @@ function About() {
               src={objectivesImg}
               alt={
                 fr
-                  ? "Une déléguée présentant au pupitre lors de la 2e ACTCD, Accra 2024"
-                  : "A delegate presenting at the podium during the 2nd ACTCD, Accra 2024"
+                  ? "Trois délégués face à l'objectif lors de la 2e ACTCD, Accra 2024"
+                  : "Three delegates facing the camera during the 2nd ACTCD, Accra 2024"
               }
               loading="lazy"
               className="aspect-[16/10] w-full object-cover transition duration-700 card-zoom"
