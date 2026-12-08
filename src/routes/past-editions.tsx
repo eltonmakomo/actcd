@@ -5,7 +5,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Download } from "lucide-react";
 import communiqueEn from "@/assets/docs/Communique_Final_1330hrs_ACTD.docx?url";
 import communiqueFr from "@/assets/docs/Communique_Final_1330hrs_ACTD_french.docx?url";
-import { editionImages } from "@/lib/edition-images";
 import { PageHero, Section } from "@/components/site/Bits";
 import { trackAccent } from "@/lib/accents";
 import {
@@ -58,14 +57,6 @@ function PastEditions() {
               className="card-accent relative overflow-hidden rounded-sm border border-border p-8 card-hover"
             >
               <div className="card-rule absolute inset-x-0 top-0 h-1 bg-primary" />
-              {editionImages[e.year] && (
-                <img
-                  src={editionImages[e.year]?.url}
-                  alt={fr ? editionImages[e.year]?.altFr : editionImages[e.year]?.alt}
-                  loading="lazy"
-                  className="mb-6 aspect-[16/9] w-full object-contain"
-                />
-              )}
               <div className="card-label text-5xl font-bold text-primary">{e.year}</div>
               <p className="mt-3 font-semibold">{e.title}</p>
               <p className="text-sm text-muted-foreground">{e.dates}</p>

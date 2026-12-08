@@ -55,3 +55,4 @@
 - [x] Clarify the selected key resolutions and add full communiqué downloads; English and French Word files downloaded and verified.
 
 - [x] Update the media-house figure to +20 in both languages; Home and Media checked in the browser.
+- [x] Restore the previous text-only Past editions cards, preserving Home photos and the communiqué download; verified at desktop and preview widths.
