@@ -788,6 +788,26 @@ main section img[alt]:not(.conference-hero-image) {
   .program-hero > div {
     padding-top: 40px;
   }
+  /* Speakers banner: the whole photo height is visible on phones, so the title
+     sits at the bottom over the empty floor instead of over the speaker. */
+  .speakers-hero {
+    min-height: 320px;
+    align-items: flex-end;
+  }
+  .speakers-hero > .photo-overlay {
+    background: linear-gradient(
+      to bottom,
+      oklch(0.17 0.025 148 / 0.18) 0%,
+      oklch(0.17 0.025 148 / 0.36) 45%,
+      oklch(0.17 0.025 148 / 0.66) 100%
+    );
+  }
+  .speakers-hero h1 {
+    font-size: 32px;
+  }
+  .speakers-hero > div {
+    padding-top: 40px;
+  }
   .page-intro-gradient {
     min-height: 320px;
   }

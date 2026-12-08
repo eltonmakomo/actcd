@@ -1,4 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
+import heroImgAssetUrl from "@/assets/speakers-banner.jpg?url";
+const heroImgAsset = { url: heroImgAssetUrl };
+const heroImg = heroImgAsset.url;
 import { PageHero, Section } from "@/components/site/Bits";
 import { SpeakerGrid } from "@/components/site/SpeakerGrid";
 import { useLang } from "@/lib/i18n";
@@ -25,7 +28,12 @@ function Speakers() {
   const { fr } = useLang();
   return (
     <>
-      <PageHero title={fr ? "Intervenants" : "Speakers"} gradient />
+      <PageHero
+        title={fr ? "Intervenants" : "Speakers"}
+        image={heroImg}
+        imgClassName="object-[center_35%]"
+        className="speakers-hero"
+      />
       <Section>
         <SpeakerGrid />
       </Section>
