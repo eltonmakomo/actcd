@@ -50,3 +50,8 @@
 - [x] Soften the partner logo tile shadow a little while keeping every corner defined; measured at desktop and the preview width.
 - [x] Replace the About page narrative with the owner-supplied two-paragraph copy in English and French; checked both languages at desktop, the preview width and phone, with columns still equal height and no blank area below the theme panel.
 - [x] Move the "ACTCD in numbers" band to sit directly after the conference tracks on the home page; order verified at desktop, preview and phone widths.
+
+- [x] Select authentic virtual and branded 2024 photos and update both past-edition displays; checked at desktop, preview and phone widths.
+- [x] Clarify the selected key resolutions and add full communiqué downloads; English and French Word files downloaded and verified.
+
+- [x] Update the media-house figure to +20 in both languages; Home and Media checked in the browser.
