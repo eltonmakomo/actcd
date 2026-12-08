@@ -788,11 +788,15 @@ main section img[alt]:not(.conference-hero-image) {
   .program-hero > div {
     padding-top: 40px;
   }
-  /* Speakers banner: the whole photo height is visible on phones, so the title
-     sits at the bottom over the empty floor instead of over the speaker. */
+  /* Keep the complete panel in a photo band above the phone title. */
   .speakers-hero {
     min-height: 320px;
     align-items: flex-end;
+    background: var(--forest);
+  }
+  .speakers-hero .page-intro-image {
+    object-fit: contain;
+    object-position: center top;
   }
   .speakers-hero > .photo-overlay {
     background: linear-gradient(
@@ -811,6 +815,10 @@ main section img[alt]:not(.conference-hero-image) {
   .page-intro-gradient {
     min-height: 320px;
   }
+}
+/* Position the title below the panel's faces, without changing banner height. */
+.speakers-hero {
+  align-items: flex-end;
 }
 /* Media banner: the photo is a 4.5:1 panorama of camera and audio gear. On a
    narrow, tall banner a cover crop would show only a vertical sliver of it, so

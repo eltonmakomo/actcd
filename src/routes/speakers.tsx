@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import heroImgAssetUrl from "@/assets/speakers-banner.jpg?url";
+import heroImgAssetUrl from "@/assets/panel-session.jpg?url";
 const heroImgAsset = { url: heroImgAssetUrl };
 const heroImg = heroImgAsset.url;
 import { PageHero, Section } from "@/components/site/Bits";
