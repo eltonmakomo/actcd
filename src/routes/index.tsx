@@ -11,7 +11,21 @@ const delegatesAsset = { url: delegatesAssetUrl };
 import plenaryAssetUrl from "@/assets/plenary.jpg?url";
 const plenaryAsset = { url: plenaryAssetUrl };
 const plenary = plenaryAsset.url;
-import { editionImages } from "@/lib/edition-images";
+import edition2021Url from "@/assets/delegates-laptops.jpg?url";
+import edition2024Url from "@/assets/edition-2024.jpg?url";
+
+const editionImages: Record<string, { url: string; alt: string; altFr: string }> = {
+  "2021": {
+    url: edition2021Url,
+    alt: "Delegates participating in the virtual first ACTCD edition",
+    altFr: "Délégués participant à la première édition virtuelle de l’ACTCD",
+  },
+  "2024": {
+    url: edition2024Url,
+    alt: "Three delegates at the second ACTCD edition in Accra",
+    altFr: "Trois délégués à la deuxième édition de l’ACTCD à Accra",
+  },
+};
 import conceptNoteUrl from "@/assets/docs/3rd_ACTD_Concept_Note_-_Abridged.docx?url";
 const conceptNote = { url: conceptNoteUrl };
 import gokLogoAssetUrl from "@/assets/partners/government-of-kenya.png?url";
@@ -396,7 +410,7 @@ function Home() {
                       src={image.url}
                       alt={fr ? image.altFr : image.alt}
                       loading="lazy"
-                      className="aspect-[16/9] w-full object-contain card-zoom"
+                      className="aspect-[16/9] w-full object-cover card-zoom"
                     />
                   </figure>
                   <div className={index % 2 ? "md:order-1" : ""}>
