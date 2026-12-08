@@ -317,7 +317,30 @@ function Home() {
             );
           })}
         </div>
-      </Section>
+       </Section>
+
+      <section aria-labelledby="numbers-heading" className="border-y border-border bg-secondary/45 py-14 md:py-16">
+        <div className="mx-auto max-w-7xl px-5 md:px-10">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 id="numbers-heading" className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">
+              {fr ? "L’ACTCD en chiffres" : "ACTCD in numbers"}
+            </h2>
+            <p className="eyebrow text-primary">2021 — 2024 — 2027</p>
+          </div>
+          <div className="mt-9 grid grid-cols-2 border-y border-border md:grid-cols-4">
+            {impact.map((n) => (
+              <div key={n.label} className="impact-stat">
+                <p className="whitespace-nowrap text-[54px] font-medium leading-none tracking-tight text-primary sm:text-[64px] md:text-[68px] lg:text-[88px]">
+                  <CountUp value={n.figure} />
+                </p>
+                <p className="mt-5 text-sm font-semibold leading-snug text-foreground md:text-base">
+                  {n.label}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Speakers */}
       <Section title={fr ? "Intervenants vedettes" : "Featured Speakers"}>
@@ -405,29 +428,6 @@ function Home() {
                 </article>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="numbers-heading" className="border-b border-border bg-secondary/45 py-14 md:py-16">
-        <div className="mx-auto max-w-7xl px-5 md:px-10">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <h2 id="numbers-heading" className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">
-              {fr ? "L’ACTCD en chiffres" : "ACTCD in numbers"}
-            </h2>
-            <p className="eyebrow text-primary">2021 — 2024 — 2027</p>
-          </div>
-          <div className="mt-9 grid grid-cols-2 border-y border-border md:grid-cols-4">
-            {impact.map((n) => (
-              <div key={n.label} className="impact-stat">
-                <p className="whitespace-nowrap text-[54px] font-medium leading-none tracking-tight text-primary sm:text-[64px] md:text-[68px] lg:text-[88px]">
-                  <CountUp value={n.figure} />
-                </p>
-                <p className="mt-5 text-sm font-semibold leading-snug text-foreground md:text-base">
-                  {n.label}
-                </p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
