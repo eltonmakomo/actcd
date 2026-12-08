@@ -40,3 +40,4 @@ use the editor.
 
 - Use separate edited landscape and portrait home-banner photos with `<picture>` sources; this keeps the shared text alignment intact while adapting the photo composition.
 - Home Past editions photos are the original bundled 2021/2024 images in `src/routes/index.tsx`; the Past editions page keeps text-only cards (owner choice).
+- Assign each editorial photograph to one site location; check asset references before adding photos so page imagery does not repeat.

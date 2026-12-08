@@ -4,9 +4,8 @@ const heroImg = heroImgAsset.url;
 import themeImgAssetUrl from "@/assets/panel-session.jpg?url";
 const themeImgAsset = { url: themeImgAssetUrl };
 const themeImg = themeImgAsset.url;
-import objectivesImgAssetUrl from "@/assets/edition-2024.jpg?url";
-const objectivesImgAsset = { url: objectivesImgAssetUrl };
-const objectivesImg = objectivesImgAsset.url;
+import objectivesImgAsset from "@/assets/about-drive-discussion.jpg.asset.json";
+const objectivesImg = `https://africa-tobacco-science-gathering.lovable.app${objectivesImgAsset.url}`;
 import { CalendarDays, Globe, Languages, MapPin } from "lucide-react";
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero, Section } from "@/components/site/Bits";
@@ -225,11 +224,11 @@ function About() {
               src={objectivesImg}
               alt={
                 fr
-                  ? "Trois délégués face à l'objectif lors de la 2e ACTCD, Accra 2024"
-                  : "Three delegates facing the camera during the 2nd ACTCD, Accra 2024"
+                  ? "Trois participants à une séance de discussion lors de la 2e ACTCD, Accra 2024"
+                  : "Three participants in a discussion session during the 2nd ACTCD, Accra 2024"
               }
               loading="lazy"
-              className="aspect-[16/10] w-full object-cover transition duration-700 card-zoom"
+              className="aspect-[7/5] w-full object-cover transition duration-700 card-zoom"
             />
             <div className="absolute inset-x-0 bottom-0 h-1 bg-primary" />
           </figure>
