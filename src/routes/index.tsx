@@ -12,7 +12,10 @@ import plenaryAssetUrl from "@/assets/plenary.jpg?url";
 const plenaryAsset = { url: plenaryAssetUrl };
 const plenary = plenaryAsset.url;
 import edition2021Url from "@/assets/delegates-laptops.jpg?url";
-import edition2024Url from "@/assets/edition-2024.jpg?url";
+import edition2024Asset from "@/assets/edition-2024-group.jpg.asset.json";
+
+// Absolute asset URL also works when the site is run on another host.
+const assetHost = "https://africa-tobacco-science-gathering.lovable.app";
 
 const editionImages: Record<string, { url: string; alt: string; altFr: string }> = {
   "2021": {
@@ -21,9 +24,9 @@ const editionImages: Record<string, { url: string; alt: string; altFr: string }>
     altFr: "Délégués participant à la première édition virtuelle de l’ACTCD",
   },
   "2024": {
-    url: edition2024Url,
-    alt: "Three delegates at the second ACTCD edition in Accra",
-    altFr: "Trois délégués à la deuxième édition de l’ACTCD à Accra",
+    url: `${assetHost}${edition2024Asset.url}`,
+    alt: "Six delegates holding the ACTCD 2024 photo frame at the second conference in Accra",
+    altFr: "Six délégués tenant le cadre photo ACTCD 2024 à la deuxième conférence d’Accra",
   },
 };
 import conceptNoteUrl from "@/assets/docs/3rd_ACTD_Concept_Note_-_Abridged.docx?url";

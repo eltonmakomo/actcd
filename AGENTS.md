@@ -39,5 +39,5 @@ use the editor.
 - Keep existing bundled media and document `?url` imports; new downloaded media uses asset pointers with absolute published-host URLs so it also resolves on alternate hosts.
 
 - Use separate edited landscape and portrait home-banner photos with `<picture>` sources; this keeps the shared text alignment intact while adapting the photo composition.
-- Home Past editions photos are the original bundled 2021/2024 images in `src/routes/index.tsx`; the Past editions page keeps text-only cards (owner choice).
+- Home Past editions photos live in `src/routes/index.tsx`: 2021 is the bundled `delegates-laptops.jpg` via `?url`, 2024 is the `edition-2024-group.jpg` asset pointer with the absolute published-host URL; the Past editions page keeps text-only cards (owner choice).
 - Assign each editorial photograph to one site location; check asset references before adding photos so page imagery does not repeat.

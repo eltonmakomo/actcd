@@ -61,3 +61,4 @@
 - [x] Replace the repeated Speakers banner photo with a fresh front-facing group image from Elton’s Drive; checked at desktop, preview and phone widths.
 - [x] Audit all pages and replace duplicate editorial photos with unique Drive selections; browser audit found no repeated editorial image URLs.
 - [x] Keep speaker profiles and matching portraits unchanged on Home, Speakers and profile pop-ups, as confirmed by the owner.
+- [x] Replace the home page 2024 Past editions photo with the owner-supplied group photo of six delegates holding the ACTCD 2024 frame; verified at desktop, preview and phone, in English and French.
