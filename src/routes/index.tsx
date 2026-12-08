@@ -434,7 +434,7 @@ function Home() {
           className="absolute inset-0 -z-20 h-full w-full object-cover"
         />
         <div className="join-scrim absolute inset-0 -z-10" />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-5 md:px-10 lg:grid-cols-[1fr_auto]">
+        <div className="relative mx-auto max-w-7xl px-5 md:px-10">
           <div>
             <p className="eyebrow text-lime-soft">
               {fr ? "Conférence à venir · Hybride" : "Upcoming conference · Hybrid"}
@@ -451,6 +451,16 @@ function Home() {
               <div>
                 <dt className="text-forest-foreground/70">{fr ? "Dates" : "Dates"}</dt>
                 <dd className="mt-1 font-semibold">{ev.dates}</dd>
+                <dd className="mt-5">
+                  <Button asChild variant="lime" size="lg">
+                    <a
+                      href={`mailto:comms@theacbf.org?subject=${encodeURIComponent(fr ? "Inscription — ACTCD 2027" : "Registration — ACTCD 2027")}`}
+                    >
+                      {fr ? "S'inscrire ici" : "Register Here"}
+                      <ArrowRight />
+                    </a>
+                  </Button>
+                </dd>
               </div>
               <div>
                 <dt className="text-forest-foreground/70">{fr ? "Lieu" : "Location"}</dt>
@@ -468,14 +478,6 @@ function Home() {
               </div>
             </dl>
           </div>
-          <Button asChild variant="lime" size="lg" className="justify-self-start">
-            <a
-              href={`mailto:comms@theacbf.org?subject=${encodeURIComponent(fr ? "Inscription — ACTCD 2027" : "Registration — ACTCD 2027")}`}
-            >
-              {fr ? "S'inscrire ici" : "Register Here"}
-              <ArrowRight />
-            </a>
-          </Button>
         </div>
       </section>
     </>
