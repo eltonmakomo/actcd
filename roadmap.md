@@ -57,3 +57,4 @@
 - [x] Update the media-house figure to +20 in both languages; Home and Media checked in the browser.
 - [x] Restore the previous text-only Past editions cards, preserving Home photos and the communiqué download; verified at desktop and preview widths.
 - [x] Give the Program plenary cards a richer hover: lift, lime top rule sweep, light sheen, lime heading and drawn rule; verified at desktop and phone.
+- [x] Put a photo on the Speakers banner: the delegate speaking at the microphone, cropped to a wide strip so his whole face stays in frame at every width and the title sits on the clear wall to his left; checked at desktop, preview and phone, in English and French.
