@@ -736,11 +736,16 @@ main section img[alt]:not(.conference-hero-image) {
   .page-intro-photo {
     min-height: 320px;
   }
+  /* Resource Center banner: the hall photo is 3:2, so a cover crop on a narrow
+     phone banner slices the people at the frame edge. Show the complete photo
+     in a band across the top instead, with the title below it. */
   .hub-hero {
     align-items: flex-end;
+    background: var(--forest);
   }
   .hub-hero .page-intro-image {
-    object-position: 53% 50%;
+    object-fit: contain;
+    object-position: center top;
   }
   .hub-hero > .photo-overlay {
     background: linear-gradient(

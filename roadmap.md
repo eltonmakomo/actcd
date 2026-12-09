@@ -63,3 +63,4 @@
 - [x] Keep speaker profiles and matching portraits unchanged on Home, Speakers and profile pop-ups, as confirmed by the owner.
 - [x] Replace the home page 2024 Past editions photo with the owner-supplied group photo of six delegates holding the ACTCD 2024 frame; verified at desktop, preview and phone, in English and French.
 - [x] Replace the home page 2021 Past editions photo with the owner-supplied virtual-meeting photo, pinned to the photo's top edge so his head stays whole; verified at desktop, preview and phone, in English and French.
+- [x] Use the plenary hall in session photo for the Resource Center banner, with the complete photo in a band above the title on phones; checked at desktop, preview and phone, in English and French.
