@@ -742,6 +742,9 @@ main section img[alt]:not(.conference-hero-image) {
   .hub-hero {
     align-items: flex-end;
     background: var(--forest);
+    /* The 3:2 photo is ~260px tall at phone width, so the banner grows to keep
+       the complete photo above the title rather than behind it. */
+    min-height: 430px;
   }
   .hub-hero .page-intro-image {
     object-fit: contain;

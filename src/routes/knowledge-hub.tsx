@@ -20,9 +20,9 @@ import rep21Url from "@/assets/docs/Conference_Report_Final_Version_14_Feb_2022_
 const rep21 = { url: rep21Url };
 import postUrl from "@/assets/docs/2nd_ACTD_Post-Assessment_Report_rev1.docx?url";
 const post = { url: postUrl };
-import heroImgAssetUrl from "@/assets/about-structure.jpg?url";
-const heroImgAsset = { url: heroImgAssetUrl };
-const heroImg = heroImgAsset.url;
+// CDN pointer served through the published host so it resolves on any host.
+import hubPointer from "@/assets/hub-presenter.jpg.asset.json";
+const heroImg = `https://africa-tobacco-science-gathering.lovable.app${hubPointer.url}`;
 import { createFileRoute } from "@tanstack/react-router";
 import { Download, FileText } from "lucide-react";
 import { PageHero, Section } from "@/components/site/Bits";
@@ -44,6 +44,8 @@ export const Route = createFileRoute("/knowledge-hub")({
         property: "og:description",
         content: "Official documents and knowledge products of the Conference.",
       },
+      { property: "og:image", content: heroImg },
+      { name: "twitter:image", content: heroImg },
     ],
   }),
   component: Hub,
@@ -153,7 +155,7 @@ function Hub() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-[center_40%]"
+        imgClassName="object-[center_32%]"
         className="hub-hero"
         title={fr ? "Centre de ressources" : "Resource Center"}
       />
