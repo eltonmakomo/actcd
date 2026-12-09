@@ -10,7 +10,7 @@ const delegatesAsset = { url: delegatesAssetUrl };
 import plenaryAssetUrl from "@/assets/plenary.jpg?url";
 const plenaryAsset = { url: plenaryAssetUrl };
 const plenary = plenaryAsset.url;
-import edition2021Asset from "@/assets/edition-2021-virtual.jpg.asset.json";
+import edition2021Asset from "@/assets/edition-2021-online-meeting.png.asset.json";
 import edition2024Asset from "@/assets/edition-2024-group.jpg.asset.json";
 
 // Absolute asset URL also works when the site is run on another host.
@@ -19,10 +19,9 @@ const assetHost = "https://africa-tobacco-science-gathering.lovable.app";
 const editionImages: Record<string, { url: string; alt: string; altFr: string; pos?: string }> = {
   "2021": {
     url: `${assetHost}${edition2021Asset.url}`,
-    alt: "A delegate joining the virtual first ACTCD edition from home, taking notes while participants appear on his laptop screen",
-    altFr: "Un délégué participant à la première édition virtuelle de l’ACTCD depuis chez lui, prenant des notes pendant que les participants apparaissent sur l’écran de son ordinateur",
-    // The photo is framed tightly above his head, so keep the crop on its top edge.
-    pos: "center 0%",
+    alt: "A delegate taking part in an online meeting, with participants shown on a laptop screen",
+    altFr: "Un délégué participant à une réunion en ligne, avec les participants affichés sur l’écran d’un ordinateur portable",
+    pos: "center 60%",
   },
   "2024": {
     url: `${assetHost}${edition2024Asset.url}`,
@@ -276,7 +275,7 @@ function Home() {
           <div className="mt-9 grid grid-cols-2 border-y border-border md:grid-cols-4">
             {impact.map((n) => (
               <div key={n.label} className="impact-stat">
-                <p className="whitespace-nowrap text-[54px] font-medium leading-none tracking-tight text-primary sm:text-[64px] md:text-[68px] lg:text-[88px]">
+                <p className="whitespace-nowrap text-[54px] font-bold leading-none tracking-tight text-primary sm:text-[64px] md:text-[68px] lg:text-[88px]">
                   <CountUp value={n.figure} />
                 </p>
                 <p className="mt-5 text-sm font-semibold leading-snug text-foreground md:text-base">

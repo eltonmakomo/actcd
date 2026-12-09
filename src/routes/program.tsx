@@ -114,8 +114,8 @@ function Program() {
   const tracks = fr ? TRACKS_FR : TRACKS;
   const crossCutting = fr ? CROSS_CUTTING_FR : CROSS_CUTTING;
   const sideEvents = fr
-    ? ["Espace d'exposition : innovations, résultats de recherche et bonnes pratiques"]
-    : ["Exhibition area: innovations, research findings and best practices"];
+    ? ["Présentations orales sur les innovations, les résultats de recherche et les bonnes pratiques"]
+    : ["Oral Presentations on innovations, research findings and best practices"];
 
   return (
     <>
@@ -198,12 +198,7 @@ function Program() {
         </div>
       </Section>
       <Section
-        eyebrow={fr ? "Pistes de la Conférence" : "Conference tracks"}
-        title={
-          fr
-            ? "Sessions simultanées, présentations orales et affiches électroniques"
-            : "Simultaneous sessions, oral presentations and digital e-Posters"
-        }
+        title={fr ? "Pistes de la Conférence" : "Conference tracks"}
       >
         <div className="space-y-4">
           {tracks.map((t, i) => (
@@ -228,7 +223,7 @@ function Program() {
       </Section>
       <Section
         id="side-events"
-        title={fr ? "Expositions" : "Exhibitions"}
+        title="ACTD Talks"
         className="border-t border-border/60"
       >
         <div className="grid gap-8 lg:grid-cols-[5fr_7fr] lg:gap-12">

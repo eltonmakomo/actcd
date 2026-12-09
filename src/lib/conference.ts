@@ -63,7 +63,6 @@ export const CONVENERS = [
 ];
 
 export const PARTNERS = [
-  { name: "The African Capacity Building Foundation (ACBF)", short: "ACBF", logo: acbfLogo },
   { name: "Ministry of Health, Kenya", short: "Ministry of Health, Kenya", logo: mohKenyaLogo },
   { name: "African Union Commission", short: "African Union Commission", logo: aucLogo },
   { name: "Africa CDC", short: "Africa CDC", logo: africacdcLogo },

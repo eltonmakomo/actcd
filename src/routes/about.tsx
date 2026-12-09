@@ -121,42 +121,53 @@ function About() {
                 <>
                   <p>
                     La 3e Conférence africaine sur la lutte antitabac et le développement est la
-                    plateforme phare du continent pour faire avancer la lutte antitabac comme facteur
-                    de santé, de développement et de souveraineté. The African Capacity Building
-                    Foundation convoque la Conférence en tant qu'agence spécialisée de l'Union
-                    africaine pour le développement des capacités, avec le ministère de la Santé du
-                    Kenya, la Commission de l'Union africaine, l'Africa CDC et d'autres partenaires
+                    plateforme phare du continent pour faire progresser la lutte antitabac en tant
+                    que moteur de la santé publique, du développement durable et de la souveraineté
+                    sanitaire. La Conférence est convoquée par la Fondation pour le renforcement des
+                    capacités en Afrique (ACBF), agence spécialisée de l’Union africaine pour le
+                    développement des capacités, en partenariat avec le ministère de la Santé du
+                    Kenya, la Commission de l’Union africaine, l’Africa CDC et d’autres partenaires
                     stratégiques.
                   </p>
                   <p>
-                    La Conférence réunit des décideurs, des chercheurs, des responsables de santé
-                    publique, la société civile, des jeunes et des partenaires du développement de
-                    toute l'Afrique et d'ailleurs. Pendant deux jours à Nairobi, elle transforme les
-                    données probantes africaines en politiques et en actions, renforce les capacités
-                    institutionnelles et individuelles en matière de lutte antitabac et bâtit les
-                    partenariats et l'engagement qui protègent les générations présentes et futures.
-                    La troisième édition s'appuie sur la première, tenue en ligne en 2021, et sur la
-                    deuxième, convoquée à Accra, au Ghana, en 2024.
+                    S’appuyant sur sa première édition, tenue en ligne en 2021, et sur sa deuxième
+                    édition à Accra, au Ghana, en 2024, la Conférence réunira des décideurs, des
+                    chercheurs, des responsables de santé publique, la société civile, des jeunes et
+                    des partenaires du développement d’Afrique et d’ailleurs pour deux jours de
+                    dialogue et d’action collective à Nairobi.
+                  </p>
+                  <p>
+                    En mettant l’accent sur la traduction des données probantes produites en Afrique
+                    en politiques et en actions, la Conférence vise à renforcer les capacités
+                    institutionnelles et individuelles, à approfondir les partenariats stratégiques
+                    et à mobiliser l’engagement politique afin de faire progresser la lutte
+                    antitabac et de préserver la santé et le bien-être des générations présentes et
+                    futures.
                   </p>
                 </>
               ) : (
                 <>
                   <p>
-                    The 3rd Africa Conference on Tobacco Control and Development is the continent's
-                    flagship platform for advancing tobacco control as a driver of health,
-                    development and sovereignty. The African Capacity Building Foundation convenes
-                    the Conference as the African Union's specialized agency for capacity
-                    development, with the Ministry of Health of Kenya, the African Union Commission,
-                    the Africa CDC and other strategic partners.
+                    The 3rd Africa Conference on Tobacco Control and Development is the continent’s
+                    flagship platform for advancing tobacco control as a driver of public health,
+                    sustainable development and health sovereignty. The Conference is convened by
+                    the African Capacity Building Foundation (ACBF), the African Union’s specialized
+                    agency for capacity development, in partnership with the Ministry of Health of
+                    Kenya, the African Union Commission, Africa CDC and other strategic partners.
                   </p>
                   <p>
-                    The Conference brings together policymakers, researchers, public health leaders,
-                    civil society, youth and development partners from across Africa and beyond.
-                    Over two days in Nairobi, it turns African evidence into policy and action,
-                    strengthens institutional and individual capacity for tobacco control, and
-                    builds the partnerships and commitment that protect present and future
-                    generations. The third edition builds on the first, held virtually in 2021, and
-                    the second, convened in Accra, Ghana, in 2024.
+                    Building on its inaugural edition, held virtually in 2021, and its second
+                    edition in Accra, Ghana, in 2024, the Conference will bring together
+                    policymakers, researchers, public health leaders, civil society, youth and
+                    development partners from across Africa and beyond for two days of dialogue and
+                    collective action in Nairobi.
+                  </p>
+                  <p>
+                    With a focus on translating African-generated evidence into policy and action,
+                    the Conference seeks to strengthen institutional and individual capacities,
+                    deepen strategic partnerships and mobilize political commitment to advance
+                    tobacco control and safeguard the health and well-being of present and future
+                    generations.
                   </p>
                 </>
               )}
@@ -206,19 +217,23 @@ function About() {
       <Section
         id="objectives"
         className="border-t border-border/60"
-        eyebrow={fr ? "Objectif général et objectifs" : "Goal and objectives"}
-        title={
-          fr
-            ? "Renforcer le leadership, les données et les capacités durables de l'Afrique"
-            : "Strengthen African leadership, evidence and sustainable capacity"
-        }
       >
-        <div className="grid items-center gap-10 lg:grid-cols-2">
-          <p className="text-foreground/75">
-            {fr
-              ? "L'objectif général est de renforcer le leadership, les données et les capacités durables de l'Afrique en matière de lutte antitabac, comme contribution à la protection de l'avenir de l'Afrique et à l'avancement de la souveraineté sanitaire."
-              : "The overall goal is to strengthen African leadership, evidence and sustainable capacity for tobacco control as a contribution to protecting Africa's future and advancing health sovereignty."}
-          </p>
+        <div className="grid items-center gap-12 md:grid-cols-2 lg:gap-20">
+          <div>
+            <p className="eyebrow text-primary">
+              {fr ? "Objectif général & objectifs" : "Goal & objectives"}
+            </p>
+            <h2 className="mt-3 text-3xl font-bold leading-tight md:text-4xl">
+              {fr
+                ? "Renforcer le leadership, les données & les capacités durables de l'Afrique"
+                : "Strengthen African leadership, evidence & sustainable capacity"}
+            </h2>
+            <p className="mt-6 text-base leading-relaxed text-foreground/80 md:text-lg">
+              {fr
+                ? "L'objectif général est de renforcer le leadership, les données et les capacités durables de l'Afrique en matière de lutte antitabac, comme contribution à la protection de l'avenir de l'Afrique et à l'avancement de la souveraineté sanitaire."
+                : "The overall goal is to strengthen African leadership, evidence and sustainable capacity for tobacco control as a contribution to protecting Africa's future and advancing health sovereignty."}
+            </p>
+          </div>
           <figure className="group relative overflow-hidden rounded-sm card-hover">
             <img
               src={objectivesImg}
