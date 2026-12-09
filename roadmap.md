@@ -65,3 +65,4 @@
 - [x] Replace the home page 2021 Past editions photo with the owner-supplied virtual-meeting photo, pinned to the photo's top edge so his head stays whole; verified at desktop, preview and phone, in English and French.
 - [x] Use the plenary hall in session photo for the Resource Center banner, with the complete photo in a band above the title on phones; checked at desktop, preview and phone, in English and French.
 - [x] Use the owner-supplied delegate-at-the-podium photograph on the Resource Center banner; head framing verified at 1920, 1280, 967 and 390 in both languages, phone banner grown so the photo band clears the title.
+- [x] Replace the Resource Center banner photo with the owner-supplied delegate-at-the-podium photograph; head framing and title clearance verified at 1920, 1280, 967 and 390 in both languages.
