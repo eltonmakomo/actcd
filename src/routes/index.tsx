@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/button";
-import { cn } from "@/lib/utils";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarDays, Download, MapPin } from "lucide-react";
 import { Countdown } from "@/components/site/Countdown";
@@ -50,11 +49,8 @@ import {
   HOME_IMPACT_FR,
   PAST_EDITIONS,
   PAST_EDITIONS_FR,
-  TRACKS,
-  TRACKS_FR,
 } from "@/lib/conference";
 import { useLang } from "@/lib/i18n";
-import { trackAccent } from "@/lib/accents";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -81,7 +77,6 @@ export const Route = createFileRoute("/")({
 function Home() {
   const { fr } = useLang();
   const ev = fr ? EVENT_FR : EVENT;
-  const tracks = fr ? TRACKS_FR : TRACKS;
   const impact = fr ? HOME_IMPACT_FR : HOME_IMPACT;
   const editions = fr ? PAST_EDITIONS_FR : PAST_EDITIONS;
 
@@ -269,56 +264,6 @@ function Home() {
           </figure>
         </div>
       </section>
-
-      <Section
-        eyebrow={fr ? "Pistes de la Conférence" : "Conference tracks"}
-        title={fr ? "Thèmes et priorités" : "Themes and focus areas"}
-        className="border-t border-border"
-      >
-        <div className="grid gap-x-10 gap-y-8 md:grid-cols-6 lg:grid-cols-6">
-          {tracks.map((t, i) => {
-            const wide = i === tracks.length - 1;
-            const span =
-              i === 2
-                ? "md:col-span-6 lg:col-span-2"
-                : i <= 1
-                  ? "md:col-span-3 lg:col-span-2"
-                  : "md:col-span-3 lg:col-span-3";
-            return (
-              <article
-                key={t.n}
-                style={trackAccent(i)}
-                className={cn(
-                  "track-card rounded-sm border border-border bg-card p-6",
-                  span,
-                  wide && "lg:grid lg:content-center",
-                )}
-              >
-                <div
-                  className={
-                    wide ? "lg:grid lg:grid-cols-2 lg:items-center lg:gap-8" : undefined
-                  }
-                >
-                  <div>
-                    <p className="eyebrow card-label text-primary">
-                      {fr ? "Piste" : "Track"} 0{t.n}
-                    </p>
-                    <h3 className="mt-3 text-xl font-semibold">{t.title}</h3>
-                  </div>
-                  <p
-                    className={cn(
-                      "mt-3 text-base leading-relaxed text-muted-foreground",
-                      wide && "lg:mt-0",
-                    )}
-                  >
-                    {t.scope}
-                  </p>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-       </Section>
 
       <section aria-labelledby="numbers-heading" className="border-y border-border bg-secondary/45 py-14 md:py-16">
         <div className="mx-auto max-w-7xl px-5 md:px-10">
