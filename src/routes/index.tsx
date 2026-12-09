@@ -205,20 +205,27 @@ function Home() {
 
       {/* Host logos */}
       <section className="border-b border-border bg-card">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-6 px-5 py-10 md:flex-row md:gap-16 md:px-10">
-          <p className="eyebrow text-muted-foreground md:mr-4">
-            {fr ? "Organisée par" : "Hosted by"}
-          </p>
-          <img
-            src={gokLogo}
-            alt={fr ? "Gouvernement du Kenya" : "Government of Kenya"}
-            className="h-14 w-auto max-w-full object-contain"
-          />
-          <img
-            src={acbfLogo}
-            alt="The African Capacity Building Foundation (ACBF)"
-            className="h-14 w-auto max-w-full object-contain"
-          />
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-10 gap-y-8 px-5 py-10 md:flex-row md:gap-x-16 md:px-10">
+          <div className="flex items-center gap-5">
+            <p className="eyebrow text-muted-foreground">
+              {fr ? "Accueillie par" : "Hosted by"}
+            </p>
+            <img
+              src={gokLogo}
+              alt={fr ? "Gouvernement du Kenya" : "Government of Kenya"}
+              className="h-14 w-auto max-w-full object-contain"
+            />
+          </div>
+          <div className="flex items-center gap-5">
+            <p className="eyebrow text-muted-foreground">
+              {fr ? "Convoquée par" : "Convened by"}
+            </p>
+            <img
+              src={acbfLogo}
+              alt="The African Capacity Building Foundation (ACBF)"
+              className="h-14 w-auto max-w-full object-contain"
+            />
+          </div>
         </div>
       </section>
 
