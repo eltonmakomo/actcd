@@ -21,7 +21,7 @@ const rep21 = { url: rep21Url };
 import postUrl from "@/assets/docs/2nd_ACTD_Post-Assessment_Report_rev1.docx?url";
 const post = { url: postUrl };
 // CDN pointer served through the published host so it resolves on any host.
-import hubPointer from "@/assets/hub-podium-speaker.jpg.asset.json";
+import hubPointer from "@/assets/hub-delegates-table.jpg.asset.json";
 const heroImg = `https://africa-tobacco-science-gathering.lovable.app${hubPointer.url}`;
 import { createFileRoute } from "@tanstack/react-router";
 import { Download, FileText } from "lucide-react";
@@ -155,7 +155,7 @@ function Hub() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-[center_18%]"
+        imgClassName="object-[center_45%]"
         className="hub-hero"
         title={fr ? "Centre de ressources" : "Resource Center"}
       />
