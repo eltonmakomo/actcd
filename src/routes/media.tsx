@@ -25,8 +25,20 @@ import {
 } from "react";
 import { PageHero, Section } from "@/components/site/Bits";
 import { CountUp } from "@/components/site/CountUp";
-import { ARTICLE_53, ARTICLE_53_FR, HOME_IMPACT, HOME_IMPACT_FR } from "@/lib/conference";
+import { ARTICLE_53, ARTICLE_53_FR } from "@/lib/conference";
 import { useLang } from "@/lib/i18n";
+
+// The Media banner's own figures: the home page's impact figures are a
+// separate set, so these are declared here rather than filtered from them.
+const MEDIA_FIGURES = [
+  { figure: "+15", label: "Media houses" },
+  { figure: "+30", label: "Journalists" },
+];
+
+const MEDIA_FIGURES_FR = [
+  { figure: "+15", label: "Maisons de presse" },
+  { figure: "+30", label: "Journalistes" },
+];
 
 export const Route = createFileRoute("/media")({
   head: () => ({
@@ -135,9 +147,7 @@ const EMPTY_COV = { name: "", pub: "", url: "", note: "" };
 
 function Media() {
   const { fr } = useLang();
-  const impact = (fr ? HOME_IMPACT_FR : HOME_IMPACT).filter(
-    (i) => i.figure !== "3rd" && i.figure !== "3e",
-  );
+  const impact = fr ? MEDIA_FIGURES_FR : MEDIA_FIGURES;
   const kit = fr ? KIT_FR : KIT_EN;
   const types = fr ? ACC_TYPES_FR : ACC_TYPES;
 
@@ -182,7 +192,7 @@ function Media() {
         className="media-hero"
         title={fr ? "Médias" : "Media"}
       >
-        <dl className="mt-8 grid w-full grid-cols-3 gap-2 sm:max-w-[70%] sm:gap-4 lg:max-w-[680px]">
+        <dl className="mt-8 grid w-full grid-cols-2 gap-2 sm:max-w-[56%] sm:gap-4 lg:max-w-[560px]">
           {impact.map((i) => (
             <div key={i.label} className="photo-panel media-stat rounded-sm p-2.5 sm:p-5">
               <dd className="text-[22px] font-bold leading-none text-lime sm:text-[42px] md:text-[49px]">
