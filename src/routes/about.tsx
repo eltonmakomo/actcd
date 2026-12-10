@@ -106,10 +106,6 @@ function About() {
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover"
               />
-              <figcaption className="absolute inset-x-0 bottom-0 photo-overlay p-5 text-forest-foreground">
-                <span className="text-xs font-semibold uppercase  text-accent">ACTCD 2027</span>
-                <p className="font-semibold">{ev.location}</p>
-              </figcaption>
             </figure>
           </div>
           <div className="about-sticky lg:self-start">
