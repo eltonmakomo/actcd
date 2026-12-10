@@ -560,8 +560,8 @@ main section img[alt]:not(.conference-hero-image) {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  /* Anchor the savanna crop to the grass instead of the sky. */
-  object-position: center bottom;
+  /* Centre the valley crop so the peaks and the green meadow both show. */
+  object-position: center 50%;
 }
 .conference-hero .photo-overlay {
   z-index: -1;
@@ -698,7 +698,7 @@ main section img[alt]:not(.conference-hero-image) {
 }
 @media (min-width: 640px) and (max-width: 1023px) {
   .conference-hero-image {
-    object-position: center bottom;
+    object-position: center 50%;
   }
   /* The narrower column keeps the heading and the theme on two lines each. */
   .hero-title {
@@ -715,9 +715,9 @@ main section img[alt]:not(.conference-hero-image) {
     min-height: 640px;
     padding-block: 44px;
   }
-  /* Keep the green foreground visible on narrow screens too. */
+  /* Keep both the peaks and the green foreground visible on narrow screens. */
   .conference-hero-image {
-    object-position: center bottom;
+    object-position: center 50%;
   }
   /* A slightly deeper scrim keeps the white title readable over the landscape. */
   .conference-hero .photo-overlay {

@@ -38,6 +38,6 @@ use the editor.
 - Keep the original conference content and bilingual state in shared modules, and render the shared header and footer in the root layout; this preserves one coherent navigation and translation contract.
 - Keep existing bundled media and document `?url` imports; new downloaded media uses asset pointers with absolute published-host URLs so it also resolves on alternate hosts.
 
-- Keep the savanna home-banner crop bottom-anchored at every screen width; this shows the green foreground without changing the banner dimensions or text alignment.
+- Keep the home-banner crop centred at every screen width; this keeps both the mountain peaks and the green meadow in view without changing the banner dimensions or text alignment.
 - Home Past editions photos live in `src/routes/index.tsx` as asset pointers with absolute published-host URLs (2021 `edition-2021-laptop-call.png`, 2024 `edition-2024-group.jpg`); the 2021 crop sits centred so the whole laptop call grid stays in view; the Past editions page keeps text-only cards (owner choice).
 - Assign each editorial photograph to one site location; check asset references before adding photos so page imagery does not repeat.

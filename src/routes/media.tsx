@@ -31,12 +31,12 @@ import { useLang } from "@/lib/i18n";
 // The Media banner's own figures: the home page's impact figures are a
 // separate set, so these are declared here rather than filtered from them.
 const MEDIA_FIGURES = [
-  { figure: "+15", label: "Media houses" },
+  { figure: "+10", label: "Media houses" },
   { figure: "+30", label: "Journalists" },
 ];
 
 const MEDIA_FIGURES_FR = [
-  { figure: "+15", label: "Maisons de presse" },
+  { figure: "+10", label: "Maisons de presse" },
   { figure: "+30", label: "Journalistes" },
 ];
 
