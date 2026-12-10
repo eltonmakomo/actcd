@@ -2,9 +2,9 @@ import { Button } from "@/components/ui/button";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarDays, Download, MapPin } from "lucide-react";
 import { Countdown } from "@/components/site/Countdown";
-import heroAssetUrl from "@/assets/home-savanna.jpg?url";
-const heroAsset = { url: heroAssetUrl };
-const hero = heroAsset.url;
+// CDN pointer served through the published host so it resolves on any host.
+import heroPointer from "@/assets/home-savanna-panorama.jpg.asset.json";
+const hero = `https://africa-tobacco-science-gathering.lovable.app${heroPointer.url}`;
 import delegatesAssetUrl from "@/assets/delegates-banner.jpg?url";
 const delegatesAsset = { url: delegatesAssetUrl };
 import plenaryAssetUrl from "@/assets/plenary.jpg?url";
@@ -158,8 +158,8 @@ function Home() {
           }
           className="conference-hero-image"
           fetchPriority="high"
-          width={2560}
-          height={1622}
+          width={1672}
+          height={941}
         />
         </picture>
         <div className="photo-overlay absolute inset-0" />

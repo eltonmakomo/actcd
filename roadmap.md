@@ -67,4 +67,4 @@
 - [x] Use the owner-supplied delegate-at-the-podium photograph on the Resource Center banner; head framing verified at 1920, 1280, 967 and 390 in both languages, phone banner grown so the photo band clears the title.
 - [x] Replace the Resource Center banner photo with the owner-supplied delegate-at-the-podium photograph; head framing and title clearance verified at 1920, 1280, 967 and 390 in both languages.
 - [x] Use the owner-supplied four-panelist photograph on the Resource Center banner, recomposed so the people sit clear of the title; faces and title clearance verified at 1920, 1280, 853 and 390 in both languages.
-- [ ] Use the owner-supplied savanna panorama on the homepage banner.
+- [x] Use the owner-supplied savanna panorama on the homepage banner, bottom-anchored so the grass foreground and acacias show; checked at 1920, 1280, 853 and 390 in English and French.
