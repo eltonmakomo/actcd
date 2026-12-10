@@ -3,7 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarDays, Download, MapPin } from "lucide-react";
 import { Countdown } from "@/components/site/Countdown";
 // CDN pointer served through the published host so it resolves on any host.
-import heroPointer from "@/assets/home-valley.jpg.asset.json";
+import heroPointer from "@/assets/home-storm-savanna.jpg.asset.json";
 const hero = `https://africa-tobacco-science-gathering.lovable.app${heroPointer.url}`;
 import delegatesAssetUrl from "@/assets/delegates-banner.jpg?url";
 const delegatesAsset = { url: delegatesAssetUrl };
@@ -153,13 +153,13 @@ function Home() {
           src={hero}
           alt={
             fr
-              ? "Vallée de montagne verdoyante avec une route, des forêts et des prés sous un ciel lumineux"
-              : "Green mountain valley with a road, forests and meadows under a bright sky"
+              ? "Vallée de savane verdoyante avec des acacias sous des nuages d'orage éclairés par une lumière dorée"
+              : "Green savanna valley with acacia trees under storm clouds lit by golden sunlight"
           }
           className="conference-hero-image"
           fetchPriority="high"
-          width={1920}
-          height={1438}
+          width={1672}
+          height={941}
         />
         </picture>
         <div className="photo-overlay absolute inset-0" />

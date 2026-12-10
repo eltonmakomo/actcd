@@ -70,3 +70,4 @@
 - [x] Use the owner-supplied savanna panorama on the homepage banner, bottom-anchored so the grass foreground and acacias show; checked at 1920, 1280, 853 and 390 in English and French.
 - [x] Use the owner-supplied mountain-valley photograph as the home page banner: peaks and green meadow both in frame at desktop, the preview width and phone, in English and French.
 - [x] Set the Media page banner figures to +10 Media houses and +30 Journalists in both languages; checked at desktop, the preview width and phone.
+- [x] Use the owner-supplied storm-lit savanna photograph on the home page banner in place of the valley photo: sky, acacias and green foreground in frame at desktop, the preview width and phone, in English and French.
