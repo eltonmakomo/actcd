@@ -16,7 +16,7 @@ const rep24 = { url: rep24Url };
 import com24Url from "@/assets/docs/Communique_Final_1330hrs_ACTD.docx?url";
 const com24 = { url: com24Url };
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowRight, Download, Mail, Globe } from "lucide-react";
+import { ArrowRight, ChevronDown, Download, Mail, Globe } from "lucide-react";
 import {
   useState,
   type FormEvent,
@@ -117,10 +117,17 @@ function Choice({ label, ...rest }: { label: string } & SelectHTMLAttributes<HTM
   return (
     <label className="block">
       <span className="text-sm font-semibold text-foreground">{label}</span>
-      <select
-        {...rest}
-        className="mt-2 w-full rounded-sm border border-input bg-card p-4 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
-      />
+      <div className="relative mt-2">
+        <select
+          {...rest}
+          className="w-full appearance-none rounded-sm border border-input bg-card p-4 pr-12 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
+        />
+        {/* 16px field padding + the 1px border, so the arrow's gap matches the other sides */}
+        <ChevronDown
+          aria-hidden="true"
+          className="pointer-events-none absolute right-[17px] top-1/2 size-4 -translate-y-1/2 text-foreground"
+        />
+      </div>
     </label>
   );
 }
