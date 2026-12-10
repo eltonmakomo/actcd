@@ -73,3 +73,5 @@
 - [x] Use the owner-supplied storm-lit savanna photograph on the home page banner in place of the valley photo: sky, acacias and green foreground in frame at desktop, the preview width and phone, in English and French.
 
 - [x] Replace the home page 1st edition (2021) photo with the owner-supplied laptop video-call photo; whole call grid verified at desktop, preview and phone widths in English and French.
+
+- [x] Replace the home page 1st edition (2021) photo with the owner-supplied thirteen-tile team video-call photo; whole call grid verified at desktop, preview and phone widths in English and French.
