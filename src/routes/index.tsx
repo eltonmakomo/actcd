@@ -10,7 +10,7 @@ const delegatesAsset = { url: delegatesAssetUrl };
 import plenaryAssetUrl from "@/assets/plenary.jpg?url";
 const plenaryAsset = { url: plenaryAssetUrl };
 const plenary = plenaryAsset.url;
-import edition2021Asset from "@/assets/edition-2021-online-meeting.png.asset.json";
+import edition2021Asset from "@/assets/edition-2021-laptop-call.png.asset.json";
 import edition2024Asset from "@/assets/edition-2024-group.jpg.asset.json";
 
 // Absolute asset URL also works when the site is run on another host.
@@ -19,9 +19,9 @@ const assetHost = "https://africa-tobacco-science-gathering.lovable.app";
 const editionImages: Record<string, { url: string; alt: string; altFr: string; pos?: string }> = {
   "2021": {
     url: `${assetHost}${edition2021Asset.url}`,
-    alt: "A delegate taking part in an online meeting, with participants shown on a laptop screen",
-    altFr: "Un délégué participant à une réunion en ligne, avec les participants affichés sur l’écran d’un ordinateur portable",
-    pos: "center 60%",
+    alt: "A laptop on a conference table showing a video call with many participants",
+    altFr: "Un ordinateur portable posé sur une table de conférence montrant un appel vidéo avec de nombreux participants",
+    pos: "center 50%",
   },
   "2024": {
     url: `${assetHost}${edition2024Asset.url}`,
