@@ -107,7 +107,7 @@ function Field({ label, ...rest }: { label: string } & InputHTMLAttributes<HTMLI
       <span className="text-sm font-semibold text-foreground">{label}</span>
       <input
         {...rest}
-        className="mt-2 w-full rounded-sm border border-input bg-card px-4 py-3 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
+        className="mt-2 w-full rounded-sm border border-input bg-card p-4 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
       />
     </label>
   );
@@ -119,7 +119,7 @@ function Choice({ label, ...rest }: { label: string } & SelectHTMLAttributes<HTM
       <span className="text-sm font-semibold text-foreground">{label}</span>
       <select
         {...rest}
-        className="mt-2 w-full rounded-sm border border-input bg-card px-4 py-3 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
+        className="mt-2 w-full rounded-sm border border-input bg-card p-4 text-base outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/25"
       />
     </label>
   );
