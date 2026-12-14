@@ -61,7 +61,7 @@ export const Route = createFileRoute("/media")({
   component: Media,
 });
 
-const COMMS = "comms@theacbf.org";
+const COMMS = "jefter@quatrohaus.com";
 const SITE = "https://theacbf.org";
 
 // Where the Media page's accreditation and coverage forms send their email draft.
