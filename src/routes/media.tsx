@@ -61,11 +61,10 @@ export const Route = createFileRoute("/media")({
   component: Media,
 });
 
+// Where every enquiry on the Media page goes: both forms, the feature request
+// button and the Communications team contact card.
 const COMMS = "jefter@quatrohaus.com";
 const SITE = "https://theacbf.org";
-
-// Where the Media page's accreditation and coverage forms send their email draft.
-const FORM_EMAIL = "jefter@quatrohaus";
 
 const ACC_TYPES = ["Print", "Online", "Broadcast TV", "Multiformat"];
 const ACC_TYPES_FR = ["Presse écrite", "En ligne", "Télévision", "Multiformat"];
@@ -140,7 +139,7 @@ function mailto(subject: string, lines: [string, string][]) {
     .filter(([, v]) => v.trim())
     .map(([k, v]) => `${k}: ${v}`)
     .join("\n");
-  window.location.href = `mailto:${FORM_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:${COMMS}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
 const EMPTY_ACC = {

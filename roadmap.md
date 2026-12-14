@@ -76,4 +76,5 @@
 
 - [x] Replace the home page 1st edition (2021) photo with the owner-supplied thirteen-tile team video-call photo; whole call grid verified at desktop, preview and phone widths in English and French.
 - [x] Point the Media page accreditation and coverage forms at jefter@quatrohaus; both mailto drafts verified in the browser with real input.
-- [ ] Decide whether the Media page "Request a feature" button, its Communications team contact card and the footer contact address should also move to jefter@quatrohaus.
+- [x] Point every email link on the Media page — both forms, the "Request a feature" button and the Communications team contact card — at jefter@quatrohaus.com; all four verified in the browser.
+- [ ] Decide whether the site-wide footer contact address should also move from comms@theacbf.org to jefter@quatrohaus.com.
