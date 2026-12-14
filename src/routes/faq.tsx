@@ -4,6 +4,7 @@ const heroImg = heroImgAsset.url;
 import sideImgAssetUrl from "@/assets/evening-guest.jpg?url";
 const sideImgAsset = { url: sideImgAssetUrl };
 const sideImg = sideImgAsset.url;
+import type { ReactNode } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import {
   Accordion,
@@ -12,7 +13,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { PageHero, Section } from "@/components/site/Bits";
-import { ARTICLE_53, ARTICLE_53_FR } from "@/lib/conference";
+import { ARTICLE_53, ARTICLE_53_FR, REGISTRATION_URL } from "@/lib/conference";
 import { useLang } from "@/lib/i18n";
 
 export const Route = createFileRoute("/faq")({
@@ -33,7 +34,7 @@ export const Route = createFileRoute("/faq")({
   component: FAQ,
 });
 
-const QA_EN: [string, string][] = [
+const QA_EN: [string, ReactNode][] = [
   [
     "When and where is the Conference?",
     "21–23 April 2027 in Nairobi, Kenya, held in person with an option for virtual attendance.",
@@ -41,7 +42,18 @@ const QA_EN: [string, string][] = [
   ["Which languages are used?", "English and French, with simultaneous interpretation."],
   [
     "How do I register?",
-    "Registration for in-person and virtual participation opens on the Participate page and is managed through Whova.",
+    <>
+      Registration for in-person and virtual participation is handled through Whova.{" "}
+      <a
+        href={REGISTRATION_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="font-semibold text-primary underline underline-offset-4"
+      >
+        Open the registration page
+      </a>
+      .
+    </>,
   ],
   ["When does the call for abstracts open?", "October or November 2026."],
   [
@@ -51,7 +63,7 @@ const QA_EN: [string, string][] = [
   ["Does the Conference accept industry sponsorship?", ARTICLE_53],
 ];
 
-const QA_FR: [string, string][] = [
+const QA_FR: [string, ReactNode][] = [
   [
     "Quand et où se tient la Conférence ?",
     "Les 21–23 avril 2027 à Nairobi, au Kenya, en présentiel avec une option de participation en ligne.",
@@ -59,7 +71,18 @@ const QA_FR: [string, string][] = [
   ["Quelles langues sont utilisées ?", "L'anglais et le français, avec interprétation simultanée."],
   [
     "Comment m'inscrire ?",
-    "L'inscription pour une participation en personne ou en ligne ouvre sur la page Participer et est gérée via Whova.",
+    <>
+      L'inscription pour une participation en personne ou en ligne se fait sur Whova.{" "}
+      <a
+        href={REGISTRATION_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="font-semibold text-primary underline underline-offset-4"
+      >
+        Ouvrir la page d'inscription
+      </a>
+      .
+    </>,
   ],
   ["Quand l'appel à résumés ouvre-t-il ?", "En octobre ou novembre 2026."],
   [

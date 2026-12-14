@@ -27,6 +27,9 @@ export const EVENT = {
   startISO: "2027-04-21T08:00:00+03:00",
 };
 
+/** Single destination for every Register button on the site. */
+export const REGISTRATION_URL = "https://whova.com/portal/registration/s0OGDG9fCKAqxbM-Ucum/";
+
 export const TRACKS = [
   { n: 1, short: "Governance and Policy Sovereignty", title: "Governance, Leadership and Protection of Policy Sovereignty", scope: "WHO FCTC Article 5.3, industry interference, transparency and conflict of interest, multisectoral coordination and civil society engagement." },
   { n: 2, short: "Emerging Products", title: "Emerging Tobacco and Nicotine Products and Protecting Future Generations", scope: "E-cigarettes, heated tobacco, nicotine pouches and other products, with a focus on regulatory preparedness, youth uptake, flavors and digital marketing." },

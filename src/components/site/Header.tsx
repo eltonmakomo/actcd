@@ -3,6 +3,7 @@ import { Globe, Menu, X, ArrowUpRight } from "lucide-react";
 import { useState } from "react";
 import { Logo } from "./Logo";
 import { useLang } from "@/lib/i18n";
+import { REGISTRATION_URL } from "@/lib/conference";
 import { Button } from "@/components/ui/button";
 
 export const NAV_EN = [
@@ -60,9 +61,7 @@ export function Header() {
             {fr ? "EN" : "FR"}
           </Button>
           <Button asChild variant="conference" size="lg">
-            <a
-              href={`mailto:comms@theacbf.org?subject=${encodeURIComponent(fr ? "Inscription — ACTCD 2027" : "Registration — ACTCD 2027")}`}
-            >
+            <a href={REGISTRATION_URL} target="_blank" rel="noopener noreferrer">
               {fr ? "S’inscrire" : "Register"}
               <ArrowUpRight />
             </a>

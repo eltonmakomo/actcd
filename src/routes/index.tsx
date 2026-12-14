@@ -48,6 +48,7 @@ import {
   HOME_IMPACT_FR,
   PAST_EDITIONS,
   PAST_EDITIONS_FR,
+  REGISTRATION_URL,
 } from "@/lib/conference";
 import { useLang } from "@/lib/i18n";
 
@@ -183,9 +184,7 @@ function Home() {
           </div>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild variant="lime" size="lg">
-              <a
-                href={`mailto:comms@theacbf.org?subject=${encodeURIComponent(fr ? "Inscription — ACTCD 2027" : "Registration — ACTCD 2027")}`}
-              >
+              <a href={REGISTRATION_URL} target="_blank" rel="noopener noreferrer">
                 {fr ? "S'inscrire" : "Register"}
                 <ArrowRight />
               </a>
@@ -420,9 +419,7 @@ function Home() {
                 <dd className="mt-1 font-semibold">{ev.dates}</dd>
                 <dd className="mt-5">
                   <Button asChild variant="lime" size="lg">
-                    <a
-                      href={`mailto:comms@theacbf.org?subject=${encodeURIComponent(fr ? "Inscription — ACTCD 2027" : "Registration — ACTCD 2027")}`}
-                    >
+                    <a href={REGISTRATION_URL} target="_blank" rel="noopener noreferrer">
                       {fr ? "S'inscrire ici" : "Register Here"}
                       <ArrowRight />
                     </a>

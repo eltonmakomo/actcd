@@ -41,3 +41,4 @@ use the editor.
 - Keep the home-banner crop centred at every screen width; this keeps both the storm sky and the green savanna foreground in view without changing the banner dimensions or text alignment.
 - Home Past editions photos live in `src/routes/index.tsx` as asset pointers with absolute published-host URLs (2021 `edition-2021-team-call.jpg`, 2024 `edition-2024-group.jpg`); the 2021 crop sits at `center 55%` so the whole laptop call grid, including the bottom tile row, stays in view; the Past editions page keeps text-only cards (owner choice).
 - Assign each editorial photograph to one site location; check asset references before adding photos so page imagery does not repeat.
+- Point every Register button and the FAQ registration answer at `REGISTRATION_URL` in `src/lib/conference.ts`; this keeps one registration destination across the header, Home and FAQs.
