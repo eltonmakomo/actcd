@@ -81,7 +81,7 @@ function About() {
       <Section id="about">
         <div className="grid gap-14 lg:grid-cols-2">
           <div className="lg:flex lg:flex-col">
-            <h2 className="border-l-4 border-lime-deep pl-4 text-2xl font-bold text-forest md:text-3xl">
+            <h2 className="section-heading border-l-4 border-lime-deep pl-4 font-bold text-forest">
               {fr ? "Détails de l'événement" : "Event details"}
             </h2>
             <ul className="mt-8 divide-y divide-border">
@@ -112,7 +112,7 @@ function About() {
             </figure>
           </div>
           <div className="about-sticky lg:self-start">
-            <h2 className="border-l-4 border-lime-deep pl-4 text-2xl font-bold text-forest md:text-3xl">
+            <h2 className="section-heading border-l-4 border-lime-deep pl-4 font-bold text-forest">
               {fr ? "À propos de l'ACTD" : "About ACTD"}
             </h2>
             <div className="mt-8 space-y-5 leading-relaxed text-foreground/80">
@@ -222,7 +222,7 @@ function About() {
             <p className="eyebrow text-primary">
               {fr ? "Objectif général & objectifs" : "Goal & objectives"}
             </p>
-            <h2 className="mt-3 text-3xl font-bold leading-tight md:text-4xl">
+            <h2 className="section-heading mt-3 font-bold leading-tight">
               {fr
                 ? "Renforcer le leadership, les données & les capacités durables de l'Afrique"
                 : "Strengthen African leadership, evidence & sustainable capacity"}

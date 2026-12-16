@@ -223,7 +223,7 @@ function Home() {
             <p className="eyebrow text-primary">
               {fr ? "À propos de la Conférence" : "About the Conference"}
             </p>
-            <h2 className="mt-3 text-3xl font-bold leading-tight md:text-4xl">
+            <h2 className="section-heading mt-3 font-bold leading-tight">
               {fr ? (
                 <>
                   Une plateforme continentale pour{" "}
@@ -261,7 +261,7 @@ function Home() {
       <section aria-labelledby="numbers-heading" className="border-y border-border bg-secondary/45 py-14 md:py-16">
         <div className="mx-auto max-w-7xl px-5 md:px-10">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h2 id="numbers-heading" className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">
+            <h2 id="numbers-heading" className="section-heading font-bold leading-tight tracking-tight">
               {fr ? "L’ACTD en chiffres" : "ACTD in numbers"}
             </h2>
             <p className="eyebrow text-primary">2021 — 2024 — 2027</p>
@@ -333,7 +333,7 @@ function Home() {
       <section aria-labelledby="past-editions-heading" className="border-y border-border bg-lime-soft py-16 md:py-20">
         <div className="mx-auto max-w-7xl px-5 md:px-10">
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border pb-8">
-            <h2 id="past-editions-heading" className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">
+            <h2 id="past-editions-heading" className="section-heading font-bold leading-tight tracking-tight">
               {fr ? "Éditions passées" : "Past editions"}
             </h2>
             <Link
@@ -395,7 +395,7 @@ function Home() {
             <p className="eyebrow text-lime-soft">
               {fr ? "Conférence à venir · Hybride" : "Upcoming conference · Hybrid"}
             </p>
-            <h2 id="join-heading" className="mt-3 text-3xl font-semibold md:text-4xl">
+            <h2 id="join-heading" className="section-heading mt-3 font-semibold">
               {fr ? "Rejoignez-nous à l'ACTD" : "Join us for the ACTD"}
             </h2>
             <p className="mt-4 max-w-2xl text-lg text-forest-foreground/85">

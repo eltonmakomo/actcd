@@ -34,6 +34,7 @@ use the editor.
 ## Project structure
 
 - Keep shared typography, colour roles and corner radii in `src/styles.css`; this keeps conference pages visually consistent.
+- Use the shared `section-heading` utility for section titles; it matches Agenda's size at each breakpoint without changing page or card headings.
 - Scroll reveals must not mutate React-owned DOM attributes; use the Web Animations API to avoid racing lazy-route hydration.
 - Keep the original conference content and bilingual state in shared modules, and render the shared header and footer in the root layout; this preserves one coherent navigation and translation contract.
 - Keep existing bundled media and document `?url` imports; new downloaded media uses asset pointers with absolute published-host URLs so it also resolves on alternate hosts.

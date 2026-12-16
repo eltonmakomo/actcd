@@ -83,7 +83,7 @@ export function Section({
         )}
         {title && (
           <h2
-            className={`mt-2 max-w-3xl text-3xl font-bold leading-tight md:text-4xl ${center ? "mx-auto text-center" : ""}`}
+            className={`section-heading mt-2 max-w-3xl font-bold leading-tight ${center ? "mx-auto text-center" : ""}`}
           >
             {title}
           </h2>
