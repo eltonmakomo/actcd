@@ -8,13 +8,13 @@ export const Route = createFileRoute("/legal")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { title: "Privacy, Legal Notice and Article 5.3 · ACTCD 2027" },
+      { title: "Privacy, Legal Notice and Article 5.3 · ACTD 2027" },
       {
         name: "description",
         content:
-          "Privacy policy, legal notice and WHO FCTC Article 5.3 statement for the ACTCD 2027 microsite.",
+          "Privacy policy, legal notice and WHO FCTC Article 5.3 statement for the ACTD 2027 microsite.",
       },
-      { property: "og:title", content: "ACTCD 2027 Legal" },
+      { property: "og:title", content: "ACTD 2027 Legal" },
       {
         property: "og:description",
         content: "Privacy policy, legal notice and Article 5.3 statement.",
@@ -54,7 +54,7 @@ function Legal() {
             <>
               <p>
                 Ce microsite est fourni par The African Capacity Building Foundation au nom des
-                organisateurs de l'ACTCD. Il ne collecte que les informations que vous choisissez de
+                organisateurs de l'ACTD. Il ne collecte que les informations que vous choisissez de
                 fournir, telles que les données d'inscription ou d'accréditation des médias.
               </p>
               <p>
@@ -72,7 +72,7 @@ function Legal() {
             <>
               <p>
                 This microsite is provided by the African Capacity Building Foundation on behalf of
-                the ACTCD conveners. It collects only the information you choose to provide, such as
+                the ACTD conveners. It collects only the information you choose to provide, such as
                 registration or media accreditation details.
               </p>
               <p>
@@ -98,7 +98,7 @@ function Legal() {
             <>
               <p>
                 © 2027 The African Capacity Building Foundation. Le nom, le logo, le contenu du
-                programme et les supports de la Conférence ACTCD appartiennent à l'ACBF et aux
+                programme et les supports de la Conférence ACTD appartiennent à l'ACBF et aux
                 organisateurs, et peuvent être reproduits pour le compte rendu de la Conférence et
                 le plaidoyer en santé publique avec mention de la source.
               </p>
@@ -111,7 +111,7 @@ function Legal() {
           ) : (
             <>
               <p>
-                © 2027 The African Capacity Building Foundation. The ACTCD name, logo, programme
+                © 2027 The African Capacity Building Foundation. The ACTD name, logo, programme
                 content and conference materials belong to ACBF and the conveners, and may be
                 reproduced for conference reporting and public-health advocacy with acknowledgement.
               </p>

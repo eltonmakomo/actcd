@@ -78,3 +78,10 @@
 - [x] Point the Media page accreditation and coverage forms at jefter@quatrohaus; both mailto drafts verified in the browser with real input.
 - [x] Point every email link on the Media page — both forms, the "Request a feature" button and the Communications team contact card — at jefter@quatrohaus.com; all four verified in the browser.
 - [ ] Decide whether the site-wide footer contact address should also move from comms@theacbf.org to jefter@quatrohaus.com.
+
+## Conference rescheduling
+- [x] Change the date range to 22–23 April 2027 in both languages, metadata and the countdown target; retain the existing 08:00 Nairobi start time.
+- [x] Combine the former first two days on 22 April on Home and Program, preserving closing sessions on 23 April (owner confirmed).
+- [x] Verify updated dates and countdown in the running app.
+- [x] Rename ACTCD to ACTD in all visible text, page titles and descriptions, in both languages (owner request).
+- [x] Change the home page media-houses figure from +20 to +10 in both languages, matching the Media page (owner request).

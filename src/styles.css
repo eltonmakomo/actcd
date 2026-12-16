@@ -625,7 +625,7 @@ main section img[alt]:not(.conference-hero-image) {
 /* Between tablet and desktop the photo is shown at its full width, so nobody
    is sliced by the left or right edge. */
 
-/* About page: the "About ACTCD" text stays pinned while the details and photo
+/* About page: the "About ACTD" text stays pinned while the details and photo
    column scrolls. Enabled only when the text fits the viewport, so
    nothing is ever cut off. */
 @media (min-width: 1024px) and (min-height: 700px) {

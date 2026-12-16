@@ -9,7 +9,7 @@ const reverseAsset = { url: reverseAssetUrl };
 const reverse = reverseAsset.url;
 
 /**
- * Approved ACTCD logo variants (brand guidelines p.10):
+ * Approved ACTD logo variants (brand guidelines p.10):
  * - "horizontal": full colour, white/light surfaces only
  * - "reverse": reverse colour, sits on its own brand-green field
  * - "vertical": full colour stacked, white/light surfaces only

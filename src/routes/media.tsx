@@ -43,13 +43,13 @@ const MEDIA_FIGURES_FR = [
 export const Route = createFileRoute("/media")({
   head: () => ({
     meta: [
-      { title: "Media · ACTCD 2027" },
+      { title: "Media · ACTD 2027" },
       {
         name: "description",
         content:
-          "A press center for journalists and media partners covering ACTCD 2027: accreditation, feature requests, coverage submissions and a downloadable media kit.",
+          "A press center for journalists and media partners covering ACTD 2027: accreditation, feature requests, coverage submissions and a downloadable media kit.",
       },
-      { property: "og:title", content: "ACTCD 2027 — Media" },
+      { property: "og:title", content: "ACTD 2027 — Media" },
       {
         property: "og:description",
         content: "Accreditation, feature requests, coverage submissions and press resources.",
@@ -70,37 +70,37 @@ const ACC_TYPES = ["Print", "Online", "Broadcast TV", "Multiformat"];
 const ACC_TYPES_FR = ["Presse écrite", "En ligne", "Télévision", "Multiformat"];
 
 const KIT_EN = [
-  { title: "Concept Note — 3rd ACTCD (abridged)", note: "Fact sheet · Word", url: concept.url },
+  { title: "Concept Note — 3rd ACTD (abridged)", note: "Fact sheet · Word", url: concept.url },
   {
-    title: "Branded materials — 2nd ACTCD",
+    title: "Branded materials — 2nd ACTD",
     note: "Logos and approved visuals · PDF",
     url: brand.url,
   },
   {
-    title: "Report — 2nd ACTCD (2024, Accra)",
+    title: "Report — 2nd ACTD (2024, Accra)",
     note: "Key data and outcomes · PDF",
     url: rep24.url,
   },
-  { title: "Communiqué — 2nd ACTCD", note: "Press statement · Word", url: com24.url },
+  { title: "Communiqué — 2nd ACTD", note: "Press statement · Word", url: com24.url },
 ];
 
 const KIT_FR = [
   {
-    title: "Note conceptuelle — 3e ACTCD (abrégée)",
+    title: "Note conceptuelle — 3e ACTD (abrégée)",
     note: "Fiche d'information · Word",
     url: concept.url,
   },
   {
-    title: "Supports de marque — 2e ACTCD",
+    title: "Supports de marque — 2e ACTD",
     note: "Logos et visuels approuvés · PDF",
     url: brand.url,
   },
   {
-    title: "Rapport — 2e ACTCD (2024, Accra)",
+    title: "Rapport — 2e ACTD (2024, Accra)",
     note: "Données clés et résultats · PDF",
     url: rep24.url,
   },
-  { title: "Communiqué — 2e ACTCD", note: "Communiqué de presse · Word", url: com24.url },
+  { title: "Communiqué — 2e ACTD", note: "Communiqué de presse · Word", url: com24.url },
 ];
 
 function Field({ label, ...rest }: { label: string } & InputHTMLAttributes<HTMLInputElement>) {
@@ -170,7 +170,7 @@ function Media() {
 
   const sendAcc = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    mailto(fr ? "Demande d'accréditation — ACTCD 2027" : "Accreditation request — ACTCD 2027", [
+    mailto(fr ? "Demande d'accréditation — ACTD 2027" : "Accreditation request — ACTD 2027", [
       ["Name", acc.name],
       ["Media outlet", acc.outlet],
       ["Country", acc.country],
@@ -184,7 +184,7 @@ function Media() {
 
   const sendCov = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    mailto(fr ? "Soumission de couverture — ACTCD 2027" : "Coverage submission — ACTCD 2027", [
+    mailto(fr ? "Soumission de couverture — ACTD 2027" : "Coverage submission — ACTD 2027", [
       ["Name", cov.name],
       ["Publication or platform", cov.pub],
       ["Link", cov.url],
@@ -243,8 +243,8 @@ function Media() {
       >
         <p className="max-w-3xl text-foreground/80">
           {fr
-            ? "Demandez un accès officiel à la 3e ACTCD. Remplissez le formulaire ci-dessous pour demander une accréditation."
-            : "Apply for official press access to the 3rd ACTCD. Complete the form below to request media accreditation."}
+            ? "Demandez un accès officiel à la 3e ACTD. Remplissez le formulaire ci-dessous pour demander une accréditation."
+            : "Apply for official press access to the 3rd ACTD. Complete the form below to request media accreditation."}
         </p>
 
         <form onSubmit={sendAcc} className="mt-10 rounded-sm border border-border bg-muted p-6 md:p-10">
@@ -368,7 +368,7 @@ function Media() {
               ))}
             </ul>
             <a
-              href={`mailto:${COMMS}?subject=${encodeURIComponent(fr ? "Demande de reportage — ACTCD 2027" : "Feature request — ACTCD 2027")}`}
+              href={`mailto:${COMMS}?subject=${encodeURIComponent(fr ? "Demande de reportage — ACTD 2027" : "Feature request — ACTD 2027")}`}
               className="mt-8 inline-flex items-center gap-2 rounded-sm bg-primary btn-forest px-7 py-3.5 font-semibold text-primary-foreground transition hover:opacity-90"
             >
               {fr ? "Demander un reportage" : "Request a feature"}
@@ -380,8 +380,8 @@ function Media() {
               src={featureImg}
               alt={
                 fr
-                  ? "Photo de groupe des délégués lors de la 2e ACTCD, Accra 2024"
-                  : "Group photo of delegates at the 2nd ACTCD, Accra 2024"
+                  ? "Photo de groupe des délégués lors de la 2e ACTD, Accra 2024"
+                  : "Group photo of delegates at the 2nd ACTD, Accra 2024"
               }
               loading="lazy"
               className="aspect-[1920/1224] w-full object-cover transition duration-700 card-zoom"

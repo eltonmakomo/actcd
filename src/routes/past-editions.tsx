@@ -18,16 +18,16 @@ import { useLang } from "@/lib/i18n";
 export const Route = createFileRoute("/past-editions")({
   head: () => ({
     meta: [
-      { title: "Past Editions · ACTCD 2021 and 2024" },
+      { title: "Past Editions · ACTD 2021 and 2024" },
       {
         name: "description",
         content:
-          "The 1st ACTCD (virtual, 2021) and the 2nd ACTCD (Accra, Ghana, 2024): themes, participation and the 2024 Accra Communiqué.",
+          "The 1st ACTD (virtual, 2021) and the 2nd ACTD (Accra, Ghana, 2024): themes, participation and the 2024 Accra Communiqué.",
       },
-      { property: "og:title", content: "ACTCD Past Editions" },
+      { property: "og:title", content: "ACTD Past Editions" },
       {
         property: "og:description",
-        content: "Themes, participation and resolutions from the 2021 and 2024 editions of ACTCD.",
+        content: "Themes, participation and resolutions from the 2021 and 2024 editions of ACTD.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -91,7 +91,7 @@ function PastEditions() {
         <div className="mt-8 flex flex-wrap items-center justify-between gap-5">
           <a
             href={fr ? communiqueFr : communiqueEn}
-            download={fr ? "Communique-ACTCD-2024-FR.docx" : "ACTCD-2024-Communique-EN.docx"}
+            download={fr ? "Communique-ACTD-2024-FR.docx" : "ACTD-2024-Communique-EN.docx"}
             className="inline-flex items-center gap-2 rounded-sm bg-primary px-5 py-3 font-semibold text-primary-foreground hover:opacity-90"
           >
             <Download className="size-4" />

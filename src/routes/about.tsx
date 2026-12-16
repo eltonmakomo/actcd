@@ -27,16 +27,16 @@ export const Route = createFileRoute("/about")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { title: "About ACTCD 2027 · Theme, Objectives and Structure" },
+      { title: "About ACTD 2027 · Theme, Objectives and Structure" },
       {
         name: "description",
         content:
           "Why Africa needs decisive tobacco control: the theme, goal, objectives, structure of the Africa Conference on Tobacco Control and Development.",
       },
-      { property: "og:title", content: "About ACTCD 2027" },
+      { property: "og:title", content: "About ACTD 2027" },
       {
         property: "og:description",
-        content: "Theme, rationale, objectives, and structure of ACTCD.",
+        content: "Theme, rationale, objectives, and structure of ACTD.",
       },
     ],
   }),
@@ -100,8 +100,8 @@ function About() {
                 src={themeImg}
                 alt={
                   fr
-                    ? "Panélistes lors d'une session de la 2e ACTCD, Accra 2024"
-                    : "Panellists at a session of the 2nd ACTCD, Accra 2024"
+                    ? "Panélistes lors d'une session de la 2e ACTD, Accra 2024"
+                    : "Panellists at a session of the 2nd ACTD, Accra 2024"
                 }
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover"
@@ -110,7 +110,7 @@ function About() {
           </div>
           <div className="about-sticky lg:self-start">
             <h2 className="border-l-4 border-lime-deep pl-4 text-2xl font-bold text-forest md:text-3xl">
-              {fr ? "À propos de l'ACTCD" : "About ACTCD"}
+              {fr ? "À propos de l'ACTD" : "About ACTD"}
             </h2>
             <div className="mt-8 space-y-5 leading-relaxed text-foreground/80">
               {fr ? (
@@ -235,8 +235,8 @@ function About() {
               src={objectivesImg}
               alt={
                 fr
-                  ? "Trois participants à une séance de discussion lors de la 2e ACTCD, Accra 2024"
-                  : "Three participants in a discussion session during the 2nd ACTCD, Accra 2024"
+                  ? "Trois participants à une séance de discussion lors de la 2e ACTD, Accra 2024"
+                  : "Three participants in a discussion session during the 2nd ACTD, Accra 2024"
               }
               loading="lazy"
               className="aspect-[7/5] w-full object-cover transition duration-700 card-zoom"

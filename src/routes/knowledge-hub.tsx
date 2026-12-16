@@ -33,13 +33,13 @@ export const Route = createFileRoute("/knowledge-hub")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { title: "Resource Center · ACTCD Reports, Communiqués and Resources" },
+      { title: "Resource Center · ACTD Reports, Communiqués and Resources" },
       {
         name: "description",
         content:
           "The 2027 concept note, reports from the 2021 and 2024 editions, the 2024 communiqué and agenda, and the post-assessment report — in English and French.",
       },
-      { property: "og:title", content: "ACTCD Resource Center" },
+      { property: "og:title", content: "ACTD Resource Center" },
       {
         property: "og:description",
         content: "Official documents and knowledge products of the Conference.",
@@ -55,12 +55,12 @@ type Doc = { title: string; note: string; files: { label: string; url: string }[
 
 const AVAILABLE_EN: Doc[] = [
   {
-    title: "Concept Note — 3rd ACTCD (abridged)",
+    title: "Concept Note — 3rd ACTD (abridged)",
     note: "2027 · Word",
     files: [{ label: "EN", url: concept.url }],
   },
   {
-    title: "Report — 2nd ACTCD (2024, Accra)",
+    title: "Report — 2nd ACTD (2024, Accra)",
     note: "PDF",
     files: [
       { label: "EN", url: rep24.url },
@@ -68,7 +68,7 @@ const AVAILABLE_EN: Doc[] = [
     ],
   },
   {
-    title: "Communiqué — 2nd ACTCD (2024)",
+    title: "Communiqué — 2nd ACTD (2024)",
     note: "Word",
     files: [
       { label: "EN", url: comEn.url },
@@ -76,7 +76,7 @@ const AVAILABLE_EN: Doc[] = [
     ],
   },
   {
-    title: "Agenda — 2nd ACTCD, 13–14 Nov 2024",
+    title: "Agenda — 2nd ACTD, 13–14 Nov 2024",
     note: "Word",
     files: [
       { label: "EN", url: agendaEn.url },
@@ -84,17 +84,17 @@ const AVAILABLE_EN: Doc[] = [
     ],
   },
   {
-    title: "Post-Assessment Report — 2nd ACTCD",
+    title: "Post-Assessment Report — 2nd ACTD",
     note: "Word",
     files: [{ label: "EN", url: post.url }],
   },
   {
-    title: "Branded materials — 2nd ACTCD",
+    title: "Branded materials — 2nd ACTD",
     note: "PDF",
     files: [{ label: "View", url: brand.url }],
   },
   {
-    title: "Report — 1st ACTCD (2021, virtual)",
+    title: "Report — 1st ACTD (2021, virtual)",
     note: "Word",
     files: [{ label: "EN", url: rep21.url }],
   },
@@ -102,12 +102,12 @@ const AVAILABLE_EN: Doc[] = [
 
 const AVAILABLE_FR: Doc[] = [
   {
-    title: "Note conceptuelle — 3e ACTCD (abrégée)",
+    title: "Note conceptuelle — 3e ACTD (abrégée)",
     note: "2027 · Word",
     files: [{ label: "EN", url: concept.url }],
   },
   {
-    title: "Rapport — 2e ACTCD (2024, Accra)",
+    title: "Rapport — 2e ACTD (2024, Accra)",
     note: "PDF",
     files: [
       { label: "EN", url: rep24.url },
@@ -115,7 +115,7 @@ const AVAILABLE_FR: Doc[] = [
     ],
   },
   {
-    title: "Communiqué — 2e ACTCD (2024)",
+    title: "Communiqué — 2e ACTD (2024)",
     note: "Word",
     files: [
       { label: "EN", url: comEn.url },
@@ -123,7 +123,7 @@ const AVAILABLE_FR: Doc[] = [
     ],
   },
   {
-    title: "Ordre du jour — 2e ACTCD, 13–14 nov. 2024",
+    title: "Ordre du jour — 2e ACTD, 13–14 nov. 2024",
     note: "Word",
     files: [
       { label: "EN", url: agendaEn.url },
@@ -131,17 +131,17 @@ const AVAILABLE_FR: Doc[] = [
     ],
   },
   {
-    title: "Rapport d'évaluation — 2e ACTCD",
+    title: "Rapport d'évaluation — 2e ACTD",
     note: "Word",
     files: [{ label: "EN", url: post.url }],
   },
   {
-    title: "Supports de marque — 2e ACTCD",
+    title: "Supports de marque — 2e ACTD",
     note: "PDF",
     files: [{ label: "Voir", url: brand.url }],
   },
   {
-    title: "Rapport — 1re ACTCD (2021, virtuelle)",
+    title: "Rapport — 1re ACTD (2021, virtuelle)",
     note: "Word",
     files: [{ label: "EN", url: rep21.url }],
   },

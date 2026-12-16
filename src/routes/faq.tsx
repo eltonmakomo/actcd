@@ -21,13 +21,13 @@ export const Route = createFileRoute("/faq")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { title: "FAQs · ACTCD 2027" },
+      { title: "FAQs · ACTD 2027" },
       {
         name: "description",
         content:
-          "Answers to common questions about dates, format, languages, abstracts and partnerships at ACTCD 2027.",
+          "Answers to common questions about dates, format, languages, abstracts and partnerships at ACTD 2027.",
       },
-      { property: "og:title", content: "ACTCD 2027 FAQs" },
+      { property: "og:title", content: "ACTD 2027 FAQs" },
       { property: "og:description", content: "Frequently asked questions about the Conference." },
     ],
   }),
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/faq")({
 const QA_EN: [string, ReactNode][] = [
   [
     "When and where is the Conference?",
-    "21–23 April 2027 in Nairobi, Kenya, held in person with an option for virtual attendance.",
+    "22–23 April 2027 in Nairobi, Kenya, held in person with an option for virtual attendance.",
   ],
   ["Which languages are used?", "English and French, with simultaneous interpretation."],
   [
@@ -66,7 +66,7 @@ const QA_EN: [string, ReactNode][] = [
 const QA_FR: [string, ReactNode][] = [
   [
     "Quand et où se tient la Conférence ?",
-    "Les 21–23 avril 2027 à Nairobi, au Kenya, en présentiel avec une option de participation en ligne.",
+    "Les 22–23 avril 2027 à Nairobi, au Kenya, en présentiel avec une option de participation en ligne.",
   ],
   ["Quelles langues sont utilisées ?", "L'anglais et le français, avec interprétation simultanée."],
   [
@@ -114,8 +114,8 @@ function FAQ() {
               src={sideImg}
               alt={
                 fr
-                  ? "Un invité à la réception de clôture de la 2e ACTCD, Accra 2024"
-                  : "A guest at the closing reception of the 2nd ACTCD, Accra 2024"
+                  ? "Un invité à la réception de clôture de la 2e ACTD, Accra 2024"
+                  : "A guest at the closing reception of the 2nd ACTD, Accra 2024"
               }
               loading="lazy"
               className="aspect-[4/3] w-full object-cover object-top transition duration-700 card-zoom"

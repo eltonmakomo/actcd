@@ -25,13 +25,13 @@ export const Route = createFileRoute("/program")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { title: "Program · ACTCD 2027 Nairobi" },
+      { title: "Program · ACTD 2027 Nairobi" },
       {
         name: "description",
         content:
-          "Three days of plenaries, five tracks of parallel sessions, e-Posters, side events and exhibitions at ACTCD 2027.",
+          "Two days of plenaries, five tracks of parallel sessions, e-Posters, side events and exhibitions at ACTD 2027.",
       },
-      { property: "og:title", content: "ACTCD 2027 Program" },
+      { property: "og:title", content: "ACTD 2027 Program" },
       {
         property: "og:description",
         content: "Plenaries, five conference tracks, side events and exhibitions.",
@@ -44,25 +44,19 @@ export const Route = createFileRoute("/program")({
 const DAYS_EN = [
   {
     day: "Day 1",
-    date: "21 April 2027",
+    date: "22 April 2027",
     items: [
       "Registration",
       "Official opening",
       "Opening Plenary — framing the strategic priorities",
       "Keynote addresses",
-    ],
-  },
-  {
-    day: "Day 2",
-    date: "22 April 2027",
-    items: [
       "Daily plenary (panel of up to four speakers)",
       "Parallel sessions under the five tracks",
       "e-Poster sessions",
     ],
   },
   {
-    day: "Day 3",
+    day: "Day 2",
     date: "23 April 2027",
     items: [
       "Parallel sessions under the five tracks",
@@ -77,25 +71,19 @@ const DAYS_EN = [
 const DAYS_FR = [
   {
     day: "Jour 1",
-    date: "21 avril 2027",
+    date: "22 avril 2027",
     items: [
       "Inscription",
       "Ouverture officielle",
       "Plénière d'ouverture — définition des priorités stratégiques",
       "Discours liminaires",
-    ],
-  },
-  {
-    day: "Jour 2",
-    date: "22 avril 2027",
-    items: [
       "Plénière quotidienne (panel de jusqu'à quatre intervenants)",
       "Sessions parallèles selon les cinq pistes",
       "Sessions d'affiches électroniques",
     ],
   },
   {
-    day: "Jour 3",
+    day: "Jour 2",
     date: "23 avril 2027",
     items: [
       "Sessions parallèles selon les cinq pistes",
@@ -157,8 +145,8 @@ function Program() {
               src={agendaImg}
               alt={
                 fr
-                  ? "Délégués en discussion à la 2e ACTCD, Accra 2024"
-                  : "Delegates in discussion at the 2nd ACTCD, Accra 2024"
+                  ? "Délégués en discussion à la 2e ACTD, Accra 2024"
+                  : "Delegates in discussion at the 2nd ACTD, Accra 2024"
               }
               loading="lazy"
               className="aspect-[4/3] w-full object-cover transition duration-700 card-zoom"
@@ -232,8 +220,8 @@ function Program() {
               src={sideImg}
               alt={
                 fr
-                  ? "Trois délégués dans la salle de conférence de la 2e ACTCD"
-                  : "Three delegates in the conference hall at the 2nd ACTCD"
+                  ? "Trois délégués dans la salle de conférence de la 2e ACTD"
+                  : "Three delegates in the conference hall at the 2nd ACTD"
               }
               loading="lazy"
               className="h-full min-h-80 w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
@@ -274,8 +262,8 @@ function Program() {
             </ul>
             <div className="grid grid-cols-2 gap-4">
               {[
-                [exhibitAsset.url, fr ? "Un intervenant lors de la 2e ACTCD" : "A presenter at the 2nd ACTCD"],
-                [eposterAsset.url, fr ? "Délégués en séance plénière lors de la 2e ACTCD" : "Delegates in a plenary session at the 2nd ACTCD"],
+                [exhibitAsset.url, fr ? "Un intervenant lors de la 2e ACTD" : "A presenter at the 2nd ACTD"],
+                [eposterAsset.url, fr ? "Délégués en séance plénière lors de la 2e ACTD" : "Delegates in a plenary session at the 2nd ACTD"],
               ].map(([src, alt]) => (
                 <div key={src} className="group overflow-hidden rounded-sm">
                   <img

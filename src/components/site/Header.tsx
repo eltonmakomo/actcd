@@ -236,7 +236,7 @@ export function Header() {
         <div className="mx-auto flex min-h-20 max-w-7xl items-center justify-between gap-4 px-5 md:px-10">
           <Link
             to="/"
-            aria-label="ACTCD 2027 home"
+            aria-label="ACTD 2027 home"
             onClick={() => setOpen(false)}
             className="shrink-0"
           >

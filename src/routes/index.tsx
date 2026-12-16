@@ -25,8 +25,8 @@ const editionImages: Record<string, { url: string; alt: string; altFr: string; p
   },
   "2024": {
     url: `${assetHost}${edition2024Asset.url}`,
-    alt: "Six delegates holding the ACTCD 2024 photo frame at the second conference in Accra",
-    altFr: "Six délégués tenant le cadre photo ACTCD 2024 à la deuxième conférence d’Accra",
+    alt: "Six delegates holding the ACTD 2024 photo frame at the second conference in Accra",
+    altFr: "Six délégués tenant le cadre photo ACTD 2024 à la deuxième conférence d’Accra",
   },
 };
 import conceptNoteUrl from "@/assets/docs/3rd_ACTD_Concept_Note_-_Abridged.docx?url";
@@ -55,13 +55,13 @@ import { useLang } from "@/lib/i18n";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ACTCD 2027 · Africa Conference on Tobacco Control and Development" },
+      { title: "ACTD 2027 · Africa Conference on Tobacco Control and Development" },
       {
         name: "description",
         content:
-          "Protecting Africa's Future: Advancing Tobacco Control and Health Sovereignty. 21–23 April 2027, Nairobi, Kenya — hybrid, English and French.",
+          "Protecting Africa's Future: Advancing Tobacco Control and Health Sovereignty. 22–23 April 2027, Nairobi, Kenya — hybrid, English and French.",
       },
-      { property: "og:title", content: "ACTCD 2027 · Nairobi, 21–23 April 2027" },
+      { property: "og:title", content: "ACTD 2027 · Nairobi, 22–23 April 2027" },
       {
         property: "og:description",
         content:
@@ -84,24 +84,18 @@ function Home() {
     ? [
         {
           day: "Jour 1",
-          date: "Mercredi 21 avril 2027",
+          date: "Jeudi 22 avril 2027",
           items: [
             { time: "Matin", label: "Inscription et ouverture officielle" },
             { time: "Midi", label: "Plénière d'ouverture : définition des priorités stratégiques" },
             { time: "Après-midi", label: "Discours liminaires" },
-          ],
-        },
-        {
-          day: "Jour 2",
-          date: "Jeudi 22 avril 2027",
-          items: [
             { time: "Matin", label: "Plénière quotidienne : panel de jusqu'à quatre intervenants" },
             { time: "Midi", label: "Sessions parallèles selon les cinq pistes" },
             { time: "Après-midi", label: "Sessions d'affiches électroniques" },
           ],
         },
         {
-          day: "Jour 3",
+          day: "Jour 2",
           date: "Vendredi 23 avril 2027",
           items: [
             { time: "Matin", label: "Sessions parallèles selon les cinq pistes" },
@@ -116,24 +110,18 @@ function Home() {
     : [
         {
           day: "Day 1",
-          date: "Wednesday 21 April 2027",
+          date: "Thursday 22 April 2027",
           items: [
             { time: "Morning", label: "Registration and official opening" },
             { time: "Midday", label: "Opening Plenary: framing the strategic priorities" },
             { time: "Afternoon", label: "Keynote addresses" },
-          ],
-        },
-        {
-          day: "Day 2",
-          date: "Thursday 22 April 2027",
-          items: [
             { time: "Morning", label: "Daily plenary: panel of up to four speakers" },
             { time: "Midday", label: "Parallel sessions under the five tracks" },
             { time: "Afternoon", label: "e-Poster sessions" },
           ],
         },
         {
-          day: "Day 3",
+          day: "Day 2",
           date: "Friday 23 April 2027",
           items: [
             { time: "Morning", label: "Parallel sessions under the five tracks" },
@@ -262,7 +250,7 @@ function Home() {
           <figure className="group overflow-hidden rounded-sm card-hover">
             <img
               src={plenary}
-              alt={fr ? "La salle plénière de la 2e ACTCD" : "The plenary room at the 2nd ACTCD"}
+              alt={fr ? "La salle plénière de la 2e ACTD" : "The plenary room at the 2nd ACTD"}
               loading="lazy"
               className="aspect-[4/3] w-full object-cover card-zoom"
             />
@@ -274,7 +262,7 @@ function Home() {
         <div className="mx-auto max-w-7xl px-5 md:px-10">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <h2 id="numbers-heading" className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">
-              {fr ? "L’ACTCD en chiffres" : "ACTCD in numbers"}
+              {fr ? "L’ACTD en chiffres" : "ACTD in numbers"}
             </h2>
             <p className="eyebrow text-primary">2021 — 2024 — 2027</p>
           </div>
@@ -308,7 +296,7 @@ function Home() {
 
       {/* Agenda */}
       <Section title={fr ? "Ordre du jour" : "Agenda"} className="border-t border-border/60">
-        <div className="grid gap-5 lg:grid-cols-3">
+        <div className="grid gap-5 lg:grid-cols-2">
           {agenda.map((d) => (
             <div
               key={d.day}
@@ -321,10 +309,12 @@ function Home() {
               </div>
               <ul className="mt-5 divide-y divide-border">
                 {d.items.map((it) => (
-                  <li key={it.time} className="flex flex-col gap-1 py-3 sm:flex-row sm:gap-4">
-                    <span className="w-24 shrink-0 text-sm font-semibold text-primary">
-                      {it.time}
-                    </span>
+                  <li key={it.label} className="flex flex-col gap-1 py-3 sm:flex-row sm:gap-4">
+                    {d.day !== "Day 1" && d.day !== "Jour 1" && (
+                      <span className="w-24 shrink-0 text-sm font-semibold text-primary">
+                        {it.time}
+                      </span>
+                    )}
                     <span className="text-sm leading-relaxed text-foreground/85">{it.label}</span>
                   </li>
                 ))}
@@ -406,7 +396,7 @@ function Home() {
               {fr ? "Conférence à venir · Hybride" : "Upcoming conference · Hybrid"}
             </p>
             <h2 id="join-heading" className="mt-3 text-3xl font-semibold md:text-4xl">
-              {fr ? "Rejoignez-nous à l'ACTCD" : "Join us for the ACTCD"}
+              {fr ? "Rejoignez-nous à l'ACTD" : "Join us for the ACTD"}
             </h2>
             <p className="mt-4 max-w-2xl text-lg text-forest-foreground/85">
               {fr

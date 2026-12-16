@@ -8,14 +8,14 @@ import { useLang } from "@/lib/i18n";
 export const Route = createFileRoute("/speakers")({
   head: () => ({
     meta: [
-      { title: "Speakers · ACTCD 2027" },
+      { title: "Speakers · ACTD 2027" },
       {
         name: "description",
         content:
-          "Speakers at the 3rd Africa Conference on Tobacco Control and Development, 21–23 April 2027, Nairobi.",
+          "Speakers at the 3rd Africa Conference on Tobacco Control and Development, 22–23 April 2027, Nairobi.",
       },
-      { property: "og:title", content: "Speakers · ACTCD 2027" },
-      { property: "og:description", content: "Meet the speakers of ACTCD 2027 in Nairobi." },
+      { property: "og:title", content: "Speakers · ACTD 2027" },
+      { property: "og:description", content: "Meet the speakers of ACTD 2027 in Nairobi." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:image", content: heroImg },
