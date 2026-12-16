@@ -7,6 +7,8 @@ export function PageHero({
   title,
   children,
   image,
+  imageWidth,
+  imageHeight,
   imgClassName = "object-top",
   gradient = false,
   className = "",
@@ -14,6 +16,8 @@ export function PageHero({
   title: ReactNode;
   children?: ReactNode;
   image?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   imgClassName?: string;
   minH?: string;
   gradient?: boolean;
@@ -27,7 +31,7 @@ export function PageHero({
       } ${className}`}
     >
       {image && (
-        <img src={image} alt="" aria-hidden className={`page-intro-image ${imgClassName}`} />
+        <img src={image} alt="" aria-hidden fetchPriority="high" width={imageWidth} height={imageHeight} className={`page-intro-image ${imgClassName}`} />
       )}
       {image && <div className="photo-overlay absolute inset-0" />}
       {gradient && !image && (

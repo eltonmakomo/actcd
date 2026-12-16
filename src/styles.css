@@ -620,6 +620,12 @@ main section img[alt]:not(.conference-hero-image) {
 .about-hero {
   min-height: 460px;
 }
+/* On wide displays, reserve enough height for both seated and standing faces. */
+@media (min-width: 640px) {
+  .about-hero {
+    min-height: max(460px, 42vw);
+  }
+}
 /* Resource Center banner: a taller banner so the seated delegates' heads all
    stay inside the frame on wide screens. */
 /* Between tablet and desktop the photo is shown at its full width, so nobody

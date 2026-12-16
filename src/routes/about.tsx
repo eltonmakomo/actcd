@@ -1,6 +1,5 @@
-import heroImgAssetUrl from "@/assets/about-hero-delegates.jpg?url";
-const heroImgAsset = { url: heroImgAssetUrl };
-const heroImg = heroImgAsset.url;
+import heroImgAsset from "@/assets/about-conference-delegates.jpg.asset.json";
+const heroImg = `https://africa-tobacco-science-gathering.lovable.app${heroImgAsset.url}`;
 import themeImgAssetUrl from "@/assets/panel-session.jpg?url";
 const themeImgAsset = { url: themeImgAssetUrl };
 const themeImg = themeImgAsset.url;
@@ -27,6 +26,8 @@ export const Route = createFileRoute("/about")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: heroImg },
+      { name: "twitter:image", content: heroImg },
       { title: "About ACTD 2027 · Theme, Objectives and Structure" },
       {
         name: "description",
@@ -71,7 +72,9 @@ function About() {
       <PageHero
         title={fr ? "À propos de la Conférence" : "About the conference"}
         image={heroImg}
-        imgClassName="object-[50%_28%] sm:object-[50%_28%]"
+        imageWidth={1920}
+        imageHeight={1280}
+        imgClassName="object-[50%_0%]"
         className="about-hero"
       />
 
