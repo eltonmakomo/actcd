@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
-import heroImgAssetUrl from "@/assets/program-conference-hall.jpg?url";
-const heroImgAsset = { url: heroImgAssetUrl };
-const heroImg = heroImgAsset.url;
+import heroImgAsset from "@/assets/program-delegates-group.jpg.asset.json";
+const heroImg = `https://africa-tobacco-science-gathering.lovable.app${heroImgAsset.url}`;
 import agendaImgAssetUrl from "@/assets/program-agenda.jpg?url";
 const agendaImgAsset = { url: agendaImgAssetUrl };
 const agendaImg = agendaImgAsset.url;
@@ -25,6 +24,8 @@ export const Route = createFileRoute("/program")({
     meta: [
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: heroImg },
+      { name: "twitter:image", content: heroImg },
       { title: "Program · ACTD 2027 Nairobi" },
       {
         name: "description",
@@ -109,7 +110,9 @@ function Program() {
     <>
       <PageHero
         image={heroImg}
-        imgClassName="object-[center_20%]"
+        imageWidth={1920}
+        imageHeight={1141}
+        imgClassName="object-[center_top]"
         className="program-hero"
         title={fr ? "Programme" : "Program"}
       />

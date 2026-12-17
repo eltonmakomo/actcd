@@ -659,6 +659,13 @@ main section img[alt]:not(.conference-hero-image) {
 .page-intro-photo > .photo-overlay {
   z-index: -1;
 }
+/* Program's group portrait keeps every face below the heading on wide screens. */
+.program-hero {
+  align-items: flex-start;
+}
+.program-hero > div {
+  padding-top: 24px;
+}
 .page-intro-gradient {
   min-height: 460px;
   display: flex;
@@ -724,6 +731,19 @@ main section img[alt]:not(.conference-hero-image) {
     font-size: 28px;
   }
 }
+@media (min-width: 640px) and (max-width: 767px) {
+  /* The preview width is too narrow for a cover crop of the outer delegates. */
+  .program-hero {
+    align-items: flex-end;
+  }
+  .program-hero .page-intro-image {
+    object-fit: contain;
+    object-position: center top;
+  }
+  .program-hero > div {
+    padding-top: 40px;
+  }
+}
 @media (max-width: 639px) {
   .conference-hero-inner {
     min-height: 640px;
@@ -787,11 +807,15 @@ main section img[alt]:not(.conference-hero-image) {
   .about-hero > div {
     padding-top: 40px;
   }
-  /* Program banner: the whole photo height is visible on phones, so the title
-     sits at the bottom over the tables instead of over anyone's face. */
+  /* Program banner: keep the entire group in a photo band above the title,
+     rather than cropping the people at either edge on narrow screens. */
   .program-hero {
-    min-height: 320px;
+    min-height: 430px;
     align-items: flex-end;
+  }
+  .program-hero .page-intro-image {
+    object-fit: contain;
+    object-position: center top;
   }
   .program-hero > .photo-overlay {
     background: linear-gradient(
