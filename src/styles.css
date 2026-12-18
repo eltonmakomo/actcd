@@ -628,6 +628,13 @@ main section img[alt]:not(.conference-hero-image) {
 .about-hero {
   min-height: 460px;
 }
+/* Match the Resource Center reference without moving the Media content. */
+.page-intro:not(.media-hero) {
+  align-items: flex-start;
+}
+.page-intro:not(.media-hero) > div.relative {
+  text-align: left;
+}
 /* On wide displays, reserve enough height for both seated and standing faces. */
 @media (min-width: 640px) {
   .about-hero {
@@ -754,6 +761,9 @@ main section img[alt]:not(.conference-hero-image) {
   .page-intro-photo {
     min-height: 320px;
   }
+  .page-intro:not(.media-hero) {
+    align-items: flex-end;
+  }
   /* Resource Center banner: the hall photo is 3:2, so a cover crop on a narrow
      phone banner slices the people at the frame edge. Show the complete photo
      in a band across the top instead, with the title below it. */
@@ -788,12 +798,6 @@ main section img[alt]:not(.conference-hero-image) {
       oklch(0.17 0.025 148 / 0.66) 100%
     );
   }
-  .about-hero h1 {
-    font-size: 32px;
-  }
-  .about-hero > div {
-    padding-top: 40px;
-  }
   /* Program banner: keep the entire group in a photo band above the title,
      rather than cropping the people at either edge on narrow screens. */
   .program-hero {
@@ -811,12 +815,6 @@ main section img[alt]:not(.conference-hero-image) {
       oklch(0.17 0.025 148 / 0.36) 45%,
       oklch(0.17 0.025 148 / 0.66) 100%
     );
-  }
-  .program-hero h1 {
-    font-size: 32px;
-  }
-  .program-hero > div {
-    padding-top: 40px;
   }
   /* Keep the complete panel in a photo band above the phone title. */
   .speakers-hero {
@@ -836,19 +834,9 @@ main section img[alt]:not(.conference-hero-image) {
       oklch(0.17 0.025 148 / 0.66) 100%
     );
   }
-  .speakers-hero h1 {
-    font-size: 32px;
-  }
-  .speakers-hero > div {
-    padding-top: 40px;
-  }
   .page-intro-gradient {
     min-height: 320px;
   }
-}
-/* Position the title below the panel's faces, without changing banner height. */
-.speakers-hero {
-  align-items: flex-end;
 }
 /* Media banner: the photo is a 4.5:1 panorama of camera and audio gear. On a
    narrow, tall banner a cover crop would show only a vertical sliver of it, so
