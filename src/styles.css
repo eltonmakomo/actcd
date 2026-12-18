@@ -628,9 +628,9 @@ main section img[alt]:not(.conference-hero-image) {
 .about-hero {
   min-height: 460px;
 }
-/* Match the Resource Center reference without moving the Media content. */
+/* Vertically center internal banner copy without moving the Media content. */
 .page-intro:not(.media-hero) {
-  align-items: flex-start;
+  align-items: center;
 }
 .page-intro:not(.media-hero) > div.relative {
   text-align: left;
@@ -762,7 +762,7 @@ main section img[alt]:not(.conference-hero-image) {
     min-height: 320px;
   }
   .page-intro:not(.media-hero) {
-    align-items: flex-end;
+    align-items: center;
   }
   /* Resource Center banner: the hall photo is 3:2, so a cover crop on a narrow
      phone banner slices the people at the frame edge. Show the complete photo
